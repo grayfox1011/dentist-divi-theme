@@ -3,7 +3,7 @@ Contributors: grayfox86
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,23 +76,15 @@ Your page, as soon as it has some content. While it is empty, the front page kee
 
 == Changelog ==
 
-= 1.0.4 =
-* The before and after slider comes fully into view when it takes the keyboard focus, so its focus mark can always be seen.
-
-= 1.0.3 =
-* The names of the blocks shown in the List View of the editor can now be translated, and so can the sample details in the patterns: phone number, e-mail address, prices, figures and initials.
-* A link that takes the keyboard focus before its section has scrolled into view is now shown at once, instead of waiting for the animation.
-* Removed the "blog" tag: Perla has a blog, but it is made for clinics.
-
-= 1.0.2 =
+= 1.0.1 =
 * Pages with comments switched on now show their comments and the comment form.
 * Wide content (long lines of preformatted text, long addresses, large images with captions, tables, embeds) no longer makes the page scroll sideways.
-* Every translatable text goes through esc_html__() or esc_attr__(); a languages/perla.pot file is included and the theme loads its translations.
-
-= 1.0.1 =
-* Links in the patterns now look for the page they point to and stay inert until a page with that address exists, instead of leading to a "not found" page.
+* Every translatable text goes through esc_html__(), esc_attr__() or esc_html_x(), including the names of the blocks shown in the List View of the editor and the sample details in the patterns (phone number, e-mail address, prices, figures, initials). A languages/perla.pot file is included and the theme loads its translations.
+* Keyboard: a link that takes the focus before its section has scrolled into view is shown at once, and the before and after slider comes fully into view when it takes the focus.
+* Links in the patterns look for the page they point to and stay inert until a page with that address exists, instead of leading to a "not found" page.
 * With "Your latest posts" as homepage, the front page shows the real list of posts with its pages.
 * The "Privacy policy" link in the footer is shown only when the site has a privacy policy page.
+* Removed the "blog" tag: Perla has a blog, but it is made for clinics.
 
 = 1.0.0 =
 * Initial release.

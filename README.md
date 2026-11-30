@@ -83,61 +83,38 @@ Serve Docker.
 
 Il sito è su http://localhost:8080 (utente `admin`, password `admin`). Lo script installa WordPress, attiva tema e plugin e fa costruire il sito al plugin, come farebbe un clic sul suo pulsante.
 
-## Versione 1.0.1
+## Versione 1.0.1: tutto quello che è cambiato dalla 1.0.0
 
-La 1.0.0 è quella caricata su WordPress.org. La 1.0.1 corregge quattro cose:
+La 1.0.0 è quella caricata su WordPress.org. La revisione si è chiusa come "not approved" con quattro richieste: non è un rifiuto definitivo, si corregge, si alza la versione e si ricarica. La 1.0.1 è la versione da ricaricare e contiene tutte le correzioni fatte da allora.
 
-- **Link dei pattern.** Con il solo tema installato portavano a pagine che non esistevano ancora (errore 404). Ora ogni link cerca la sua pagina e resta fermo finché non c'è.
-- **Blog in home.** Con la homepage impostata su "Gli ultimi articoli" l'elenco degli articoli e le sue pagine non erano raggiungibili. Ora la home li mostra.
-- **Link "Privacy policy" nel footer.** Compare solo se il sito ha una pagina della privacy pubblicata.
-- **Menu del plugin.** Su un sito che aveva già un menu (anche solo quello lasciato da un altro tema) il plugin non creava il suo. Ora lo crea sempre, una volta sola, con una casella per escluderlo. Inoltre crea prima tutte le pagine e poi le riempie, così i link fra una pagina e l'altra sono giusti dal primo momento.
+Durante il lavoro le correzioni erano state numerate una per volta, da 1.0.1 a 1.0.4, e i messaggi dei commit portano ancora quei numeri. Nessuna di quelle versioni è mai stata caricata: sono riunite in un numero solo, quello che viene subito dopo la versione pubblicata.
 
-## Versione 1.0.2: la risposta al revisore
-
-La revisione della 1.0.0 su WordPress.org si è chiusa come "not approved" con quattro richieste. Non è un rifiuto definitivo: si corregge, si alza la versione e si ricarica. La 1.0.2 risponde così:
+### Le quattro richieste del revisore
 
 | Richiesta del revisore | Che cosa non andava | Correzione |
 | --- | --- | --- |
 | Le pagine con i commenti attivi devono mostrare commenti e modulo | I modelli delle pagine non avevano la sezione dei commenti: c'era solo negli articoli | La sezione è in un pattern (`comments`) usato da articoli, pagine e pagine senza titolo. Compare solo quando ci sono commenti o il modulo è aperto, così le altre pagine non hanno una fascia vuota in fondo |
-| Usare `esc_html__` al posto di `__` | 15 testi in `functions.php` (nomi degli stili, categorie dei pattern, opzioni) e una frase con un grassetto nel pattern dell'hero usavano `__` | Tutti i testi passano da `esc_html__` o `esc_attr__`. Le frasi che contengono un tag sono scritte con `printf`: il testo è protetto e il tag viene rimesso al suo posto |
-| File `.pot` e caricamento delle traduzioni | Mancavano | `languages/perla.pot` con 482 testi, generato con lo strumento ufficiale (`wp i18n make-pot`), e `load_theme_textdomain` in `functions.php`. Si rigenera con `npm run pot` |
+| Usare `esc_html__` al posto di `__` | 15 testi in `functions.php` (nomi degli stili, categorie dei pattern, opzioni) e una frase con un grassetto nel pattern dell'hero usavano `__` | Tutti i testi passano da `esc_html__`, `esc_attr__` o `esc_html_x`. Le frasi che contengono un tag sono scritte con `printf`: il testo è protetto e il tag viene rimesso al suo posto |
+| File `.pot` e caricamento delle traduzioni | Mancavano | `languages/perla.pot` con 547 testi, generato con lo strumento ufficiale (`wp i18n make-pot`), e `load_theme_textdomain` in `functions.php`. Si rigenera con `npm run pot` |
 | Contenuti larghi che fanno scorrere la pagina in orizzontale (articolo "Markup: HTML Tags and Formatting" dei dati di prova) | Su uno schermo da 1440 px la pagina diventava larga 1846 px: testo preformattato con righe lunghe, indirizzi lunghi scritti per esteso, immagini con didascalia a larghezza fissa, contenuti incorporati | Regole nel foglio di stile per tutto il contenuto scritto a mano o importato: le righe vanno a capo, le immagini e gli incorporati non superano la colonna, le tabelle senza blocco scorrono dentro il proprio riquadro. In più tabelle, citazioni e testo preformattato scritti a mano prendono l'aspetto dei blocchi corrispondenti |
 
 Prima della correzione 11 viste su 86 dei dati di prova scorrevano in orizzontale; dopo, nessuna.
 
-### Per rimandarlo
+### La verifica di tutti i requisiti
 
-1. Carica `dist/perla.zip` (versione 1.0.4, che contiene anche le correzioni delle versioni precedenti) da https://wordpress.org/themes/upload/. Il biglietto precedente è chiuso, quindi ne nasce uno nuovo e il tema torna in coda.
-2. Il plugin non fa parte di questa revisione: si carica dopo che il tema è stato accettato.
+Prima di ricaricarlo, il tema è stato confrontato punto per punto con la pagina dei requisiti obbligatori dei revisori (https://make.wordpress.org/themes/handbook/review/required/, aggiornata il 9 giugno 2026). Un tema con tre o più problemi distinti può essere chiuso di nuovo, quindi conviene arrivarci senza.
 
-### Dati di prova dei revisori
-
-I revisori usano i dati "Theme Unit Test". Per rifare la loro prova su un sito di test:
-
-```bash
-curl -L -o unit.xml https://raw.githubusercontent.com/WPTT/theme-unit-test/master/themeunittestdata.wordpress.xml
-docker compose run --rm cli wp plugin install wordpress-importer --activate
-docker compose run --rm -T cli sh -c 'cat > /tmp/unit.xml && wp import /tmp/unit.xml --authors=create' < unit.xml
-npm run check:unit
-```
-
-L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo. `check:unit` apre ogni articolo e pagina a quattro larghezze (1440, 782, 390 e 320 px) e segnala quelli che scorrono in orizzontale, poi guarda i commenti nelle pagine.
-
-## Versioni 1.0.3 e 1.0.4: verifica di tutti i requisiti
-
-Prima di ricaricare il tema è stato confrontato, punto per punto, con la pagina dei requisiti obbligatori dei revisori (https://make.wordpress.org/themes/handbook/review/required/, aggiornata il 9 giugno 2026). Un tema con tre o più problemi distinti può essere chiuso di nuovo, quindi conviene arrivarci senza.
-
-### Che cosa è stato corretto
+Che cosa è stato corretto:
 
 | Requisito | Che cosa non andava | Correzione |
 | --- | --- | --- |
 | 8. Tutti i testi traducibili | Nei pattern i nomi dei blocchi che si leggono nella Vista elenco dell'editor ("Hero", "Footer", …) erano scritti fissi in inglese. Lo stesso per i dati di esempio che non sono frasi: telefono, e-mail, prezzi, cifre, numeri dei passi, iniziali, stelle, "404" | I nomi dei blocchi passano da `esc_attr__`, i dati di esempio da `esc_html_x` con una nota per chi traduce ("Sample phone number", "Sample price", …). Nei template, che sono HTML e non possono contenere traduzioni, i nomi sono stati tolti. Il pulsante "Call (217) 555-0142" era fatto di due pezzi incollati: ora è una frase sola, così in un'altra lingua le parole possono cambiare ordine |
 | 3. Fuoco della tastiera sempre visibile | Le sezioni restano invisibili finché non entrano nella finestra, poi compaiono con l'animazione. Con il tasto Tab un link poteva ricevere il fuoco mentre la sua sezione era ancora invisibile | Appena un link o un pulsante riceve il fuoco, la sezione in cui si trova compare subito (`motion.js` e una regola in `style.css`) |
-| 3. Fuoco della tastiera sullo slider prima / dopo (1.0.4) | Lo slider si comanda con le frecce attraverso un campo che non si vede. Quando Tab ci arrivava, a certe misure di schermo lo slider restava quasi tutto fuori dalla finestra (a larghezza di telefono se ne vedeva il 35%) e il segno del fuoco, che sta sulla maniglia, non si vedeva | Quando riceve il fuoco, lo slider si porta al centro della finestra (`compare.js`). Verificato a 1280 × 800, 1280 × 600 e 390 × 844 |
+| 3. Fuoco della tastiera sullo slider prima / dopo | Lo slider si comanda con le frecce attraverso un campo che non si vede. Quando Tab ci arrivava, a certe misure di schermo lo slider restava quasi tutto fuori dalla finestra (a larghezza di telefono se ne vedeva il 35%) e il segno del fuoco, che sta sulla maniglia, non si vedeva | Quando riceve il fuoco, lo slider si porta al centro della finestra (`compare.js`). Verificato a 1280 × 800, 1280 × 600 e 390 × 844 |
 | 9. Tag del tema | Il tag `blog` è riservato ai temi "pensati soprattutto per i blog". Perla ha un blog, ma è pensato per gli studi | Tag tolto. Tra i tag di argomento ammessi non ce n'è uno per studi medici o aziende, quindi Perla non ne ha |
 | 8. Testi negli script | `compare.js` aveva una frase inglese di riserva, mai mostrata | Tolta: la frase arriva solo dalla traduzione |
 
-### Esito punto per punto
+Esito punto per punto:
 
 | Requisito | Esito | Come è stato verificato |
 | --- | --- | --- |
@@ -161,6 +138,31 @@ Prima di ricaricare il tema è stato confrontato, punto per punto, con la pagina
 - **Un tema nuovo alla volta.** Finché Perla non è approvato non si può inviare un altro tema nuovo, nemmeno da un secondo account. Dimora deve aspettare.
 - **Quello che si vende altrove deve essere 100% GPL, e l'inserzione deve dirlo.** Vale anche per "Perla for Divi" su Etsy. Oggi quel pacchetto contiene foto con licenza Pexels e la libreria GSAP, che non sono compatibili con la GPL. Prima di metterlo in vendita con lo stesso nome d'autore vanno sostituite (il tema a blocchi ha già foto CC0 e animazioni senza GSAP) e l'inserzione deve riportare la licenza.
 - **Il design deve essere tuo.** Perla riprende solo l'impostazione generale di un kit Figma della community; colori, caratteri, testi, foto e icone sono stati fatti apposta. Se un revisore lo chiedesse, questa è la risposta.
+
+### Altre correzioni
+
+- **Link dei pattern.** Con il solo tema installato portavano a pagine che non esistevano ancora (errore 404). Ora ogni link cerca la sua pagina e resta fermo finché non c'è.
+- **Blog in home.** Con la homepage impostata su "Gli ultimi articoli" l'elenco degli articoli e le sue pagine non erano raggiungibili. Ora la home li mostra.
+- **Link "Privacy policy" nel footer.** Compare solo se il sito ha una pagina della privacy pubblicata.
+- **Menu del plugin.** Su un sito che aveva già un menu (anche solo quello lasciato da un altro tema) il plugin non creava il suo. Ora lo crea sempre, una volta sola, con una casella per escluderlo. Inoltre crea prima tutte le pagine e poi le riempie, così i link fra una pagina e l'altra sono giusti dal primo momento.
+
+### Per rimandarlo
+
+1. Carica `dist/perla.zip` (versione 1.0.1) da https://wordpress.org/themes/upload/. Il biglietto precedente è chiuso, quindi ne nasce uno nuovo e il tema torna in coda.
+2. Il plugin non fa parte di questa revisione: si carica dopo che il tema è stato accettato.
+
+### Dati di prova dei revisori
+
+I revisori usano i dati "Theme Unit Test". Per rifare la loro prova su un sito di test:
+
+```bash
+curl -L -o unit.xml https://raw.githubusercontent.com/WPTT/theme-unit-test/master/themeunittestdata.wordpress.xml
+docker compose run --rm cli wp plugin install wordpress-importer --activate
+docker compose run --rm -T cli sh -c 'cat > /tmp/unit.xml && wp import /tmp/unit.xml --authors=create' < unit.xml
+npm run check:unit
+```
+
+L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo. `check:unit` apre ogni articolo e pagina a quattro larghezze (1440, 782, 390 e 320 px) e segnala quelli che scorrono in orizzontale, poi guarda i commenti nelle pagine.
 
 ## Prima di inviare a WordPress.org
 
@@ -254,22 +256,22 @@ npm run check:keyboard  # il sito usato solo con la tastiera: skip link, fuoco v
 npm run pot             # rigenera languages/perla.pot dopo aver cambiato dei testi
 ```
 
-Risultati sulla versione 1.0.4:
+Risultati sulla versione 1.0.1, quella da caricare:
 
 | Controllo | WordPress 6.6.4 | WordPress 7.1.4 |
 | --- | --- | --- |
 | 3933 blocchi in 51 pattern, 8 template, 2 template part e 16 pagine create dal plugin: tutti validi | sì | sì |
 | Dati di prova dei revisori: 83 viste a 4 larghezze, nessuna scorre in orizzontale; pagina con commenti attivi: 3 commenti e modulo; pagina con commenti chiusi: niente modulo | non eseguito | sì |
 | `languages/perla.pot`: 547 testi per i 1057 richiami di traduzione dei file PHP; nessun testo visibile fuori dalle funzioni di traduzione | controllo sui file | controllo sui file |
-| Traduzione di prova in italiano (nome di un blocco, telefono, prezzo, pulsante, etichetta dello slider): il tema la carica e i pattern la mostrano | non eseguito | sì |
+| Traduzione di prova in italiano (nome di un blocco, telefono, prezzo, pulsante, etichetta dello slider): il tema la carica e i pattern la mostrano | non eseguito | sì, prima delle ultime due correzioni alla tastiera, che non toccano i testi |
 | Solo tastiera: 25 prove su 25 (skip link, ogni link raggiunto e visibile con il segno del fuoco, sottomenu, menu del telefono, moduli, domande, slider) | sì | sì |
-| Registro degli errori PHP dopo 31 viste da visitatore e 11 da amministratore: nessuna riga del tema | sì, sulla 1.0.3 | sì, sulla 1.0.3 |
+| Registro degli errori PHP dopo una trentina di viste da visitatore e 11 da amministratore: nessuna riga del tema | sì | sì |
 | Plugin dalla sua schermata: 16 prove su 16 (anche: menu creato dove ne esisteva già uno, casella per non crearlo, link della Home verso pagine vere) | sì | sì |
-| Sito nuovo, tema e plugin installati dai due zip, un clic | non eseguito | sì, 15 prove su 15 con gli zip della 1.0.3, poi le 25 prove da tastiera (la 1.0.4 cambia solo `compare.js` e una regola di stile) |
-| Home con "Gli ultimi articoli": elenco degli articoli e seconda pagina | solo sulla 1.0.1 | non eseguito |
+| Sito nuovo, tema e plugin installati dai due zip definitivi, un clic | non eseguito | sì, 15 prove su 15; sullo stesso sito anche le prove del plugin, delle animazioni, della tastiera e Theme Check |
+| Home con "Gli ultimi articoli" e 13 articoli: 10 nella home, gli altri 3 nella seconda pagina | non eseguito | sì |
 | Animazioni, slider, tastiera, movimento ridotto, senza JavaScript: 22 prove su 22 | sì | sì |
 | Theme Check ufficiale (versione 20260901): nessun errore né avviso | sì | sì |
-| Plugin Check ufficiale (versione 2.2.0): nessun errore (il plugin non è cambiato dalla 1.0.1) | sulla 1.0.1 | sulla 1.0.1 |
+| Plugin Check ufficiale (versione 2.2.0) su Perla Starter 1.0.1: nessun errore; il plugin non è più cambiato da allora | sì | sì |
 | Home identica nelle due versioni (confronto delle schermate) | solo sulla 1.0.0 | solo sulla 1.0.0 |
 | Pagina creata a mano dal pattern "About": 115 blocchi, nessun avviso | solo sulla 1.0.0 | solo sulla 1.0.0 |
 
