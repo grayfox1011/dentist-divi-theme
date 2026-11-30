@@ -92,7 +92,36 @@ La 1.0.0 è quella caricata su WordPress.org. La 1.0.1 corregge quattro cose:
 - **Link "Privacy policy" nel footer.** Compare solo se il sito ha una pagina della privacy pubblicata.
 - **Menu del plugin.** Su un sito che aveva già un menu (anche solo quello lasciato da un altro tema) il plugin non creava il suo. Ora lo crea sempre, una volta sola, con una casella per escluderlo. Inoltre crea prima tutte le pagine e poi le riempie, così i link fra una pagina e l'altra sono giusti dal primo momento.
 
-Per mandarla a WordPress.org basta caricare il nuovo `perla.zip` dalla stessa pagina di invio: sostituisce quello in attesa di revisione.
+## Versione 1.0.2: la risposta al revisore
+
+La revisione della 1.0.0 su WordPress.org si è chiusa come "not approved" con quattro richieste. Non è un rifiuto definitivo: si corregge, si alza la versione e si ricarica. La 1.0.2 risponde così:
+
+| Richiesta del revisore | Che cosa non andava | Correzione |
+| --- | --- | --- |
+| Le pagine con i commenti attivi devono mostrare commenti e modulo | I modelli delle pagine non avevano la sezione dei commenti: c'era solo negli articoli | La sezione è in un pattern (`comments`) usato da articoli, pagine e pagine senza titolo. Compare solo quando ci sono commenti o il modulo è aperto, così le altre pagine non hanno una fascia vuota in fondo |
+| Usare `esc_html__` al posto di `__` | 15 testi in `functions.php` (nomi degli stili, categorie dei pattern, opzioni) e una frase con un grassetto nel pattern dell'hero usavano `__` | Tutti i testi passano da `esc_html__` o `esc_attr__`. Le frasi che contengono un tag sono scritte con `printf`: il testo è protetto e il tag viene rimesso al suo posto |
+| File `.pot` e caricamento delle traduzioni | Mancavano | `languages/perla.pot` con 482 testi, generato con lo strumento ufficiale (`wp i18n make-pot`), e `load_theme_textdomain` in `functions.php`. Si rigenera con `npm run pot` |
+| Contenuti larghi che fanno scorrere la pagina in orizzontale (articolo "Markup: HTML Tags and Formatting" dei dati di prova) | Su uno schermo da 1440 px la pagina diventava larga 1846 px: testo preformattato con righe lunghe, indirizzi lunghi scritti per esteso, immagini con didascalia a larghezza fissa, contenuti incorporati | Regole nel foglio di stile per tutto il contenuto scritto a mano o importato: le righe vanno a capo, le immagini e gli incorporati non superano la colonna, le tabelle senza blocco scorrono dentro il proprio riquadro. In più tabelle, citazioni e testo preformattato scritti a mano prendono l'aspetto dei blocchi corrispondenti |
+
+Prima della correzione 11 viste su 86 dei dati di prova scorrevano in orizzontale; dopo, nessuna.
+
+### Per rimandarlo
+
+1. Carica `dist/perla.zip` (versione 1.0.2) da https://wordpress.org/themes/upload/. Il biglietto precedente è chiuso, quindi ne nasce uno nuovo e il tema torna in coda.
+2. Il plugin non fa parte di questa revisione: si carica dopo che il tema è stato accettato.
+
+### Dati di prova dei revisori
+
+I revisori usano i dati "Theme Unit Test". Per rifare la loro prova su un sito di test:
+
+```bash
+curl -L -o unit.xml https://raw.githubusercontent.com/WPTT/theme-unit-test/master/themeunittestdata.wordpress.xml
+docker compose run --rm cli wp plugin install wordpress-importer --activate
+docker compose run --rm -T cli sh -c 'cat > /tmp/unit.xml && wp import /tmp/unit.xml --authors=create' < unit.xml
+npm run check:unit
+```
+
+L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo. `check:unit` apre ogni articolo e pagina a quattro larghezze (1440, 782, 390 e 320 px) e segnala quelli che scorrono in orizzontale, poi guarda i commenti nelle pagine.
 
 ## Prima di inviare a WordPress.org
 
@@ -150,6 +179,7 @@ Nel tema (`functions.php`):
 | `perla_codec` | Categorie dei pattern |
 | `perla_soliton_radar` | Trova l'indirizzo di una pagina del sito; finché la pagina non esiste il link resta fermo |
 | `perla_big_boss` | Decide se la home mostra la pagina del cliente o quella pronta |
+| `perla_mei_ling` | Dice se l'articolo o la pagina ha commenti da mostrare o il modulo aperto |
 | `perla_psycho_mantis` | Carica lo slider prima / dopo solo dove serve |
 | `perla_otacon` | I due interruttori in Aspetto → Personalizza |
 | `perla_grey_fox` | Controlla il valore degli interruttori |
@@ -180,19 +210,24 @@ Nel plugin (`perla-starter.php`):
 npm run check           # ogni blocco di pattern, template e pagine è valido per l'editor, ogni immagine si carica
 npm run check:motion    # animazioni, slider prima / dopo, tastiera, movimento ridotto, senza JavaScript
 npm run check:starter   # il plugin dalla sua schermata: crea, secondo clic, annulla, menu su un sito che ne ha già uno, ricrea
+npm run check:unit      # i dati di prova dei revisori: nessuna pagina scorre in orizzontale, commenti nelle pagine
+npm run pot             # rigenera languages/perla.pot dopo aver cambiato dei testi
 ```
 
-Risultati sulla versione 1.0.1:
+Risultati sulla versione 1.0.2:
 
 | Controllo | WordPress 6.6.4 | WordPress 7.1.4 |
 | --- | --- | --- |
-| 3879 blocchi in 50 pattern, 8 template, 2 template part e 16 pagine create dal plugin: tutti validi | sì | sì |
+| 3933 blocchi in 51 pattern, 8 template, 2 template part e 16 pagine create dal plugin: tutti validi | sì | sì |
+| Dati di prova dei revisori: 83 viste a 4 larghezze, nessuna scorre in orizzontale; pagina con commenti attivi: 3 commenti e modulo; pagina con commenti chiusi: niente modulo | non eseguito | sì |
+| `languages/perla.pot`: tutti i 775 richiami di traduzione dei file PHP hanno il loro testo nel file | controllo sui file | controllo sui file |
+| Traduzione di prova in italiano (due testi, uno con un tag dentro): il tema la carica e la home la mostra | non eseguito | sì |
 | Plugin dalla sua schermata: 16 prove su 16 (anche: menu creato dove ne esisteva già uno, casella per non crearlo, link della Home verso pagine vere) | sì | sì |
-| Sito nuovo, tema e plugin installati dai due zip, un clic | non eseguito | sì, 15 prove su 15: con il solo tema nessun link porta a una pagina mancante, dopo il clic 17 pagine, menu e link verso pagine vere |
-| Home con "Gli ultimi articoli": elenco degli articoli e seconda pagina | sì | non eseguito |
+| Sito nuovo, tema e plugin installati dai due zip, un clic | non eseguito | sì, 15 prove su 15 con gli zip della 1.0.2 |
+| Home con "Gli ultimi articoli": elenco degli articoli e seconda pagina | solo sulla 1.0.1 | non eseguito |
 | Animazioni, slider, tastiera, movimento ridotto, senza JavaScript: 22 prove su 22 | sì | sì |
 | Theme Check ufficiale (versione 20260901): nessun errore né avviso | sì | sì |
-| Plugin Check ufficiale (versione 2.2.0): nessun errore | sì | sì |
+| Plugin Check ufficiale (versione 2.2.0): nessun errore (il plugin non è cambiato dalla 1.0.1) | sulla 1.0.1 | sulla 1.0.1 |
 | Home identica nelle due versioni (confronto delle schermate) | solo sulla 1.0.0 | solo sulla 1.0.0 |
 | Pagina creata a mano dal pattern "About": 115 blocchi, nessun avviso | solo sulla 1.0.0 | solo sulla 1.0.0 |
 

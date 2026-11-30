@@ -3,7 +3,7 @@ Contributors: grayfox86
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,11 @@ Yes. Select a block, open Advanced > Additional CSS class(es) and add one of the
 Your page, as soon as it has some content. While it is empty, the front page keeps showing the ready-made home of the theme, so the site never looks unfinished.
 
 == Changelog ==
+
+= 1.0.2 =
+* Pages with comments switched on now show their comments and the comment form.
+* Wide content (long lines of preformatted text, long addresses, large images with captions, tables, embeds) no longer makes the page scroll sideways.
+* Every translatable text goes through esc_html__() or esc_attr__(); a languages/perla.pot file is included and the theme loads its translations.
 
 = 1.0.1 =
 * Links in the patterns now look for the page they point to and stay inert until a page with that address exists, instead of leading to a "not found" page.

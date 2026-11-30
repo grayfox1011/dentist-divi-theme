@@ -1,5 +1,5 @@
 // Templates are plain .html: no translatable text here, the words live in the patterns.
-const { b, space, section, flow, row } = require('./blocks');
+const { b, space, section, row } = require('./blocks');
 const { band } = require('./patterns');
 
 const pattern = slug => b('core/pattern', { slug: `perla/${slug}` });
@@ -13,33 +13,16 @@ const page = inner => [
 
 const content = (className = 'perla-content') => b('core/post-content', { align: 'full', className, layout: { type: 'constrained' } });
 
-const comments = () => section({ name: 'Comments', tagName: 'div', bg: 'white', small: true, top: '0px', className: 'perla-comments' }, [
-  b('core/comments', {}, [
-    b('core/comments-title', { level: 2, style: { typography: { fontSize: 'clamp(24px, 2.2vw, 30px)' } } }),
-    b('core/comment-template', {}, [
-      row({ wrap: false, valign: 'top', gap: space('40'), margin: { bottom: space('50') } }, [
-        b('core/avatar', { size: 44, style: { border: { radius: '22px' } } }),
-        flow({ gap: '6px' }, [
-          row({ gap: '10px' }, [b('core/comment-author-name', { fontSize: 'small' }), b('core/comment-date', { fontSize: 'x-small' }), b('core/comment-edit-link', { fontSize: 'x-small' })]),
-          b('core/comment-content'),
-          b('core/comment-reply-link', { fontSize: 'small' }),
-        ]),
-      ]),
-    ]),
-    b('core/comments-pagination', {}, [b('core/comments-pagination-previous'), b('core/comments-pagination-numbers'), b('core/comments-pagination-next')]),
-    b('core/post-comments-form'),
-  ]),
-]);
-
 const TEMPLATES = {
   'front-page': page([pattern('front-page')]),
 
   page: page([
     band([b('core/post-title', { level: 1, textAlign: 'center', className: 'perla-split' })]),
     content(),
+    pattern('comments'),
   ]),
 
-  'page-no-title': page([content()]),
+  'page-no-title': page([content(), pattern('comments')]),
 
   single: page([
     band([
@@ -51,7 +34,7 @@ const TEMPLATES = {
       content('perla-post'),
       b('core/post-terms', { term: 'post_tag', className: 'perla-tags' }),
     ]),
-    comments(),
+    pattern('comments'),
     pattern('post-footer'),
   ]),
 

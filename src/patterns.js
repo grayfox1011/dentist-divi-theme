@@ -518,6 +518,25 @@ const notFound = () => section({ name: 'Not found', tagName: 'div', bg: 'mist', 
 const searchHeader = () => band([eyebrow(t('Search'), { align: 'center' }), b('core/query-title', { type: 'search', level: 1, textAlign: 'center' }), b('core/search', { label: ta('Search'), showLabel: false, placeholder: ta('Search the site…'), buttonText: ta('Search'), className: 'perla-search' })]);
 
 
+// Comments and the form to write one: under articles, and under pages whose comments are switched on.
+const comments = () => section({ name: 'Comments', tagName: 'div', bg: 'white', small: true, top: '0px', className: 'perla-comments' }, [
+  b('core/comments', {}, [
+    b('core/comments-title', { level: 2, style: { typography: { fontSize: 'clamp(24px, 2.2vw, 30px)' } } }),
+    b('core/comment-template', {}, [
+      row({ wrap: false, valign: 'top', gap: space('40'), margin: { bottom: space('50') } }, [
+        b('core/avatar', { size: 44, style: { border: { radius: '22px' } } }),
+        flow({ gap: '6px' }, [
+          row({ gap: '10px' }, [b('core/comment-author-name', { fontSize: 'small' }), b('core/comment-date', { fontSize: 'x-small' }), b('core/comment-edit-link', { fontSize: 'x-small' })]),
+          b('core/comment-content'),
+          b('core/comment-reply-link', { fontSize: 'small' }),
+        ]),
+      ]),
+    ]),
+    b('core/comments-pagination', {}, [b('core/comments-pagination-previous'), b('core/comments-pagination-numbers'), b('core/comments-pagination-next')]),
+    b('core/post-comments-form'),
+  ]),
+]);
+
 const FRONT_PAGE = ['hero', 'stats', 'services', 'about', 'steps', 'before-after', 'team', 'testimonials', 'latest-posts', 'faq', 'cta'];
 
 const ref = slug => b('core/pattern', { slug: `perla/${slug}` });
@@ -581,6 +600,7 @@ const PATTERNS = [
     ],
     otherwise: FRONT_PAGE.map(slug => ref(slug)),
   },
+  { slug: 'comments', title: 'Comments', inserter: false, when: 'perla_mei_ling()', blocks: [comments()] },
   hidden('blog-header', 'Blog header', blogHeader()),
   hidden('posts-loop', 'Posts of the current page', postsLoop()),
   hidden('post-footer', 'After a post', postFooter()),

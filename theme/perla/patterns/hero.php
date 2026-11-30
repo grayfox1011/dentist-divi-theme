@@ -38,7 +38,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"heading","fontSize":"small"} -->
-<p class="has-heading-color has-text-color has-small-font-size"><?php echo wp_kses_post( __( '<strong>4.9 out of 5</strong> · from 312 patient reviews', 'perla' ) ); ?></p>
+<p class="has-heading-color has-text-color has-small-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( '%1$s4.9 out of 5%2$s · from 312 patient reviews', 'perla' ), '<strong>', '</strong>' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->

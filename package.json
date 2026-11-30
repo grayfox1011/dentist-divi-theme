@@ -10,7 +10,9 @@
     "check": "node tools/check.js",
     "check:motion": "node tools/motion-check.js",
     "check:starter": "node tools/starter-check.js",
-    "package": "bash bin/package.sh"
+    "package": "bash bin/package.sh",
+    "check:unit": "node tools/unit-check.js",
+    "pot": "bash bin/pot.sh"
   },
   "devDependencies": {
     "playwright": "^1.50.0"

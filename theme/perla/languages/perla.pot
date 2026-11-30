@@ -1,0 +1,2408 @@
+# Copyright (C) 2026 Fontana Jonathan
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Perla 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/perla\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T16:42:30+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: perla\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Perla"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Perla is a bright, friendly block theme for dental clinics, orthodontists and other small health practices. The home page is ready as soon as the theme is active: a hero with opening hours, treatment cards, a \"how we work\" section, first-visit steps, a before and after slider, team, reviews, latest posts, frequent questions and a booking banner. Fifteen page patterns (Home, About, Team, Treatments, single treatments, Prices, First visit, Questions, Reviews, Contact) and twenty-five section patterns build the rest of the site in a few clicks. Everything is made of core blocks, so colours, fonts and every text can be changed in the Site Editor. Gentle scroll animations are included and are switched off automatically for visitors who prefer reduced motion."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Fontana Jonathan"
+msgstr ""
+
+#: functions.php:29
+msgid "Eyebrow"
+msgstr ""
+
+#: functions.php:30
+msgid "Check marks"
+msgstr ""
+
+#: functions.php:32
+msgid "Light"
+msgstr ""
+
+#: functions.php:33
+msgid "Ghost"
+msgstr ""
+
+#: functions.php:35
+msgid "Card"
+msgstr ""
+
+#: functions.php:36
+msgid "Outlined circles"
+msgstr ""
+
+#: functions.php:57
+msgid "Perla sections"
+msgstr ""
+
+#: functions.php:58
+msgid "Ready-made sections: hero, treatments, team, reviews, questions and more."
+msgstr ""
+
+#: functions.php:65
+msgid "Perla pages"
+msgstr ""
+
+#: functions.php:66
+msgid "Whole pages: Home, About, Treatments, Prices, Team, Contact and more."
+msgstr ""
+
+#: functions.php:127
+msgid "Drag to compare before and after"
+msgstr ""
+
+#: functions.php:141
+msgid "Animations"
+msgstr ""
+
+#: functions.php:142
+msgid "Visitors who ask their device for reduced motion never see the animations, whatever you choose here."
+msgstr ""
+
+#: functions.php:148
+msgid "Animate sections as they scroll into view"
+msgstr ""
+
+#: functions.php:149
+msgid "Smooth scrolling with the mouse wheel"
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern title"
+msgid "Photo and text with checklist"
+msgstr ""
+
+#: patterns/about.php:14
+#: patterns/location.php:14
+msgid "One of our treatment rooms"
+msgstr ""
+
+#: patterns/about.php:20
+msgid "How we work"
+msgstr ""
+
+#: patterns/about.php:24
+msgid "Longer appointments, plainer answers"
+msgstr ""
+
+#: patterns/about.php:28
+msgid "Most of what makes a dental visit stressful is not knowing what is coming. So we book 45 minutes for a first visit, show you your X-rays on screen and explain what we see in normal words. Nothing gets done until you have seen the price."
+msgstr ""
+
+#: patterns/about.php:33
+msgid "Numbing gel before every injection"
+msgstr ""
+
+#: patterns/about.php:37
+msgid "Digital X-rays and a 3D scanner in the studio"
+msgstr ""
+
+#: patterns/about.php:41
+msgid "A written quote first, and payment plans of up to 12 months"
+msgstr ""
+
+#: patterns/about.php:45
+msgid "Open until 7pm on weekdays and on Saturday mornings"
+msgstr ""
+
+#: patterns/about.php:51
+msgid "Meet the team"
+msgstr ""
+
+#: patterns/about.php:55
+#: patterns/page-about.php:16
+#: patterns/story.php:14
+msgid "Our story"
+msgstr ""
+
+#: patterns/before-after.php
+msgctxt "Pattern title"
+msgid "Before and after slider"
+msgstr ""
+
+#: patterns/before-after.php:14
+#: patterns/page-services.php:214
+msgid "Before and after"
+msgstr ""
+
+#: patterns/before-after.php:18
+#: patterns/page-services.php:218
+msgid "See the difference for yourself"
+msgstr ""
+
+#: patterns/before-after.php:22
+#: patterns/page-services.php:222
+msgid "Drag the handle across the photo. At your consultation we can show you more cases like yours, so you know what to expect before you decide anything."
+msgstr ""
+
+#: patterns/before-after.php:27
+#: patterns/page-services.php:227
+msgid "Whitening"
+msgstr ""
+
+#: patterns/before-after.php:31
+#: patterns/page-services.php:231
+msgid "Veneers and bonding"
+msgstr ""
+
+#: patterns/before-after.php:35
+#: patterns/page-prices.php:64
+#: patterns/page-services.php:235
+#: patterns/price-list.php:62
+msgid "Clear aligners"
+msgstr ""
+
+#: patterns/before-after.php:41
+#: patterns/page-services.php:241
+msgid "See all treatments"
+msgstr ""
+
+#: patterns/before-after.php:49
+#: patterns/page-services.php:249
+msgid "A smile before whitening"
+msgstr ""
+
+#: patterns/before-after.php:49
+#: patterns/page-services.php:249
+msgid "Before"
+msgstr ""
+
+#: patterns/before-after.php:53
+#: patterns/page-services.php:253
+msgid "The same smile after whitening"
+msgstr ""
+
+#: patterns/before-after.php:53
+#: patterns/page-services.php:253
+msgid "After"
+msgstr ""
+
+#: patterns/blog-header.php
+msgctxt "Pattern title"
+msgid "Blog header"
+msgstr ""
+
+#: patterns/blog-header.php:12
+#: patterns/footer.php:57
+msgid "Journal"
+msgstr ""
+
+#: patterns/blog-header.php:16
+msgid "Notes from the studio"
+msgstr ""
+
+#: patterns/blog-header.php:20
+msgid "Short answers to the questions we are asked most, written by the team."
+msgstr ""
+
+#: patterns/bring.php
+msgctxt "Pattern title"
+msgid "Photo and checklist"
+msgstr ""
+
+#: patterns/bring.php:14
+#: patterns/page-first-visit.php:18
+msgid "Before you come"
+msgstr ""
+
+#: patterns/bring.php:18
+#: patterns/page-first-visit.php:22
+msgid "What to bring"
+msgstr ""
+
+#: patterns/bring.php:22
+#: patterns/page-first-visit.php:26
+msgid "Nothing complicated. If you forget something, we will sort it out at the front desk."
+msgstr ""
+
+#: patterns/bring.php:27
+#: patterns/page-first-visit.php:31
+msgid "A photo ID and your insurance card, if you have one"
+msgstr ""
+
+#: patterns/bring.php:31
+#: patterns/page-first-visit.php:35
+msgid "A list of any medication you take"
+msgstr ""
+
+#: patterns/bring.php:35
+#: patterns/page-first-visit.php:39
+msgid "Earlier X-rays, if they are less than two years old"
+msgstr ""
+
+#: patterns/bring.php:39
+#: patterns/page-first-visit.php:43
+msgid "Your questions: there is time for them"
+msgstr ""
+
+#: patterns/bring.php:46
+#: patterns/page-about.php:46
+#: patterns/page-first-visit.php:50
+#: patterns/story.php:44
+msgid "A dentist’s chair in a quiet treatment room"
+msgstr ""
+
+#: patterns/comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact details"
+msgstr ""
+
+#: patterns/contact.php:20
+#: patterns/footer.php:96
+#: patterns/page-contact.php:22
+msgid "Visit us"
+msgstr ""
+
+#: patterns/contact.php:24
+#: patterns/footer.php:100
+#: patterns/header.php:18
+#: patterns/hero.php:97
+#: patterns/location.php:28
+#: patterns/page-contact.php:26
+msgid "128 Harbor Street, Springfield, IL"
+msgstr ""
+
+#: patterns/contact.php:36
+#: patterns/page-contact.php:38
+msgid "Call us"
+msgstr ""
+
+#: patterns/contact.php:52
+#: patterns/page-contact.php:54
+msgid "Email us"
+msgstr ""
+
+#: patterns/contact.php:68
+#: patterns/hero.php:61
+#: patterns/hours.php:14
+#: patterns/page-contact.php:70
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/contact.php:72
+#: patterns/footer.php:104
+#: patterns/header.php:14
+#: patterns/hero.php:65
+#: patterns/page-contact.php:74
+msgid "Mon–Fri 8am–7pm · Sat 9am–2pm"
+msgstr ""
+
+#: patterns/contact.php:78
+#: patterns/page-contact.php:80
+msgid "In pain? Call before 3pm and we will see you today. We are closed on Sundays, and there is free parking behind the building."
+msgstr ""
+
+#: patterns/contact.php:85
+#: patterns/page-contact.php:87
+msgid "Request an appointment"
+msgstr ""
+
+#: patterns/contact.php:89
+#: patterns/page-contact.php:91
+msgid "Tell us what you need and when you are free. We will call you back to confirm a time."
+msgstr ""
+
+#: patterns/contact.php:94
+#: patterns/page-contact.php:96
+msgid "Call the studio"
+msgstr ""
+
+#: patterns/contact.php:98
+#: patterns/page-contact.php:100
+msgid "Write to us"
+msgstr ""
+
+#: patterns/contact.php:103
+#: patterns/page-contact.php:105
+msgid "Would you rather have a form here? Add the form block of your favourite form plugin in place of these buttons."
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern title"
+msgid "Call to action"
+msgstr ""
+
+#: patterns/cta.php:14
+#: patterns/page-about.php:118
+#: patterns/page-reviews.php:244
+#: patterns/page-team.php:22
+msgid "Overdue for a check-up?"
+msgstr ""
+
+#: patterns/cta.php:18
+#: patterns/page-about.php:122
+#: patterns/page-reviews.php:248
+#: patterns/page-team.php:26
+msgid "Most people are. Book online in about a minute, or call and we will find a time that suits you."
+msgstr ""
+
+#: patterns/cta.php:25
+#: patterns/header-simple.php:25
+#: patterns/header.php:49
+#: patterns/hero-centered.php:26
+#: patterns/hero.php:27
+#: patterns/hours.php:31
+#: patterns/page-about.php:39
+#: patterns/page-about.php:129
+#: patterns/page-dental-implants.php:193
+#: patterns/page-dental-implants.php:235
+#: patterns/page-dental-implants.php:277
+#: patterns/page-reviews.php:255
+#: patterns/page-team.php:33
+#: patterns/pricing.php:63
+#: patterns/pricing.php:105
+#: patterns/pricing.php:147
+#: patterns/story.php:37
+msgid "Book a visit"
+msgstr ""
+
+#: patterns/emergency.php
+msgctxt "Pattern title"
+msgid "Emergency banner"
+msgstr ""
+
+#: patterns/emergency.php:14
+msgid "Toothache or a broken tooth?"
+msgstr ""
+
+#: patterns/emergency.php:18
+msgid "Call before 3pm and we will see you today, even if you are not a patient yet."
+msgstr ""
+
+#: patterns/emergency.php:24
+msgid "Call"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "Questions and answers"
+msgstr ""
+
+#: patterns/faq.php:14
+#: patterns/page-faq.php:16
+msgid "Good to know"
+msgstr ""
+
+#: patterns/faq.php:18
+#: patterns/page-faq.php:20
+msgid "Questions we hear every day"
+msgstr ""
+
+#: patterns/faq.php:22
+#: patterns/page-faq.php:24
+msgid "Can’t find yours? Call the front desk. A real person picks up."
+msgstr ""
+
+#: patterns/faq.php:26
+#: patterns/not-found.php:29
+#: patterns/page-faq.php:28
+#: patterns/page-faq.php:88
+#: patterns/page-prices.php:86
+msgid "Contact us"
+msgstr ""
+
+#: patterns/faq.php:32
+#: patterns/page-faq.php:34
+msgid "Are you taking new patients?"
+msgstr ""
+
+#: patterns/faq.php:33
+#: patterns/page-faq.php:35
+msgid "Yes. Book online or call us and we will send you a short health form you can fill in on your phone. A first visit takes about 45 minutes."
+msgstr ""
+
+#: patterns/faq.php:38
+#: patterns/page-faq.php:40
+msgid "Do you take my insurance?"
+msgstr ""
+
+#: patterns/faq.php:39
+#: patterns/page-faq.php:41
+msgid "We are in network with most major dental plans and file the claim for you. No insurance? Our membership plan covers two check-ups and two cleanings a year for a flat fee."
+msgstr ""
+
+#: patterns/faq.php:44
+#: patterns/page-faq.php:46
+msgid "I’m in pain. How fast can you see me?"
+msgstr ""
+
+#: patterns/faq.php:45
+#: patterns/page-faq.php:47
+msgid "Call as soon as we open. If you call before 3pm we will see you the same day, even if you are not a patient yet."
+msgstr ""
+
+#: patterns/faq.php:50
+#: patterns/page-faq.php:52
+msgid "How often do I really need a check-up?"
+msgstr ""
+
+#: patterns/faq.php:51
+#: patterns/page-faq.php:53
+msgid "Every six months suits most people. If your teeth and gums are in good shape we may suggest once a year; if you have gum disease, more often."
+msgstr ""
+
+#: patterns/faq.php:56
+#: patterns/page-faq.php:58
+msgid "Is whitening safe?"
+msgstr ""
+
+#: patterns/faq.php:57
+#: patterns/page-faq.php:59
+msgid "Done by a dental team, yes. We check your teeth and gums first, and we will tell you if whitening won’t work on a crown or a filling."
+msgstr ""
+
+#: patterns/faq.php:62
+#: patterns/page-faq.php:64
+msgid "What if I’m nervous?"
+msgstr ""
+
+#: patterns/faq.php:63
+#: patterns/page-faq.php:65
+msgid "Tell us when you book. We will give you a longer appointment, explain everything before we touch anything, and stop whenever you raise a hand."
+msgstr ""
+
+#: patterns/features.php
+msgctxt "Pattern title"
+msgid "Four reasons"
+msgstr ""
+
+#: patterns/features.php:13
+msgid "Why Perla"
+msgstr ""
+
+#: patterns/features.php:17
+msgid "Small things that make visits easier"
+msgstr ""
+
+#: patterns/features.php:28
+msgid "Seen the same day"
+msgstr ""
+
+#: patterns/features.php:32
+msgid "Call before 3pm with a toothache or a broken tooth and we will fit you in today."
+msgstr ""
+
+#: patterns/features.php:42
+msgid "Evenings and Saturdays"
+msgstr ""
+
+#: patterns/features.php:46
+msgid "Open until 7pm on weekdays and on Saturday mornings, so you don’t need a day off."
+msgstr ""
+
+#: patterns/features.php:56
+msgid "Prices in writing"
+msgstr ""
+
+#: patterns/features.php:60
+msgid "A written quote before anything starts, and payment plans of up to 12 months."
+msgstr ""
+
+#: patterns/features.php:70
+msgid "Good with nervous patients"
+msgstr ""
+
+#: patterns/features.php:74
+msgid "Longer appointments, numbing gel first, and we stop whenever you raise a hand."
+msgstr ""
+
+#: patterns/footer-compact.php
+msgctxt "Pattern title"
+msgid "Footer on one line"
+msgstr ""
+
+#: patterns/footer-compact.php:22
+#: patterns/footer.php:45
+msgid "About us"
+msgstr ""
+
+#: patterns/footer-compact.php:26
+#: patterns/footer.php:49
+#: patterns/footer.php:68
+#: patterns/page-cosmetic-dentistry.php:16
+#: patterns/page-dental-implants.php:16
+#: patterns/page-emergency-care.php:16
+#: patterns/page-general-dentistry.php:16
+#: patterns/page-orthodontics.php:16
+#: patterns/page-teeth-whitening.php:16
+msgid "Treatments"
+msgstr ""
+
+#: patterns/footer-compact.php:30
+#: patterns/footer.php:61
+msgid "Contact"
+msgstr ""
+
+#: patterns/footer-compact.php:34
+msgid "Privacy policy"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer with four columns"
+msgstr ""
+
+#: patterns/footer.php:22
+msgid "A small dental studio on Harbor Street, looking after Springfield families since 2010."
+msgstr ""
+
+#: patterns/footer.php:36
+msgid "Explore"
+msgstr ""
+
+#: patterns/footer.php:41
+msgid "Home"
+msgstr ""
+
+#: patterns/footer.php:53
+#: patterns/page-dental-implants.php:143
+#: patterns/page-prices.php:15
+#: patterns/price-list.php:13
+#: patterns/pricing.php:13
+msgid "Prices"
+msgstr ""
+
+#: patterns/footer.php:73
+#: patterns/page-services.php:35
+#: patterns/services.php:33
+msgid "General Dentistry"
+msgstr ""
+
+#: patterns/footer.php:77
+#: patterns/page-services.php:55
+#: patterns/services.php:53
+msgid "Cosmetic Dentistry"
+msgstr ""
+
+#: patterns/footer.php:81
+#: patterns/page-services.php:75
+#: patterns/services.php:73
+msgid "Dental Implants"
+msgstr ""
+
+#: patterns/footer.php:85
+#: patterns/page-services.php:95
+#: patterns/services.php:93
+msgid "Teeth Whitening"
+msgstr ""
+
+#: patterns/footer.php:89
+#: patterns/page-services.php:115
+#: patterns/services.php:113
+msgid "Orthodontics"
+msgstr ""
+
+#: patterns/footer.php:120
+msgid "©"
+msgstr ""
+
+#: patterns/footer.php:127
+msgid "Terms"
+msgstr ""
+
+#: patterns/front-page.php
+msgctxt "Pattern title"
+msgid "Front page"
+msgstr ""
+
+#: patterns/front-page.php:36
+#: patterns/latest-posts.php:14
+msgid "From our journal"
+msgstr ""
+
+#: patterns/front-page.php:40
+#: patterns/latest-posts.php:18
+msgid "Things patients ask us"
+msgstr ""
+
+#: patterns/front-page.php:59
+#: patterns/latest-posts.php:43
+#: patterns/post-footer.php:42
+#: patterns/posts-loop.php:24
+msgid "Read more"
+msgstr ""
+
+#: patterns/front-page.php:74
+#: patterns/latest-posts.php:50
+msgid "Your latest posts will be shown here."
+msgstr ""
+
+#: patterns/gallery.php
+msgctxt "Pattern title"
+msgid "Photo gallery"
+msgstr ""
+
+#: patterns/gallery.php:13
+msgid "Inside the studio"
+msgstr ""
+
+#: patterns/gallery.php:17
+msgid "Have a look around"
+msgstr ""
+
+#: patterns/gallery.php:21
+msgid "Four treatment rooms with daylight in every one, and a waiting room you will not spend long in."
+msgstr ""
+
+#: patterns/gallery.php:27
+msgid "A bright treatment room with a dental chair"
+msgstr ""
+
+#: patterns/gallery.php:31
+msgid "A dentist’s chair seen from the side"
+msgstr ""
+
+#: patterns/gallery.php:35
+msgid "Instruments laid out on a steel tray"
+msgstr ""
+
+#: patterns/gallery.php:39
+#: patterns/page-emergency-care.php:40
+msgid "The lamp above a dental chair"
+msgstr ""
+
+#: patterns/gallery.php:43
+msgid "A retainer on a plaster model"
+msgstr ""
+
+#: patterns/gallery.php:47
+msgid "A toothbrush with blue toothpaste"
+msgstr ""
+
+#: patterns/header-simple.php
+msgctxt "Pattern title"
+msgid "Header without top bar"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header with top bar"
+msgstr ""
+
+#: patterns/hero-centered.php
+msgctxt "Pattern title"
+msgid "Hero with centred text"
+msgstr ""
+
+#: patterns/hero-centered.php:13
+#: patterns/hero.php:14
+msgid "Family dentist in Springfield"
+msgstr ""
+
+#: patterns/hero-centered.php:17
+msgid "Dental care that fits around your life"
+msgstr ""
+
+#: patterns/hero-centered.php:21
+msgid "Evening and Saturday appointments, prices in writing and a team that explains before it drills."
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero with photo and quick info"
+msgstr ""
+
+#: patterns/hero.php:18
+msgid "The dentist you won’t put off visiting."
+msgstr ""
+
+#: patterns/hero.php:22
+msgid "A small studio on Harbor Street with four clinicians, long appointments and no lectures. Check-ups, whitening, implants and same-day emergency care, all under one roof."
+msgstr ""
+
+#: patterns/hero.php:31
+msgid "See our treatments"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/hero.php:41
+#, php-format
+msgid "%1$s4.9 out of 5%2$s · from 312 patient reviews"
+msgstr ""
+
+#: patterns/hero.php:48
+msgid "A dentist at work in a bright treatment room"
+msgstr ""
+
+#: patterns/hero.php:77
+msgid "In pain? Call before 3pm"
+msgstr ""
+
+#: patterns/hero.php:93
+msgid "Find us"
+msgstr ""
+
+#: patterns/hours.php
+msgctxt "Pattern title"
+msgid "Opening hours"
+msgstr ""
+
+#: patterns/hours.php:18
+msgid "Open when you are free"
+msgstr ""
+
+#: patterns/hours.php:22
+msgid "Early mornings, evenings until seven and Saturday mornings. Most new patients are seen within the week."
+msgstr ""
+
+#: patterns/hours.php:26
+msgid "In pain? Call before 3pm and we will see you today:"
+msgstr ""
+
+#: patterns/hours.php:40
+msgid "Monday"
+msgstr ""
+
+#: patterns/hours.php:44
+#: patterns/hours.php:54
+#: patterns/hours.php:64
+#: patterns/hours.php:74
+#: patterns/hours.php:84
+msgid "8am – 7pm"
+msgstr ""
+
+#: patterns/hours.php:50
+msgid "Tuesday"
+msgstr ""
+
+#: patterns/hours.php:60
+msgid "Wednesday"
+msgstr ""
+
+#: patterns/hours.php:70
+msgid "Thursday"
+msgstr ""
+
+#: patterns/hours.php:80
+msgid "Friday"
+msgstr ""
+
+#: patterns/hours.php:90
+msgid "Saturday"
+msgstr ""
+
+#: patterns/hours.php:94
+msgid "9am – 2pm"
+msgstr ""
+
+#: patterns/hours.php:100
+msgid "Sunday"
+msgstr ""
+
+#: patterns/hours.php:104
+msgid "Closed"
+msgstr ""
+
+#: patterns/latest-posts.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr ""
+
+#: patterns/latest-posts.php:24
+msgid "All articles"
+msgstr ""
+
+#: patterns/location.php
+msgctxt "Pattern title"
+msgid "Where we are"
+msgstr ""
+
+#: patterns/location.php:20
+msgid "Where we are"
+msgstr ""
+
+#: patterns/location.php:24
+msgid "Two doors down from the pharmacy"
+msgstr ""
+
+#: patterns/location.php:33
+msgid "Free parking behind the building"
+msgstr ""
+
+#: patterns/location.php:37
+msgid "Buses 4 and 11 stop at Harbor & 2nd"
+msgstr ""
+
+#: patterns/location.php:41
+msgid "Step-free entrance and a treatment room on the ground floor"
+msgstr ""
+
+#: patterns/location.php:47
+msgid "Open the map"
+msgstr ""
+
+#: patterns/not-found.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:16
+msgid "This page has gone missing"
+msgstr ""
+
+#: patterns/not-found.php:20
+msgid "The link may be out of date, or the page may have moved. Let’s get you back on track."
+msgstr ""
+
+#: patterns/not-found.php:25
+msgid "Back to home"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About"
+msgstr ""
+
+#: patterns/page-about.php:20
+#: patterns/story.php:18
+msgid "It started with one chair"
+msgstr ""
+
+#: patterns/page-about.php:24
+#: patterns/story.php:22
+msgid "Dr. Elena Marsh opened Perla in 2010, in a single rented room above the pharmacy on Harbor Street. The idea was simple: book enough time to actually talk to people."
+msgstr ""
+
+#: patterns/page-about.php:28
+#: patterns/story.php:26
+msgid "We have since moved downstairs and grown to four treatment rooms. Appointments are still longer than they strictly need to be, and the person who answers the phone still knows who you are."
+msgstr ""
+
+#: patterns/page-about.php:33
+#: patterns/story.php:31
+msgid "“I would rather run ten minutes late than hurry someone out of the chair.”"
+msgstr ""
+
+#: patterns/page-about.php:34
+#: patterns/story.php:32
+msgid "Dr. Elena Marsh, founder"
+msgstr ""
+
+#: patterns/page-about.php:57
+#: patterns/values.php:13
+msgid "What guides us"
+msgstr ""
+
+#: patterns/page-about.php:61
+#: patterns/values.php:17
+msgid "What we won’t compromise on"
+msgstr ""
+
+#: patterns/page-about.php:72
+#: patterns/values.php:28
+msgid "Time"
+msgstr ""
+
+#: patterns/page-about.php:76
+#: patterns/values.php:32
+msgid "First visits are 45 minutes and nobody is double-booked. If we run late, it is because someone needed us."
+msgstr ""
+
+#: patterns/page-about.php:86
+#: patterns/values.php:42
+msgid "Straight answers"
+msgstr ""
+
+#: patterns/page-about.php:90
+#: patterns/values.php:46
+msgid "You see your X-rays, hear the options, including doing nothing, and get the price in writing."
+msgstr ""
+
+#: patterns/page-about.php:100
+#: patterns/values.php:56
+msgid "Skills kept current"
+msgstr ""
+
+#: patterns/page-about.php:104
+#: patterns/values.php:60
+msgid "Every clinician here does at least 40 hours of training a year. Dentistry moves fast and so do we."
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php
+msgctxt "Pattern title"
+msgid "Treatment: Cosmetic Dentistry"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:20
+msgid "Change what bothers you, keep what’s yours"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:24
+msgid "Chipped edges, gaps, stains that whitening can’t shift. We plan every change on photos of your own face first, so nothing comes as a surprise."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:29
+#: patterns/page-cosmetic-dentistry.php:132
+#: patterns/page-dental-implants.php:29
+#: patterns/page-dental-implants.php:132
+#: patterns/page-emergency-care.php:29
+#: patterns/page-emergency-care.php:132
+#: patterns/page-general-dentistry.php:29
+#: patterns/page-general-dentistry.php:132
+#: patterns/page-orthodontics.php:29
+#: patterns/page-orthodontics.php:132
+#: patterns/page-teeth-whitening.php:29
+#: patterns/page-teeth-whitening.php:132
+msgid "Book a consultation"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:33
+#: patterns/page-emergency-care.php:33
+#: patterns/page-general-dentistry.php:33
+#: patterns/page-orthodontics.php:33
+#: patterns/page-teeth-whitening.php:33
+msgid "All treatments"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:40
+msgid "A plaster model of teeth held in an open hand"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:50
+#: patterns/page-dental-implants.php:50
+#: patterns/page-emergency-care.php:50
+#: patterns/page-general-dentistry.php:50
+#: patterns/page-orthodontics.php:50
+#: patterns/page-teeth-whitening.php:50
+msgid "What to expect"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:54
+msgid "The first appointment is a conversation. We take photos and a scan, you tell us what you would change, and we show you a preview on screen. Sometimes the answer is one small repair rather than eight veneers, and we will say so."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:58
+msgid "Bonding is usually finished in a single visit, with no drilling. Veneers take two or three: one to prepare the teeth and fit temporaries, one to fit the final ceramic."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:62
+#: patterns/page-dental-implants.php:62
+#: patterns/page-emergency-care.php:62
+#: patterns/page-general-dentistry.php:62
+#: patterns/page-orthodontics.php:62
+#: patterns/page-teeth-whitening.php:62
+msgid "Common reasons to book"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:67
+msgid "A chipped or worn front tooth"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:71
+msgid "Small gaps you have never liked"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:75
+msgid "Stains that whitening does not remove"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:79
+msgid "Teeth that look uneven in photos"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:87
+#: patterns/page-dental-implants.php:87
+#: patterns/page-emergency-care.php:87
+#: patterns/page-general-dentistry.php:87
+#: patterns/page-orthodontics.php:87
+#: patterns/page-teeth-whitening.php:87
+msgid "At a glance"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:92
+msgid "Visits"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:96
+msgid "1 to 3"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:102
+#: patterns/page-teeth-whitening.php:102
+msgid "Time off needed"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:106
+#: patterns/page-teeth-whitening.php:106
+msgid "None"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:112
+#: patterns/page-teeth-whitening.php:112
+msgid "Results last"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:116
+msgid "10 years or more"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:122
+#: patterns/page-dental-implants.php:122
+#: patterns/page-emergency-care.php:122
+#: patterns/page-general-dentistry.php:122
+#: patterns/page-orthodontics.php:122
+#: patterns/page-teeth-whitening.php:122
+msgid "From"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:126
+msgid "$350 per tooth"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:143
+#: patterns/page-dental-implants.php:287
+#: patterns/page-emergency-care.php:143
+#: patterns/page-general-dentistry.php:143
+#: patterns/page-orthodontics.php:143
+#: patterns/page-teeth-whitening.php:143
+#: patterns/testimonials.php:13
+msgid "What patients say"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:147
+#: patterns/page-dental-implants.php:291
+#: patterns/page-emergency-care.php:147
+#: patterns/page-general-dentistry.php:147
+#: patterns/page-orthodontics.php:147
+#: patterns/page-teeth-whitening.php:147
+#: patterns/testimonials.php:17
+msgid "In our patients’ words"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:159
+#: patterns/page-dental-implants.php:303
+#: patterns/page-emergency-care.php:159
+#: patterns/page-general-dentistry.php:159
+#: patterns/page-orthodontics.php:159
+#: patterns/page-reviews.php:33
+#: patterns/page-teeth-whitening.php:159
+#: patterns/testimonials.php:29
+msgid "“I hadn’t seen a dentist in nine years and expected a lecture. Dr. Marsh just asked what had kept me away, and we went from there. Three visits later, I’m all caught up.”"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:170
+#: patterns/page-dental-implants.php:314
+#: patterns/page-emergency-care.php:170
+#: patterns/page-general-dentistry.php:170
+#: patterns/page-orthodontics.php:170
+#: patterns/page-reviews.php:44
+#: patterns/page-teeth-whitening.php:170
+#: patterns/testimonials.php:40
+msgid "Hannah R."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:174
+#: patterns/page-dental-implants.php:318
+#: patterns/page-emergency-care.php:174
+#: patterns/page-general-dentistry.php:174
+#: patterns/page-orthodontics.php:174
+#: patterns/page-reviews.php:48
+#: patterns/page-teeth-whitening.php:174
+#: patterns/testimonials.php:44
+msgid "Patient since 2019"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:187
+#: patterns/page-dental-implants.php:331
+#: patterns/page-emergency-care.php:187
+#: patterns/page-general-dentistry.php:187
+#: patterns/page-orthodontics.php:187
+#: patterns/page-reviews.php:61
+#: patterns/page-teeth-whitening.php:187
+#: patterns/testimonials.php:57
+msgid "“Chipped a front tooth on a Friday afternoon. They saw me at 4:30 and I walked out an hour later with it fixed.”"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:198
+#: patterns/page-dental-implants.php:342
+#: patterns/page-emergency-care.php:198
+#: patterns/page-general-dentistry.php:198
+#: patterns/page-orthodontics.php:198
+#: patterns/page-reviews.php:72
+#: patterns/page-teeth-whitening.php:198
+#: patterns/testimonials.php:68
+msgid "Marcus T."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:202
+#: patterns/page-dental-implants.php:346
+#: patterns/page-emergency-care.php:202
+#: patterns/page-general-dentistry.php:202
+#: patterns/page-orthodontics.php:202
+#: patterns/page-prices.php:44
+#: patterns/page-reviews.php:76
+#: patterns/page-teeth-whitening.php:202
+#: patterns/price-list.php:42
+#: patterns/testimonials.php:72
+msgid "Emergency visit"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:215
+#: patterns/page-dental-implants.php:359
+#: patterns/page-emergency-care.php:215
+#: patterns/page-general-dentistry.php:215
+#: patterns/page-orthodontics.php:215
+#: patterns/page-reviews.php:89
+#: patterns/page-teeth-whitening.php:215
+#: patterns/testimonials.php:85
+msgid "“Our two kids ask when they are going back. I don’t fully understand it, but I’ll take it.”"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:226
+#: patterns/page-dental-implants.php:370
+#: patterns/page-emergency-care.php:226
+#: patterns/page-general-dentistry.php:226
+#: patterns/page-orthodontics.php:226
+#: patterns/page-reviews.php:100
+#: patterns/page-teeth-whitening.php:226
+#: patterns/testimonials.php:96
+msgid "Priya K."
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:230
+#: patterns/page-dental-implants.php:374
+#: patterns/page-emergency-care.php:230
+#: patterns/page-general-dentistry.php:230
+#: patterns/page-orthodontics.php:230
+#: patterns/page-reviews.php:104
+#: patterns/page-teeth-whitening.php:230
+#: patterns/testimonials.php:100
+msgid "Family of four"
+msgstr ""
+
+#: patterns/page-dental-implants.php
+msgctxt "Pattern title"
+msgid "Treatment: Dental Implants"
+msgstr ""
+
+#: patterns/page-dental-implants.php:20
+msgid "A missing tooth, replaced for good"
+msgstr ""
+
+#: patterns/page-dental-implants.php:24
+msgid "An implant is a small titanium post that takes the place of the root, with a ceramic crown on top. Done well, it is the closest thing to getting your own tooth back."
+msgstr ""
+
+#: patterns/page-dental-implants.php:33
+msgid "See prices"
+msgstr ""
+
+#: patterns/page-dental-implants.php:40
+msgid "Surgical instruments laid out on a steel tray"
+msgstr ""
+
+#: patterns/page-dental-implants.php:54
+msgid "We begin with a 3D scan to measure the bone and plan the exact position. Placing the implant takes about an hour under local anesthetic, and most people are back at work the next day."
+msgstr ""
+
+#: patterns/page-dental-implants.php:58
+msgid "The implant then needs three to four months to bond with the bone. You wear a temporary tooth in the meantime and come back for your custom crown once everything has healed."
+msgstr ""
+
+#: patterns/page-dental-implants.php:67
+msgid "You have lost one or more teeth"
+msgstr ""
+
+#: patterns/page-dental-implants.php:71
+msgid "A denture or bridge feels loose"
+msgstr ""
+
+#: patterns/page-dental-implants.php:75
+msgid "You want something fixed, not removable"
+msgstr ""
+
+#: patterns/page-dental-implants.php:79
+msgid "Your gums are healthy, or can be treated first"
+msgstr ""
+
+#: patterns/page-dental-implants.php:92
+msgid "Surgery"
+msgstr ""
+
+#: patterns/page-dental-implants.php:96
+msgid "About 1 hour"
+msgstr ""
+
+#: patterns/page-dental-implants.php:102
+msgid "Healing"
+msgstr ""
+
+#: patterns/page-dental-implants.php:106
+msgid "3 to 4 months"
+msgstr ""
+
+#: patterns/page-dental-implants.php:112
+msgid "Lasts"
+msgstr ""
+
+#: patterns/page-dental-implants.php:116
+msgid "20 years or more"
+msgstr ""
+
+#: patterns/page-dental-implants.php:126
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "$1,900"
+msgstr ""
+
+#: patterns/page-dental-implants.php:147
+#: patterns/pricing.php:17
+msgid "No surprises on your bill"
+msgstr ""
+
+#: patterns/page-dental-implants.php:151
+#: patterns/pricing.php:21
+msgid "These are our usual prices. Yours is confirmed in writing after the scan, before any treatment starts."
+msgstr ""
+
+#: patterns/page-dental-implants.php:159
+#: patterns/pricing.php:29
+msgid "Single implant"
+msgstr ""
+
+#: patterns/page-dental-implants.php:168
+#: patterns/pricing.php:38
+msgid "per tooth"
+msgstr ""
+
+#: patterns/page-dental-implants.php:174
+#: patterns/pricing.php:44
+msgid "3D scan and treatment plan"
+msgstr ""
+
+#: patterns/page-dental-implants.php:178
+#: patterns/pricing.php:48
+msgid "Titanium implant"
+msgstr ""
+
+#: patterns/page-dental-implants.php:182
+#: patterns/pricing.php:52
+msgid "Custom ceramic crown"
+msgstr ""
+
+#: patterns/page-dental-implants.php:186
+#: patterns/pricing.php:56
+msgid "Two follow-up visits"
+msgstr ""
+
+#: patterns/page-dental-implants.php:201
+#: patterns/pricing.php:71
+msgid "Implant bridge"
+msgstr ""
+
+#: patterns/page-dental-implants.php:210
+#: patterns/page-dental-implants.php:252
+#: patterns/pricing.php:80
+#: patterns/pricing.php:122
+msgid "from"
+msgstr ""
+
+#: patterns/page-dental-implants.php:216
+#: patterns/pricing.php:86
+msgid "Replaces 3 or 4 teeth"
+msgstr ""
+
+#: patterns/page-dental-implants.php:220
+#: patterns/pricing.php:90
+msgid "Two implants"
+msgstr ""
+
+#: patterns/page-dental-implants.php:224
+#: patterns/pricing.php:94
+msgid "Fixed ceramic bridge"
+msgstr ""
+
+#: patterns/page-dental-implants.php:228
+#: patterns/pricing.php:98
+msgid "Five-year guarantee"
+msgstr ""
+
+#: patterns/page-dental-implants.php:243
+#: patterns/pricing.php:113
+msgid "Full arch"
+msgstr ""
+
+#: patterns/page-dental-implants.php:258
+#: patterns/pricing.php:128
+msgid "A complete upper or lower arch"
+msgstr ""
+
+#: patterns/page-dental-implants.php:262
+#: patterns/pricing.php:132
+msgid "Four to six implants"
+msgstr ""
+
+#: patterns/page-dental-implants.php:266
+#: patterns/pricing.php:136
+msgid "Temporary teeth the same day"
+msgstr ""
+
+#: patterns/page-dental-implants.php:270
+#: patterns/pricing.php:140
+msgid "Payments spread over 24 months"
+msgstr ""
+
+#: patterns/page-emergency-care.php
+msgctxt "Pattern title"
+msgid "Treatment: Emergency Care"
+msgstr ""
+
+#: patterns/page-emergency-care.php:20
+msgid "In pain? We’ll see you today"
+msgstr ""
+
+#: patterns/page-emergency-care.php:24
+msgid "We keep appointments free every day for exactly this. Call before 3pm and you will be seen the same day, whether or not you are already a patient."
+msgstr ""
+
+#: patterns/page-emergency-care.php:54
+msgid "Tell us on the phone what happened and we will tell you what to do until you get here. In the chair, the first job is to get you out of pain. Then we find the cause and explain your options."
+msgstr ""
+
+#: patterns/page-emergency-care.php:58
+msgid "Often we can fix the problem on the spot. If it needs a second visit, you leave comfortable, with a clear plan and a price."
+msgstr ""
+
+#: patterns/page-emergency-care.php:67
+msgid "Toothache that keeps you awake"
+msgstr ""
+
+#: patterns/page-emergency-care.php:71
+msgid "A swollen face or gum"
+msgstr ""
+
+#: patterns/page-emergency-care.php:75
+msgid "A broken, cracked or knocked-out tooth"
+msgstr ""
+
+#: patterns/page-emergency-care.php:79
+msgid "A lost filling or crown"
+msgstr ""
+
+#: patterns/page-emergency-care.php:92
+msgid "Response"
+msgstr ""
+
+#: patterns/page-emergency-care.php:96
+msgid "Same day"
+msgstr ""
+
+#: patterns/page-emergency-care.php:102
+msgid "Call before"
+msgstr ""
+
+#: patterns/page-emergency-care.php:106
+msgid "3pm"
+msgstr ""
+
+#: patterns/page-emergency-care.php:112
+msgid "Open"
+msgstr ""
+
+#: patterns/page-emergency-care.php:116
+msgid "Monday to Saturday"
+msgstr ""
+
+#: patterns/page-emergency-care.php:126
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "$120"
+msgstr ""
+
+#: patterns/page-faq.php
+msgctxt "Pattern title"
+msgid "Questions"
+msgstr ""
+
+#: patterns/page-faq.php:76
+#: patterns/page-prices.php:74
+msgid "Costs and insurance"
+msgstr ""
+
+#: patterns/page-faq.php:80
+#: patterns/page-prices.php:78
+msgid "Questions about paying"
+msgstr ""
+
+#: patterns/page-faq.php:84
+#: patterns/page-prices.php:82
+msgid "If yours is not here, the front desk will know."
+msgstr ""
+
+#: patterns/page-faq.php:94
+#: patterns/page-prices.php:92
+msgid "How much is a first visit?"
+msgstr ""
+
+#: patterns/page-faq.php:95
+#: patterns/page-prices.php:93
+msgid "A new patient exam with X-rays is $95. If you need treatment, you get a written quote before anything is booked."
+msgstr ""
+
+#: patterns/page-faq.php:100
+#: patterns/page-prices.php:98
+msgid "Can I pay in instalments?"
+msgstr ""
+
+#: patterns/page-faq.php:101
+#: patterns/page-prices.php:99
+msgid "Yes. For treatment over $500 we offer interest-free plans of up to 12 months. We set it up at the front desk in a few minutes."
+msgstr ""
+
+#: patterns/page-faq.php:106
+#: patterns/page-prices.php:104
+msgid "Will you bill my insurance directly?"
+msgstr ""
+
+#: patterns/page-faq.php:107
+#: patterns/page-prices.php:105
+msgid "Yes, for the plans we are in network with. You pay only your share on the day and we send you a copy of the claim."
+msgstr ""
+
+#: patterns/page-faq.php:112
+#: patterns/page-prices.php:110
+msgid "Do you charge for missed appointments?"
+msgstr ""
+
+#: patterns/page-faq.php:113
+#: patterns/page-prices.php:111
+msgid "Not if you tell us the day before. For no-shows without notice we charge $40, which we waive the first time."
+msgstr ""
+
+#: patterns/page-first-visit.php
+msgctxt "Pattern title"
+msgid "First visit"
+msgstr ""
+
+#: patterns/page-general-dentistry.php
+msgctxt "Pattern title"
+msgid "Treatment: General Dentistry"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:20
+msgid "The check-up that keeps the rest simple"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:24
+msgid "A thorough exam, a professional cleaning and small repairs before they turn into big ones. Most people need us twice a year, for well under an hour."
+msgstr ""
+
+#: patterns/page-general-dentistry.php:40
+msgid "A toothbrush with a stripe of blue toothpaste"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:54
+msgid "We start by asking what has changed since last time. Then your dentist checks every tooth, your gums and your bite, and takes X-rays only when there is a reason to."
+msgstr ""
+
+#: patterns/page-general-dentistry.php:58
+msgid "Your hygienist removes the plaque and tartar that brushing can’t reach and shows you the spots you are missing. If you need a small filling, we can often do it in the same visit."
+msgstr ""
+
+#: patterns/page-general-dentistry.php:67
+msgid "It has been more than six months since your last visit"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:71
+msgid "Your gums bleed when you brush"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:75
+msgid "A tooth is sensitive to hot or cold"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:79
+msgid "You simply want to know everything is fine"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:92
+#: patterns/page-teeth-whitening.php:92
+msgid "Appointment"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:96
+msgid "45 minutes"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:102
+msgid "How often"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:106
+msgid "Every 6 months"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:112
+#: patterns/page-orthodontics.php:112
+msgid "Suitable for"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:116
+msgid "All ages"
+msgstr ""
+
+#: patterns/page-general-dentistry.php:126
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "$95"
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Home"
+msgstr ""
+
+#: patterns/page-orthodontics.php
+msgctxt "Pattern title"
+msgid "Treatment: Orthodontics"
+msgstr ""
+
+#: patterns/page-orthodontics.php:20
+msgid "Straighter teeth, on your schedule"
+msgstr ""
+
+#: patterns/page-orthodontics.php:24
+msgid "Clear aligners you take out to eat, or modern fixed braces when they will do a better job. Dr. Marin plans both from a 3D scan and shows you the expected result first."
+msgstr ""
+
+#: patterns/page-orthodontics.php:40
+msgid "A retainer on a plaster model of the teeth"
+msgstr ""
+
+#: patterns/page-orthodontics.php:54
+msgid "At the first visit we scan your teeth (no putty), take photos and talk about what you would like to change. A week later you see a step-by-step simulation and a fixed price."
+msgstr ""
+
+#: patterns/page-orthodontics.php:58
+msgid "Aligners are worn about 22 hours a day and swapped every one to two weeks. We check progress every six to eight weeks in a 15-minute visit, and fit a retainer at the end so everything stays put."
+msgstr ""
+
+#: patterns/page-orthodontics.php:67
+msgid "Crowded or overlapping teeth"
+msgstr ""
+
+#: patterns/page-orthodontics.php:71
+msgid "Gaps between your teeth"
+msgstr ""
+
+#: patterns/page-orthodontics.php:75
+msgid "Teeth that have moved since you had braces"
+msgstr ""
+
+#: patterns/page-orthodontics.php:79
+msgid "An overbite or underbite, in teens or adults"
+msgstr ""
+
+#: patterns/page-orthodontics.php:92
+msgid "Treatment"
+msgstr ""
+
+#: patterns/page-orthodontics.php:96
+msgid "6 to 18 months"
+msgstr ""
+
+#: patterns/page-orthodontics.php:102
+msgid "Check-ups"
+msgstr ""
+
+#: patterns/page-orthodontics.php:106
+msgid "Every 6 to 8 weeks"
+msgstr ""
+
+#: patterns/page-orthodontics.php:116
+msgid "Ages 12 and up"
+msgstr ""
+
+#: patterns/page-orthodontics.php:126
+msgid "$2,400"
+msgstr ""
+
+#: patterns/page-prices.php
+msgctxt "Pattern title"
+msgid "Prices"
+msgstr ""
+
+#: patterns/page-prices.php:19
+#: patterns/price-list.php:17
+msgid "What things cost"
+msgstr ""
+
+#: patterns/page-prices.php:23
+#: patterns/price-list.php:21
+msgid "These are our usual prices. Yours is confirmed in writing before any treatment starts."
+msgstr ""
+
+#: patterns/page-prices.php:30
+#: patterns/price-list.php:28
+msgid "Check-ups and hygiene"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "New patient exam with X-rays"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "Routine check-up"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "$65"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "Cleaning with the hygienist"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "$110"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "Fluoride treatment"
+msgstr ""
+
+#: patterns/page-prices.php:34
+#: patterns/price-list.php:32
+msgid "$35"
+msgstr ""
+
+#: patterns/page-prices.php:40
+#: patterns/price-list.php:38
+msgid "Repairs"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "White filling"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "from $160"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "Root canal treatment"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "from $690"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "Crown"
+msgstr ""
+
+#: patterns/page-prices.php:44
+#: patterns/price-list.php:42
+msgid "from $980"
+msgstr ""
+
+#: patterns/page-prices.php:50
+#: patterns/price-list.php:48
+msgid "Cosmetic"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/price-list.php:52
+msgid "Whitening in the studio"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/page-teeth-whitening.php:126
+#: patterns/price-list.php:52
+msgid "$290"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/price-list.php:52
+msgid "Composite bonding, per tooth"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/price-list.php:52
+msgid "from $350"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/price-list.php:52
+msgid "Porcelain veneer, per tooth"
+msgstr ""
+
+#: patterns/page-prices.php:54
+#: patterns/price-list.php:52
+msgid "from $950"
+msgstr ""
+
+#: patterns/page-prices.php:60
+#: patterns/price-list.php:58
+msgid "Implants and orthodontics"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "Single implant with crown"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "from $2,400"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "Fixed braces"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "from $3,200"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "Retainers"
+msgstr ""
+
+#: patterns/page-prices.php:64
+#: patterns/price-list.php:62
+msgid "$180"
+msgstr ""
+
+#: patterns/page-reviews.php
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Reviews"
+msgstr ""
+
+#: patterns/page-reviews.php:17
+msgid "Reviews"
+msgstr ""
+
+#: patterns/page-reviews.php:21
+msgid "More from our patients"
+msgstr ""
+
+#: patterns/page-reviews.php:117
+msgid "“I have a real fear of needles. They used the numbing gel, talked me through it, and I honestly did not feel the injection.”"
+msgstr ""
+
+#: patterns/page-reviews.php:128
+msgid "Daniel W."
+msgstr ""
+
+#: patterns/page-reviews.php:132
+msgid "Patient since 2021"
+msgstr ""
+
+#: patterns/page-reviews.php:145
+msgid "“The quote for my implant was the price I paid. No extras at the end, which after my last dentist felt like a small miracle.”"
+msgstr ""
+
+#: patterns/page-reviews.php:156
+msgid "Rosa M."
+msgstr ""
+
+#: patterns/page-reviews.php:160
+msgid "Implant patient"
+msgstr ""
+
+#: patterns/page-reviews.php:173
+msgid "“Saturday appointments mean I no longer use holiday days for the dentist. The cleaning took 40 minutes and I was home by ten.”"
+msgstr ""
+
+#: patterns/page-reviews.php:184
+msgid "Tom B."
+msgstr ""
+
+#: patterns/page-reviews.php:188
+msgid "Patient since 2017"
+msgstr ""
+
+#: patterns/page-reviews.php:204
+#: patterns/stats.php:18
+msgid "Years on Harbor Street"
+msgstr ""
+
+#: patterns/page-reviews.php:214
+#: patterns/stats.php:28
+msgid "Clinicians, the same faces every visit"
+msgstr ""
+
+#: patterns/page-reviews.php:224
+#: patterns/stats.php:38
+msgid "Average of 312 patient reviews"
+msgstr ""
+
+#: patterns/page-reviews.php:234
+#: patterns/stats.php:48
+msgid "Minutes for a first visit, never rushed"
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Treatments"
+msgstr ""
+
+#: patterns/page-services.php:15
+#: patterns/services.php:13
+msgid "What we do"
+msgstr ""
+
+#: patterns/page-services.php:19
+#: patterns/services.php:17
+msgid "Most things teeth need, we do here"
+msgstr ""
+
+#: patterns/page-services.php:23
+#: patterns/services.php:21
+msgid "No trips across town for the everyday treatments. And if we think someone else would do a better job, we will tell you."
+msgstr ""
+
+#: patterns/page-services.php:39
+#: patterns/services.php:37
+msgid "Check-ups, cleanings and fillings: the unglamorous visits that save you from the expensive ones."
+msgstr ""
+
+#: patterns/page-services.php:44
+#: patterns/page-services.php:64
+#: patterns/page-services.php:84
+#: patterns/page-services.php:104
+#: patterns/page-services.php:124
+#: patterns/page-services.php:144
+#: patterns/services.php:42
+#: patterns/services.php:62
+#: patterns/services.php:82
+#: patterns/services.php:102
+#: patterns/services.php:122
+#: patterns/services.php:142
+msgid "Learn more"
+msgstr ""
+
+#: patterns/page-services.php:59
+#: patterns/services.php:57
+msgid "Veneers, bonding and reshaping, planned on photos of your own face so you see the result before we start."
+msgstr ""
+
+#: patterns/page-services.php:79
+#: patterns/services.php:77
+msgid "A fixed replacement for a missing tooth. It looks natural and you brush it like any other."
+msgstr ""
+
+#: patterns/page-services.php:99
+#: patterns/services.php:97
+msgid "One visit of about an hour. We check your enamel first and tell you honestly how white is realistic."
+msgstr ""
+
+#: patterns/page-services.php:119
+#: patterns/services.php:117
+msgid "Clear aligners and braces for teens and adults, with a quick check every six to eight weeks."
+msgstr ""
+
+#: patterns/page-services.php:135
+#: patterns/services.php:133
+msgid "Emergency Care"
+msgstr ""
+
+#: patterns/page-services.php:139
+#: patterns/services.php:137
+msgid "Toothache, swelling or a broken tooth: call before 3pm and we will see you the same day."
+msgstr ""
+
+#: patterns/page-services.php:153
+#: patterns/steps.php:13
+msgid "Your first visit"
+msgstr ""
+
+#: patterns/page-services.php:157
+#: patterns/steps.php:17
+msgid "What happens when you book"
+msgstr ""
+
+#: patterns/page-services.php:161
+#: patterns/steps.php:21
+msgid "No forms to print and no surprise bills. This is the whole process."
+msgstr ""
+
+#: patterns/page-services.php:172
+#: patterns/steps.php:32
+msgid "Book a time"
+msgstr ""
+
+#: patterns/page-services.php:176
+#: patterns/steps.php:36
+msgid "Online or by phone. New patients usually get an appointment within the week, and we text you a reminder the day before."
+msgstr ""
+
+#: patterns/page-services.php:186
+#: patterns/steps.php:46
+msgid "Meet your dentist"
+msgstr ""
+
+#: patterns/page-services.php:190
+#: patterns/steps.php:50
+msgid "45 minutes for a full check, X-rays if you need them and time for your questions. Bring a list."
+msgstr ""
+
+#: patterns/page-services.php:200
+#: patterns/steps.php:60
+msgid "Get a written plan"
+msgstr ""
+
+#: patterns/page-services.php:204
+#: patterns/steps.php:64
+msgid "You leave knowing what we found, what we would do about it and what it costs. Then you decide."
+msgstr ""
+
+#: patterns/page-team.php
+#: patterns/team.php
+msgctxt "Pattern title"
+msgid "Team"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php
+msgctxt "Pattern title"
+msgid "Treatment: Teeth Whitening"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:20
+msgid "A few shades lighter in about an hour"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:24
+msgid "Coffee, tea, red wine and time all leave their mark. Professional whitening lifts those stains safely, and we tell you beforehand how much difference to expect."
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:40
+msgid "Close-up of a bright smile"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:54
+msgid "We check your teeth and gums, note your starting shade and protect your gums with a barrier. The whitening gel goes on in three rounds of 15 minutes. Bring headphones."
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:58
+msgid "Some sensitivity for a day or two is normal and passes on its own. You go home with custom trays and a little gel for top-ups, which keeps the result going for a year or two."
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:67
+msgid "Your teeth have yellowed over the years"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:71
+msgid "You have an event coming up"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:75
+msgid "Whitening toothpaste has not done much"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:79
+msgid "You have no untreated cavities or gum problems"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:96
+msgid "60 to 75 minutes"
+msgstr ""
+
+#: patterns/page-teeth-whitening.php:116
+msgid "1 to 2 years"
+msgstr ""
+
+#: patterns/post-footer.php
+msgctxt "Pattern title"
+msgid "After a post"
+msgstr ""
+
+#: patterns/post-footer.php:11
+msgid "Previous article"
+msgstr ""
+
+#: patterns/post-footer.php:13
+msgid "Next article"
+msgstr ""
+
+#: patterns/post-footer.php:20
+msgid "Keep reading"
+msgstr ""
+
+#: patterns/post-footer.php:24
+msgid "More from our journal"
+msgstr ""
+
+#: patterns/posts-loop.php
+msgctxt "Pattern title"
+msgid "Posts of the current page"
+msgstr ""
+
+#: patterns/posts-loop.php:39
+msgid "Nothing was found here. Try another search, or go back to the home page."
+msgstr ""
+
+#: patterns/price-list.php
+msgctxt "Pattern title"
+msgid "Price list"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern title"
+msgid "Price table"
+msgstr ""
+
+#: patterns/review-featured.php
+msgctxt "Pattern title"
+msgid "One review in large type"
+msgstr ""
+
+#: patterns/review-featured.php:17
+msgid "“I put off going for six years because I was embarrassed. Nobody here made me feel that way. Two months later I smile in photos again.”"
+msgstr ""
+
+#: patterns/review-featured.php:21
+msgid "Laura S."
+msgstr ""
+
+#: patterns/review-featured.php:21
+msgid "Patient since 2022"
+msgstr ""
+
+#: patterns/search-header.php
+msgctxt "Pattern title"
+msgid "Search header"
+msgstr ""
+
+#: patterns/search-header.php:12
+#: patterns/search-header.php:17
+msgid "Search"
+msgstr ""
+
+#: patterns/search-header.php:17
+msgid "Search the site…"
+msgstr ""
+
+#: patterns/services.php
+msgctxt "Pattern title"
+msgid "Treatment cards"
+msgstr ""
+
+#: patterns/services.php:149
+msgid "All treatments and prices"
+msgstr ""
+
+#: patterns/stats.php
+msgctxt "Pattern title"
+msgid "Numbers"
+msgstr ""
+
+#: patterns/steps.php
+msgctxt "Pattern title"
+msgid "Three steps"
+msgstr ""
+
+#: patterns/story.php
+msgctxt "Pattern title"
+msgid "Story with quote"
+msgstr ""
+
+#: patterns/team-photos.php
+msgctxt "Pattern title"
+msgid "Team with photos"
+msgstr ""
+
+#: patterns/team-photos.php:13
+#: patterns/team.php:13
+msgid "The team"
+msgstr ""
+
+#: patterns/team-photos.php:17
+#: patterns/team.php:17
+msgid "The people you will meet"
+msgstr ""
+
+#: patterns/team-photos.php:21
+#: patterns/team.php:21
+msgid "Four clinicians and a front desk that knows your name. Most of us have worked together for more than ten years."
+msgstr ""
+
+#: patterns/team-photos.php:28
+#: patterns/team-photos.php:46
+#: patterns/team-photos.php:64
+#: patterns/team-photos.php:82
+msgid "Portrait"
+msgstr ""
+
+#: patterns/team-photos.php:32
+#: patterns/team.php:34
+msgid "Dr. Elena Marsh"
+msgstr ""
+
+#: patterns/team-photos.php:36
+#: patterns/team.php:38
+msgid "Lead dentist & founder"
+msgstr ""
+
+#: patterns/team-photos.php:40
+#: patterns/team.php:42
+msgid "Opened Perla in 2010. Sees nervous patients first thing in the morning, when the studio is quiet."
+msgstr ""
+
+#: patterns/team-photos.php:50
+#: patterns/team.php:54
+msgid "Dr. Daniel Okafor"
+msgstr ""
+
+#: patterns/team-photos.php:54
+#: patterns/team.php:58
+msgid "Implant dentist"
+msgstr ""
+
+#: patterns/team-photos.php:58
+#: patterns/team.php:62
+msgid "Places and restores implants, and explains every step on a model before he starts."
+msgstr ""
+
+#: patterns/team-photos.php:68
+#: patterns/team.php:74
+msgid "Dr. Sofia Marin"
+msgstr ""
+
+#: patterns/team-photos.php:72
+#: patterns/team.php:78
+msgid "Orthodontist"
+msgstr ""
+
+#: patterns/team-photos.php:76
+#: patterns/team.php:82
+msgid "Aligners and braces for teens and adults. In the studio on Tuesdays and Thursdays."
+msgstr ""
+
+#: patterns/team-photos.php:86
+#: patterns/team.php:94
+msgid "Maya Chen"
+msgstr ""
+
+#: patterns/team-photos.php:90
+#: patterns/team.php:98
+msgid "Dental hygienist"
+msgstr ""
+
+#: patterns/team-photos.php:94
+#: patterns/team.php:102
+msgid "Cleanings and gum care. Her regulars say she has the lightest hands in Springfield."
+msgstr ""
+
+#: patterns/values.php
+msgctxt "Pattern title"
+msgid "Three values"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Primary – Hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Body Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft Blue Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Light Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Borders"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rating Stars"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Plus Jakarta Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Page Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Card Padding"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Lift"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
