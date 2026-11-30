@@ -186,6 +186,13 @@ recensioni negative per questo tipo di prodotto.
 - Non riutilizzare immagini, icone o testi del kit Figma: il design di Perla è originale e ne
   riprende solo l'impostazione generale.
 - Il child theme è GPL. I layout possono avere la licenza che scegli: indicala nel pacchetto.
+- **Se pubblichi temi su WordPress.org, questo pacchetto così com'è non va venduto.** Le regole
+  per gli autori (<https://make.wordpress.org/themes/handbook/review/required/>, punto 14)
+  chiedono che tutto ciò che un autore distribuisce altrove sia compatibile al 100% con la GPL, e
+  che la pagina di vendita lo dica. Qui due cose non lo sono: le foto demo (licenza Pexels) e la
+  libreria GSAP (licenza propria di GSAP). Prima di metterlo in vendita con lo stesso nome con
+  cui hai inviato Perla a WordPress.org vanno sostituite, come nel tema a blocchi (foto CC0,
+  animazioni senza GSAP), i layout vanno dichiarati GPL e l'inserzione deve riportare la licenza.
 - **Foto demo.** Vengono tutte da Pexels. La pagina della licenza
   (<https://www.pexels.com/license/>) dice che sono gratuite, che l'attribuzione non è richiesta
   e che si possono modificare, e tra gli esempi di uso cita "a template you sell". Vieta di
