@@ -3,13 +3,15 @@
 const tokens = new Map();
 let counter = 0;
 
-const token = (kind, value) => {
-  const key = `${kind}:${value}`;
-  if (!tokens.has(key)) tokens.set(key, { kind, value, id: `PERLATOKEN${String(++counter).padStart(4, '0')}X` });
+const token = (kind, value, note = '') => {
+  const key = `${kind}:${value}:${note}`;
+  if (!tokens.has(key)) tokens.set(key, { kind, value, note, id: `PERLATOKEN${String(++counter).padStart(4, '0')}X` });
   return tokens.get(key).id;
 };
 
 const t = text => token('text', text);
+// Sample data that is not a sentence (a phone number, a price, initials): the note tells translators what it is.
+const sample = (text, note) => token('sample', text, note);
 const th = html => token('html', html);
 const ta = text => token('attr', text);
 const url = path => token('url', path);
@@ -180,4 +182,4 @@ function image(file, o = {}) {
 
 const icon = (name, o = {}) => image(`icon-${name}.svg`, { className: ['perla-icon', o.small ? 'perla-icon-small' : '', o.className].filter(Boolean).join(' '), width: o.small ? '20px' : '26px', height: o.small ? '20px' : '26px' });
 
-module.exports = { b, t, th, ta, url, img, privacy, tokens, space, sides, section, flow, stack, row, grid, columns, column, card, heading, paragraph, eyebrow, lead, small, buttons, button, arrowLink, list, checks, image, icon };
+module.exports = { b, t, th, ta, sample, url, img, privacy, tokens, space, sides, section, flow, stack, row, grid, columns, column, card, heading, paragraph, eyebrow, lead, small, buttons, button, arrowLink, list, checks, image, icon };

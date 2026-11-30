@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Perla 1.0.2\n"
+"Project-Id-Version: Perla 1.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/perla\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T16:42:30+00:00\n"
+"POT-Creation-Date: 2026-11-30T17:25:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: perla\n"
@@ -94,13 +94,14 @@ msgctxt "Pattern title"
 msgid "Photo and text with checklist"
 msgstr ""
 
+#: patterns/about.php:10
+#: patterns/about.php:20
+msgid "How we work"
+msgstr ""
+
 #: patterns/about.php:14
 #: patterns/location.php:14
 msgid "One of our treatment rooms"
-msgstr ""
-
-#: patterns/about.php:20
-msgid "How we work"
 msgstr ""
 
 #: patterns/about.php:24
@@ -132,7 +133,9 @@ msgid "Meet the team"
 msgstr ""
 
 #: patterns/about.php:55
+#: patterns/page-about.php:12
 #: patterns/page-about.php:16
+#: patterns/story.php:10
 #: patterns/story.php:14
 msgid "Our story"
 msgstr ""
@@ -142,7 +145,9 @@ msgctxt "Pattern title"
 msgid "Before and after slider"
 msgstr ""
 
+#: patterns/before-after.php:10
 #: patterns/before-after.php:14
+#: patterns/page-services.php:210
 #: patterns/page-services.php:214
 msgid "Before and after"
 msgstr ""
@@ -179,6 +184,11 @@ msgstr ""
 msgid "See all treatments"
 msgstr ""
 
+#: patterns/before-after.php:47
+#: patterns/page-services.php:247
+msgid "Drag to compare"
+msgstr ""
+
 #: patterns/before-after.php:49
 #: patterns/page-services.php:249
 msgid "A smile before whitening"
@@ -204,8 +214,15 @@ msgctxt "Pattern title"
 msgid "Blog header"
 msgstr ""
 
+#: patterns/blog-header.php:9
+#: patterns/search-header.php:9
+msgid "Page header"
+msgstr ""
+
 #: patterns/blog-header.php:12
 #: patterns/footer.php:57
+#: patterns/front-page.php:32
+#: patterns/latest-posts.php:10
 msgid "Journal"
 msgstr ""
 
@@ -222,14 +239,16 @@ msgctxt "Pattern title"
 msgid "Photo and checklist"
 msgstr ""
 
+#: patterns/bring.php:10
+#: patterns/bring.php:18
+#: patterns/page-first-visit.php:14
+#: patterns/page-first-visit.php:22
+msgid "What to bring"
+msgstr ""
+
 #: patterns/bring.php:14
 #: patterns/page-first-visit.php:18
 msgid "Before you come"
-msgstr ""
-
-#: patterns/bring.php:18
-#: patterns/page-first-visit.php:22
-msgid "What to bring"
 msgstr ""
 
 #: patterns/bring.php:22
@@ -269,9 +288,31 @@ msgctxt "Pattern title"
 msgid "Comments"
 msgstr ""
 
+#: patterns/comments.php:10
+msgid "Comments"
+msgstr ""
+
 #: patterns/contact.php
 msgctxt "Pattern title"
 msgid "Contact details"
+msgstr ""
+
+#: patterns/contact.php:10
+#: patterns/footer-compact.php:30
+#: patterns/footer.php:61
+#: patterns/page-contact.php:12
+msgid "Contact"
+msgstr ""
+
+#: patterns/contact.php:13
+#: patterns/contact.php:29
+#: patterns/contact.php:45
+#: patterns/contact.php:61
+#: patterns/page-contact.php:15
+#: patterns/page-contact.php:31
+#: patterns/page-contact.php:47
+#: patterns/page-contact.php:63
+msgid "Detail"
 msgstr ""
 
 #: patterns/contact.php:20
@@ -294,13 +335,38 @@ msgstr ""
 msgid "Call us"
 msgstr ""
 
+#: patterns/contact.php:40
+#: patterns/cta.php:29
+#: patterns/footer-compact.php:39
+#: patterns/footer.php:108
+#: patterns/header.php:28
+#: patterns/hero-centered.php:30
+#: patterns/hero.php:81
+#: patterns/hours.php:26
+#: patterns/page-about.php:133
+#: patterns/page-contact.php:42
+#: patterns/page-reviews.php:259
+#: patterns/page-team.php:37
+msgctxt "Sample phone number"
+msgid "(217) 555-0142"
+msgstr ""
+
 #: patterns/contact.php:52
 #: patterns/page-contact.php:54
 msgid "Email us"
 msgstr ""
 
+#: patterns/contact.php:56
+#: patterns/footer.php:112
+#: patterns/header.php:24
+#: patterns/page-contact.php:58
+msgctxt "Sample e-mail address"
+msgid "smile@example.com"
+msgstr ""
+
 #: patterns/contact.php:68
 #: patterns/hero.php:61
+#: patterns/hours.php:10
 #: patterns/hours.php:14
 #: patterns/page-contact.php:70
 msgid "Opening hours"
@@ -317,6 +383,13 @@ msgstr ""
 #: patterns/contact.php:78
 #: patterns/page-contact.php:80
 msgid "In pain? Call before 3pm and we will see you today. We are closed on Sundays, and there is free parking behind the building."
+msgstr ""
+
+#: patterns/contact.php:83
+#: patterns/page-contact.php:85
+#: patterns/page-general-dentistry.php:92
+#: patterns/page-teeth-whitening.php:92
+msgid "Appointment"
 msgstr ""
 
 #: patterns/contact.php:85
@@ -346,6 +419,13 @@ msgstr ""
 
 #: patterns/cta.php
 msgctxt "Pattern title"
+msgid "Call to action"
+msgstr ""
+
+#: patterns/cta.php:10
+#: patterns/page-about.php:114
+#: patterns/page-reviews.php:240
+#: patterns/page-team.php:18
 msgid "Call to action"
 msgstr ""
 
@@ -388,6 +468,10 @@ msgctxt "Pattern title"
 msgid "Emergency banner"
 msgstr ""
 
+#: patterns/emergency.php:10
+msgid "Emergency banner"
+msgstr ""
+
 #: patterns/emergency.php:14
 msgid "Toothache or a broken tooth?"
 msgstr ""
@@ -397,12 +481,19 @@ msgid "Call before 3pm and we will see you today, even if you are not a patient 
 msgstr ""
 
 #: patterns/emergency.php:24
-msgid "Call"
+msgid "Call (217) 555-0142"
 msgstr ""
 
 #: patterns/faq.php
 msgctxt "Pattern title"
 msgid "Questions and answers"
+msgstr ""
+
+#: patterns/faq.php:10
+#: patterns/page-faq.php:12
+#: patterns/page-faq.php:72
+#: patterns/page-prices.php:70
+msgid "Questions"
 msgstr ""
 
 #: patterns/faq.php:14
@@ -493,12 +584,46 @@ msgctxt "Pattern title"
 msgid "Four reasons"
 msgstr ""
 
+#: patterns/features.php:10
+msgid "Why choose us"
+msgstr ""
+
+#: patterns/features.php:11
+#: patterns/gallery.php:11
+#: patterns/page-about.php:55
+#: patterns/page-cosmetic-dentistry.php:141
+#: patterns/page-dental-implants.php:141
+#: patterns/page-dental-implants.php:285
+#: patterns/page-emergency-care.php:141
+#: patterns/page-general-dentistry.php:141
+#: patterns/page-orthodontics.php:141
+#: patterns/page-prices.php:13
+#: patterns/page-reviews.php:15
+#: patterns/page-services.php:13
+#: patterns/page-services.php:151
+#: patterns/page-teeth-whitening.php:141
+#: patterns/post-footer.php:18
+#: patterns/price-list.php:11
+#: patterns/pricing.php:11
+#: patterns/services.php:11
+#: patterns/steps.php:11
+#: patterns/team-photos.php:11
+#: patterns/team.php:11
+#: patterns/testimonials.php:11
+#: patterns/values.php:11
+msgid "Intro"
+msgstr ""
+
 #: patterns/features.php:13
 msgid "Why Perla"
 msgstr ""
 
 #: patterns/features.php:17
 msgid "Small things that make visits easier"
+msgstr ""
+
+#: patterns/features.php:21
+msgid "Reasons"
 msgstr ""
 
 #: patterns/features.php:28
@@ -538,6 +663,18 @@ msgctxt "Pattern title"
 msgid "Footer on one line"
 msgstr ""
 
+#: patterns/footer-compact.php:10
+#: patterns/footer.php:10
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer-compact.php:12
+#: patterns/footer.php:13
+#: patterns/header-simple.php:12
+#: patterns/header.php:36
+msgid "Logo"
+msgstr ""
+
 #: patterns/footer-compact.php:22
 #: patterns/footer.php:45
 msgid "About us"
@@ -551,13 +688,10 @@ msgstr ""
 #: patterns/page-emergency-care.php:16
 #: patterns/page-general-dentistry.php:16
 #: patterns/page-orthodontics.php:16
+#: patterns/page-services.php:12
 #: patterns/page-teeth-whitening.php:16
+#: patterns/services.php:10
 msgid "Treatments"
-msgstr ""
-
-#: patterns/footer-compact.php:30
-#: patterns/footer.php:61
-msgid "Contact"
 msgstr ""
 
 #: patterns/footer-compact.php:34
@@ -567,6 +701,10 @@ msgstr ""
 #: patterns/footer.php
 msgctxt "Pattern title"
 msgid "Footer with four columns"
+msgstr ""
+
+#: patterns/footer.php:11
+msgid "Footer columns"
 msgstr ""
 
 #: patterns/footer.php:22
@@ -582,9 +720,11 @@ msgid "Home"
 msgstr ""
 
 #: patterns/footer.php:53
+#: patterns/page-dental-implants.php:140
 #: patterns/page-dental-implants.php:143
 #: patterns/page-prices.php:15
 #: patterns/price-list.php:13
+#: patterns/pricing.php:10
 #: patterns/pricing.php:13
 msgid "Prices"
 msgstr ""
@@ -619,6 +759,10 @@ msgstr ""
 msgid "Orthodontics"
 msgstr ""
 
+#: patterns/footer.php:117
+msgid "Legal"
+msgstr ""
+
 #: patterns/footer.php:120
 msgid "©"
 msgstr ""
@@ -630,6 +774,11 @@ msgstr ""
 #: patterns/front-page.php
 msgctxt "Pattern title"
 msgid "Front page"
+msgstr ""
+
+#: patterns/front-page.php:33
+#: patterns/latest-posts.php:11
+msgid "Journal intro"
 msgstr ""
 
 #: patterns/front-page.php:36
@@ -659,6 +808,10 @@ msgctxt "Pattern title"
 msgid "Photo gallery"
 msgstr ""
 
+#: patterns/gallery.php:10
+msgid "Gallery"
+msgstr ""
+
 #: patterns/gallery.php:13
 msgid "Inside the studio"
 msgstr ""
@@ -669,6 +822,10 @@ msgstr ""
 
 #: patterns/gallery.php:21
 msgid "Four treatment rooms with daylight in every one, and a waiting room you will not spend long in."
+msgstr ""
+
+#: patterns/gallery.php:25
+msgid "Photos"
 msgstr ""
 
 #: patterns/gallery.php:27
@@ -701,14 +858,33 @@ msgctxt "Pattern title"
 msgid "Header without top bar"
 msgstr ""
 
+#: patterns/header-simple.php:10
+#: patterns/header.php:34
+msgid "Navigation bar"
+msgstr ""
+
+#: patterns/header-simple.php:20
+#: patterns/header.php:44
+msgid "Menu"
+msgstr ""
+
 #: patterns/header.php
 msgctxt "Pattern title"
 msgid "Header with top bar"
 msgstr ""
 
+#: patterns/header.php:10
+msgid "Top bar"
+msgstr ""
+
 #: patterns/hero-centered.php
 msgctxt "Pattern title"
 msgid "Hero with centred text"
+msgstr ""
+
+#: patterns/hero-centered.php:10
+#: patterns/hero.php:10
+msgid "Hero"
 msgstr ""
 
 #: patterns/hero-centered.php:13
@@ -741,6 +917,43 @@ msgstr ""
 msgid "See our treatments"
 msgstr ""
 
+#: patterns/hero.php:35
+msgid "Rating"
+msgstr ""
+
+#: patterns/hero.php:37
+#: patterns/page-cosmetic-dentistry.php:155
+#: patterns/page-cosmetic-dentistry.php:183
+#: patterns/page-cosmetic-dentistry.php:211
+#: patterns/page-dental-implants.php:299
+#: patterns/page-dental-implants.php:327
+#: patterns/page-dental-implants.php:355
+#: patterns/page-emergency-care.php:155
+#: patterns/page-emergency-care.php:183
+#: patterns/page-emergency-care.php:211
+#: patterns/page-general-dentistry.php:155
+#: patterns/page-general-dentistry.php:183
+#: patterns/page-general-dentistry.php:211
+#: patterns/page-orthodontics.php:155
+#: patterns/page-orthodontics.php:183
+#: patterns/page-orthodontics.php:211
+#: patterns/page-reviews.php:29
+#: patterns/page-reviews.php:57
+#: patterns/page-reviews.php:85
+#: patterns/page-reviews.php:113
+#: patterns/page-reviews.php:141
+#: patterns/page-reviews.php:169
+#: patterns/page-teeth-whitening.php:155
+#: patterns/page-teeth-whitening.php:183
+#: patterns/page-teeth-whitening.php:211
+#: patterns/review-featured.php:13
+#: patterns/testimonials.php:25
+#: patterns/testimonials.php:53
+#: patterns/testimonials.php:81
+msgctxt "Rating: five stars out of five"
+msgid "★★★★★"
+msgstr ""
+
 #. translators: %1$s, %2$s: HTML tags
 #: patterns/hero.php:41
 #, php-format
@@ -749,6 +962,16 @@ msgstr ""
 
 #: patterns/hero.php:48
 msgid "A dentist at work in a bright treatment room"
+msgstr ""
+
+#: patterns/hero.php:53
+msgid "Quick info"
+msgstr ""
+
+#: patterns/hero.php:54
+#: patterns/hero.php:70
+#: patterns/hero.php:86
+msgid "Info"
 msgstr ""
 
 #: patterns/hero.php:77
@@ -774,6 +997,10 @@ msgstr ""
 
 #: patterns/hours.php:26
 msgid "In pain? Call before 3pm and we will see you today:"
+msgstr ""
+
+#: patterns/hours.php:37
+msgid "Hours"
 msgstr ""
 
 #: patterns/hours.php:40
@@ -834,6 +1061,7 @@ msgctxt "Pattern title"
 msgid "Where we are"
 msgstr ""
 
+#: patterns/location.php:10
 #: patterns/location.php:20
 msgid "Where we are"
 msgstr ""
@@ -861,6 +1089,15 @@ msgstr ""
 #: patterns/not-found.php
 msgctxt "Pattern title"
 msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:9
+msgid "Not found"
+msgstr ""
+
+#: patterns/not-found.php:12
+msgctxt "Error code of a page that does not exist"
+msgid "404"
 msgstr ""
 
 #: patterns/not-found.php:16
@@ -903,6 +1140,13 @@ msgstr ""
 #: patterns/page-about.php:34
 #: patterns/story.php:32
 msgid "Dr. Elena Marsh, founder"
+msgstr ""
+
+#: patterns/page-about.php:54
+#: patterns/page-about.php:65
+#: patterns/values.php:10
+#: patterns/values.php:21
+msgid "Values"
 msgstr ""
 
 #: patterns/page-about.php:57
@@ -955,6 +1199,16 @@ msgctxt "Pattern title"
 msgid "Treatment: Cosmetic Dentistry"
 msgstr ""
 
+#: patterns/page-cosmetic-dentistry.php:12
+#: patterns/page-dental-implants.php:12
+#: patterns/page-emergency-care.php:12
+#: patterns/page-general-dentistry.php:12
+#: patterns/page-orthodontics.php:12
+#: patterns/page-orthodontics.php:92
+#: patterns/page-teeth-whitening.php:12
+msgid "Treatment"
+msgstr ""
+
 #: patterns/page-cosmetic-dentistry.php:20
 msgid "Change what bothers you, keep what’s yours"
 msgstr ""
@@ -990,11 +1244,17 @@ msgstr ""
 msgid "A plaster model of teeth held in an open hand"
 msgstr ""
 
+#: patterns/page-cosmetic-dentistry.php:46
 #: patterns/page-cosmetic-dentistry.php:50
+#: patterns/page-dental-implants.php:46
 #: patterns/page-dental-implants.php:50
+#: patterns/page-emergency-care.php:46
 #: patterns/page-emergency-care.php:50
+#: patterns/page-general-dentistry.php:46
 #: patterns/page-general-dentistry.php:50
+#: patterns/page-orthodontics.php:46
 #: patterns/page-orthodontics.php:50
+#: patterns/page-teeth-whitening.php:46
 #: patterns/page-teeth-whitening.php:50
 msgid "What to expect"
 msgstr ""
@@ -1032,11 +1292,17 @@ msgstr ""
 msgid "Teeth that look uneven in photos"
 msgstr ""
 
+#: patterns/page-cosmetic-dentistry.php:85
 #: patterns/page-cosmetic-dentistry.php:87
+#: patterns/page-dental-implants.php:85
 #: patterns/page-dental-implants.php:87
+#: patterns/page-emergency-care.php:85
 #: patterns/page-emergency-care.php:87
+#: patterns/page-general-dentistry.php:85
 #: patterns/page-general-dentistry.php:87
+#: patterns/page-orthodontics.php:85
 #: patterns/page-orthodontics.php:87
+#: patterns/page-teeth-whitening.php:85
 #: patterns/page-teeth-whitening.php:87
 msgid "At a glance"
 msgstr ""
@@ -1081,6 +1347,26 @@ msgstr ""
 msgid "$350 per tooth"
 msgstr ""
 
+#: patterns/page-cosmetic-dentistry.php:140
+#: patterns/page-cosmetic-dentistry.php:151
+#: patterns/page-dental-implants.php:284
+#: patterns/page-dental-implants.php:295
+#: patterns/page-emergency-care.php:140
+#: patterns/page-emergency-care.php:151
+#: patterns/page-general-dentistry.php:140
+#: patterns/page-general-dentistry.php:151
+#: patterns/page-orthodontics.php:140
+#: patterns/page-orthodontics.php:151
+#: patterns/page-reviews.php:14
+#: patterns/page-reviews.php:17
+#: patterns/page-reviews.php:25
+#: patterns/page-teeth-whitening.php:140
+#: patterns/page-teeth-whitening.php:151
+#: patterns/testimonials.php:10
+#: patterns/testimonials.php:21
+msgid "Reviews"
+msgstr ""
+
 #: patterns/page-cosmetic-dentistry.php:143
 #: patterns/page-dental-implants.php:287
 #: patterns/page-emergency-care.php:143
@@ -1110,6 +1396,48 @@ msgstr ""
 #: patterns/page-teeth-whitening.php:159
 #: patterns/testimonials.php:29
 msgid "“I hadn’t seen a dentist in nine years and expected a lecture. Dr. Marsh just asked what had kept me away, and we went from there. Three visits later, I’m all caught up.”"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:163
+#: patterns/page-cosmetic-dentistry.php:191
+#: patterns/page-cosmetic-dentistry.php:219
+#: patterns/page-dental-implants.php:307
+#: patterns/page-dental-implants.php:335
+#: patterns/page-dental-implants.php:363
+#: patterns/page-emergency-care.php:163
+#: patterns/page-emergency-care.php:191
+#: patterns/page-emergency-care.php:219
+#: patterns/page-general-dentistry.php:163
+#: patterns/page-general-dentistry.php:191
+#: patterns/page-general-dentistry.php:219
+#: patterns/page-orthodontics.php:163
+#: patterns/page-orthodontics.php:191
+#: patterns/page-orthodontics.php:219
+#: patterns/page-reviews.php:37
+#: patterns/page-reviews.php:65
+#: patterns/page-reviews.php:93
+#: patterns/page-reviews.php:121
+#: patterns/page-reviews.php:149
+#: patterns/page-reviews.php:177
+#: patterns/page-teeth-whitening.php:163
+#: patterns/page-teeth-whitening.php:191
+#: patterns/page-teeth-whitening.php:219
+#: patterns/testimonials.php:33
+#: patterns/testimonials.php:61
+#: patterns/testimonials.php:89
+msgid "Author"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:165
+#: patterns/page-dental-implants.php:309
+#: patterns/page-emergency-care.php:165
+#: patterns/page-general-dentistry.php:165
+#: patterns/page-orthodontics.php:165
+#: patterns/page-reviews.php:39
+#: patterns/page-teeth-whitening.php:165
+#: patterns/testimonials.php:35
+msgctxt "Initials of a sample name"
+msgid "HR"
 msgstr ""
 
 #: patterns/page-cosmetic-dentistry.php:170
@@ -1145,6 +1473,18 @@ msgstr ""
 msgid "“Chipped a front tooth on a Friday afternoon. They saw me at 4:30 and I walked out an hour later with it fixed.”"
 msgstr ""
 
+#: patterns/page-cosmetic-dentistry.php:193
+#: patterns/page-dental-implants.php:337
+#: patterns/page-emergency-care.php:193
+#: patterns/page-general-dentistry.php:193
+#: patterns/page-orthodontics.php:193
+#: patterns/page-reviews.php:67
+#: patterns/page-teeth-whitening.php:193
+#: patterns/testimonials.php:63
+msgctxt "Initials of a sample name"
+msgid "MT"
+msgstr ""
+
 #: patterns/page-cosmetic-dentistry.php:198
 #: patterns/page-dental-implants.php:342
 #: patterns/page-emergency-care.php:198
@@ -1178,6 +1518,18 @@ msgstr ""
 #: patterns/page-teeth-whitening.php:215
 #: patterns/testimonials.php:85
 msgid "“Our two kids ask when they are going back. I don’t fully understand it, but I’ll take it.”"
+msgstr ""
+
+#: patterns/page-cosmetic-dentistry.php:221
+#: patterns/page-dental-implants.php:365
+#: patterns/page-emergency-care.php:221
+#: patterns/page-general-dentistry.php:221
+#: patterns/page-orthodontics.php:221
+#: patterns/page-reviews.php:95
+#: patterns/page-teeth-whitening.php:221
+#: patterns/testimonials.php:91
+msgctxt "Initials of a sample name"
+msgid "PK"
 msgstr ""
 
 #: patterns/page-cosmetic-dentistry.php:226
@@ -1287,9 +1639,20 @@ msgstr ""
 msgid "These are our usual prices. Yours is confirmed in writing after the scan, before any treatment starts."
 msgstr ""
 
+#: patterns/page-dental-implants.php:155
+#: patterns/pricing.php:25
+msgid "Plans"
+msgstr ""
+
 #: patterns/page-dental-implants.php:159
 #: patterns/pricing.php:29
 msgid "Single implant"
+msgstr ""
+
+#: patterns/page-dental-implants.php:164
+#: patterns/pricing.php:34
+msgctxt "Sample price"
+msgid "$1,900"
 msgstr ""
 
 #: patterns/page-dental-implants.php:168
@@ -1322,6 +1685,12 @@ msgstr ""
 msgid "Implant bridge"
 msgstr ""
 
+#: patterns/page-dental-implants.php:206
+#: patterns/pricing.php:76
+msgctxt "Sample price"
+msgid "$4,800"
+msgstr ""
+
 #: patterns/page-dental-implants.php:210
 #: patterns/page-dental-implants.php:252
 #: patterns/pricing.php:80
@@ -1352,6 +1721,12 @@ msgstr ""
 #: patterns/page-dental-implants.php:243
 #: patterns/pricing.php:113
 msgid "Full arch"
+msgstr ""
+
+#: patterns/page-dental-implants.php:248
+#: patterns/pricing.php:118
+msgctxt "Sample price"
+msgid "$12,500"
 msgstr ""
 
 #: patterns/page-dental-implants.php:258
@@ -1547,11 +1922,6 @@ msgstr ""
 msgid "You simply want to know everything is fine"
 msgstr ""
 
-#: patterns/page-general-dentistry.php:92
-#: patterns/page-teeth-whitening.php:92
-msgid "Appointment"
-msgstr ""
-
 #: patterns/page-general-dentistry.php:96
 msgid "45 minutes"
 msgstr ""
@@ -1625,10 +1995,6 @@ msgstr ""
 msgid "An overbite or underbite, in teens or adults"
 msgstr ""
 
-#: patterns/page-orthodontics.php:92
-msgid "Treatment"
-msgstr ""
-
 #: patterns/page-orthodontics.php:96
 msgid "6 to 18 months"
 msgstr ""
@@ -1654,6 +2020,11 @@ msgctxt "Pattern title"
 msgid "Prices"
 msgstr ""
 
+#: patterns/page-prices.php:12
+#: patterns/price-list.php:10
+msgid "Price list"
+msgstr ""
+
 #: patterns/page-prices.php:19
 #: patterns/price-list.php:17
 msgid "What things cost"
@@ -1662,6 +2033,11 @@ msgstr ""
 #: patterns/page-prices.php:23
 #: patterns/price-list.php:21
 msgid "These are our usual prices. Yours is confirmed in writing before any treatment starts."
+msgstr ""
+
+#: patterns/page-prices.php:27
+#: patterns/price-list.php:25
+msgid "Price groups"
 msgstr ""
 
 #: patterns/page-prices.php:30
@@ -1816,16 +2192,17 @@ msgctxt "Pattern title"
 msgid "Reviews"
 msgstr ""
 
-#: patterns/page-reviews.php:17
-msgid "Reviews"
-msgstr ""
-
 #: patterns/page-reviews.php:21
 msgid "More from our patients"
 msgstr ""
 
 #: patterns/page-reviews.php:117
 msgid "“I have a real fear of needles. They used the numbing gel, talked me through it, and I honestly did not feel the injection.”"
+msgstr ""
+
+#: patterns/page-reviews.php:123
+msgctxt "Initials of a sample name"
+msgid "DW"
 msgstr ""
 
 #: patterns/page-reviews.php:128
@@ -1840,6 +2217,11 @@ msgstr ""
 msgid "“The quote for my implant was the price I paid. No extras at the end, which after my last dentist felt like a small miracle.”"
 msgstr ""
 
+#: patterns/page-reviews.php:151
+msgctxt "Initials of a sample name"
+msgid "RM"
+msgstr ""
+
 #: patterns/page-reviews.php:156
 msgid "Rosa M."
 msgstr ""
@@ -1852,6 +2234,11 @@ msgstr ""
 msgid "“Saturday appointments mean I no longer use holiday days for the dentist. The cleaning took 40 minutes and I was home by ten.”"
 msgstr ""
 
+#: patterns/page-reviews.php:179
+msgctxt "Initials of a sample name"
+msgid "TB"
+msgstr ""
+
 #: patterns/page-reviews.php:184
 msgid "Tom B."
 msgstr ""
@@ -1860,9 +2247,28 @@ msgstr ""
 msgid "Patient since 2017"
 msgstr ""
 
+#: patterns/page-reviews.php:196
+#: patterns/page-reviews.php:197
+#: patterns/stats.php:10
+#: patterns/stats.php:11
+msgid "Numbers"
+msgstr ""
+
+#: patterns/page-reviews.php:200
+#: patterns/stats.php:14
+msgctxt "Sample figure"
+msgid "16"
+msgstr ""
+
 #: patterns/page-reviews.php:204
 #: patterns/stats.php:18
 msgid "Years on Harbor Street"
+msgstr ""
+
+#: patterns/page-reviews.php:210
+#: patterns/stats.php:24
+msgctxt "Sample figure"
+msgid "4"
 msgstr ""
 
 #: patterns/page-reviews.php:214
@@ -1870,9 +2276,21 @@ msgstr ""
 msgid "Clinicians, the same faces every visit"
 msgstr ""
 
+#: patterns/page-reviews.php:220
+#: patterns/stats.php:34
+msgctxt "Sample figure"
+msgid "4.9"
+msgstr ""
+
 #: patterns/page-reviews.php:224
 #: patterns/stats.php:38
 msgid "Average of 312 patient reviews"
+msgstr ""
+
+#: patterns/page-reviews.php:230
+#: patterns/stats.php:44
+msgctxt "Sample figure"
+msgid "45"
 msgstr ""
 
 #: patterns/page-reviews.php:234
@@ -1898,6 +2316,11 @@ msgstr ""
 #: patterns/page-services.php:23
 #: patterns/services.php:21
 msgid "No trips across town for the everyday treatments. And if we think someone else would do a better job, we will tell you."
+msgstr ""
+
+#: patterns/page-services.php:27
+#: patterns/services.php:25
+msgid "Treatment cards"
 msgstr ""
 
 #: patterns/page-services.php:39
@@ -1950,6 +2373,11 @@ msgstr ""
 msgid "Toothache, swelling or a broken tooth: call before 3pm and we will see you the same day."
 msgstr ""
 
+#: patterns/page-services.php:150
+#: patterns/steps.php:10
+msgid "First visit"
+msgstr ""
+
 #: patterns/page-services.php:153
 #: patterns/steps.php:13
 msgid "Your first visit"
@@ -1965,6 +2393,17 @@ msgstr ""
 msgid "No forms to print and no surprise bills. This is the whole process."
 msgstr ""
 
+#: patterns/page-services.php:165
+#: patterns/steps.php:25
+msgid "Steps"
+msgstr ""
+
+#: patterns/page-services.php:168
+#: patterns/steps.php:28
+msgctxt "Number of a step"
+msgid "01"
+msgstr ""
+
 #: patterns/page-services.php:172
 #: patterns/steps.php:32
 msgid "Book a time"
@@ -1975,6 +2414,12 @@ msgstr ""
 msgid "Online or by phone. New patients usually get an appointment within the week, and we text you a reminder the day before."
 msgstr ""
 
+#: patterns/page-services.php:182
+#: patterns/steps.php:42
+msgctxt "Number of a step"
+msgid "02"
+msgstr ""
+
 #: patterns/page-services.php:186
 #: patterns/steps.php:46
 msgid "Meet your dentist"
@@ -1983,6 +2428,12 @@ msgstr ""
 #: patterns/page-services.php:190
 #: patterns/steps.php:50
 msgid "45 minutes for a full check, X-rays if you need them and time for your questions. Bring a list."
+msgstr ""
+
+#: patterns/page-services.php:196
+#: patterns/steps.php:56
+msgctxt "Number of a step"
+msgid "03"
 msgstr ""
 
 #: patterns/page-services.php:200
@@ -2055,12 +2506,24 @@ msgctxt "Pattern title"
 msgid "After a post"
 msgstr ""
 
+#: patterns/post-footer.php:9
+msgid "Post navigation"
+msgstr ""
+
+#: patterns/post-footer.php:10
+msgid "Previous and next"
+msgstr ""
+
 #: patterns/post-footer.php:11
 msgid "Previous article"
 msgstr ""
 
 #: patterns/post-footer.php:13
 msgid "Next article"
+msgstr ""
+
+#: patterns/post-footer.php:17
+msgid "More posts"
 msgstr ""
 
 #: patterns/post-footer.php:20
@@ -2074,6 +2537,10 @@ msgstr ""
 #: patterns/posts-loop.php
 msgctxt "Pattern title"
 msgid "Posts of the current page"
+msgstr ""
+
+#: patterns/posts-loop.php:9
+msgid "Posts"
 msgstr ""
 
 #: patterns/posts-loop.php:39
@@ -2095,16 +2562,18 @@ msgctxt "Pattern title"
 msgid "One review in large type"
 msgstr ""
 
+#: patterns/review-featured.php:10
+msgid "Featured review"
+msgstr ""
+
 #: patterns/review-featured.php:17
 msgid "“I put off going for six years because I was embarrassed. Nobody here made me feel that way. Two months later I smile in photos again.”"
 msgstr ""
 
+#. translators: %1$s, %2$s: HTML tags
 #: patterns/review-featured.php:21
-msgid "Laura S."
-msgstr ""
-
-#: patterns/review-featured.php:21
-msgid "Patient since 2022"
+#, php-format
+msgid "%1$sLaura S.%2$s · Patient since 2022"
 msgstr ""
 
 #: patterns/search-header.php
@@ -2150,6 +2619,11 @@ msgctxt "Pattern title"
 msgid "Team with photos"
 msgstr ""
 
+#: patterns/team-photos.php:10
+#: patterns/team.php:10
+msgid "Team"
+msgstr ""
+
 #: patterns/team-photos.php:13
 #: patterns/team.php:13
 msgid "The team"
@@ -2165,10 +2639,19 @@ msgstr ""
 msgid "Four clinicians and a front desk that knows your name. Most of us have worked together for more than ten years."
 msgstr ""
 
+#: patterns/team-photos.php:25
+#: patterns/team.php:25
+msgid "Team members"
+msgstr ""
+
 #: patterns/team-photos.php:28
 #: patterns/team-photos.php:46
 #: patterns/team-photos.php:64
 #: patterns/team-photos.php:82
+#: patterns/team.php:27
+#: patterns/team.php:47
+#: patterns/team.php:67
+#: patterns/team.php:87
 msgid "Portrait"
 msgstr ""
 
@@ -2230,6 +2713,26 @@ msgstr ""
 #: patterns/team-photos.php:94
 #: patterns/team.php:102
 msgid "Cleanings and gum care. Her regulars say she has the lightest hands in Springfield."
+msgstr ""
+
+#: patterns/team.php:29
+msgctxt "Initials of a sample name"
+msgid "EM"
+msgstr ""
+
+#: patterns/team.php:49
+msgctxt "Initials of a sample name"
+msgid "DO"
+msgstr ""
+
+#: patterns/team.php:69
+msgctxt "Initials of a sample name"
+msgid "SM"
+msgstr ""
+
+#: patterns/team.php:89
+msgctxt "Initials of a sample name"
+msgid "MC"
 msgstr ""
 
 #: patterns/values.php

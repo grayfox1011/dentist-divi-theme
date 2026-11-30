@@ -3,7 +3,7 @@ Contributors: grayfox86
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,11 @@ Yes. Select a block, open Advanced > Additional CSS class(es) and add one of the
 Your page, as soon as it has some content. While it is empty, the front page keeps showing the ready-made home of the theme, so the site never looks unfinished.
 
 == Changelog ==
+
+= 1.0.3 =
+* The names of the blocks shown in the List View of the editor can now be translated, and so can the sample details in the patterns: phone number, e-mail address, prices, figures and initials.
+* A link that takes the keyboard focus before its section has scrolled into view is now shown at once, instead of waiting for the animation.
+* Removed the "blog" tag: Perla has a blog, but it is made for clinics.
 
 = 1.0.2 =
 * Pages with comments switched on now show their comments and the comment form.

@@ -1,14 +1,17 @@
-const { b, t, th, ta, url, img, privacy, space, sides, section, flow, stack, row, grid, columns, column, card, heading, paragraph, eyebrow, lead, small, buttons, button, arrowLink, checks, image, icon } = require('./blocks');
+const { b, t, th, ta, sample, url, img, privacy, space, sides, section, flow, stack, row, grid, columns, column, card, heading, paragraph, eyebrow, lead, small, buttons, button, arrowLink, checks, image, icon } = require('./blocks');
 const C = require('./content');
 
-const PHONE = '(217) 555-0142';
+// what visitors read goes through the translation functions, what the links point to does not
+const PHONE_TEXT = '(217) 555-0142';
+const PHONE = sample(PHONE_TEXT, 'Sample phone number');
 const PHONE_LINK = 'tel:+12175550142';
-const EMAIL = 'smile@example.com';
+const EMAIL = sample('smile@example.com', 'Sample e-mail address');
+const EMAIL_LINK = 'mailto:smile@example.com';
 const ADDRESS = t('128 Harbor Street, Springfield, IL');
 const HOURS = t('Mon–Fri 8am–7pm · Sat 9am–2pm');
 const BOOK = '/contact/';
 const ICONS = { 'general-dentistry': 'tooth', 'cosmetic-dentistry': 'gem', 'dental-implants': 'implant', 'teeth-whitening': 'sparkle', orthodontics: 'braces', 'emergency-care': 'first-aid' };
-const STARS = '★★★★★';
+const STARS = sample('★★★★★', 'Rating: five stars out of five');
 
 const intro = o => flow({ name: 'Intro', className: 'perla-stagger', gap: space('40'), contentSize: o.width || '760px' }, [
   o.eyebrow && eyebrow(t(o.eyebrow), { align: 'center', color: o.dark ? 'secondary' : undefined }),
@@ -47,7 +50,7 @@ function hero() {
 function stats(o = {}) {
   return section({ name: 'Numbers', bg: o.bg || 'white', small: true }, [
     grid({ name: 'Numbers', min: '240px', gap: space('70'), className: 'perla-stagger' }, C.STATS.map(s => flow({ gap: '6px' }, [
-      paragraph(s.number, { className: 'perla-number', color: 'heading' }),
+      paragraph(sample(s.number, 'Sample figure'), { className: 'perla-number', color: 'heading' }),
       small(t(s.label)),
     ]))),
   ]);
@@ -83,7 +86,7 @@ function steps(o = {}) {
   return section({ name: 'First visit', bg: o.bg || 'white' }, [
     intro({ eyebrow: 'Your first visit', title: 'What happens when you book', text: 'No forms to print and no surprise bills. This is the whole process.' }),
     grid({ name: 'Steps', className: 'perla-stagger' }, C.STEPS.map(s => card({ bg: 'mist', line: false, gap: '14px' }, [
-      paragraph(s.n, { className: 'perla-step-number' }),
+      paragraph(sample(s.n, 'Number of a step'), { className: 'perla-step-number' }),
       heading(t(s.title), { level: 3 }),
       paragraph(t(s.text)),
     ]))),
@@ -117,7 +120,7 @@ function team(o = {}) {
     intro({ eyebrow: 'The team', title: 'The people you will meet', text: 'Four clinicians and a front desk that knows your name. Most of us have worked together for more than ten years.' }),
     grid({ name: 'Team members', min: '240px', className: 'perla-stagger' }, C.TEAM.map(m => flow({ gap: '6px' }, [
       stack({ name: 'Portrait', className: 'perla-portrait', bg: 'tint', justify: 'center', valign: 'center', border: { radius: 'var(--wp--custom--radius--medium)' }, margin: { bottom: '12px' } }, [
-        paragraph(m.name.replace(/^Dr\. /, '').split(' ').map(w => w[0]).join(''), { className: 'perla-portrait-initials', color: 'primary' }),
+        paragraph(sample(m.name.replace(/^Dr\. /, '').split(' ').map(w => w[0]).join(''), 'Initials of a sample name'), { className: 'perla-portrait-initials', color: 'primary' }),
       ]),
       heading(t(m.name), { level: 3 }),
       small(t(m.role), { color: 'primary', typography: { fontWeight: '500' } }),
@@ -132,7 +135,7 @@ function testimonials(o = {}) {
     grid({ name: 'Reviews', className: 'perla-stagger' }, (o.list || C.TESTIMONIALS).map(q => card({ spread: true, bg: o.bg === 'white' ? 'mist' : 'white', line: false }, [
       flow({ gap: space('40') }, [stars(), lead(t(`“${q.quote}”`), { color: 'heading' })]),
       row({ name: 'Author', wrap: false, gap: '14px' }, [
-        paragraph(q.initials, { className: 'perla-initials' }),
+        paragraph(sample(q.initials, 'Initials of a sample name'), { className: 'perla-initials' }),
         flow({ gap: '2px' }, [paragraph(`<strong>${t(q.name)}</strong>`, { color: 'heading', typography: { lineHeight: '1.3' } }), small(t(q.detail), { typography: { lineHeight: '1.3' } })]),
       ]),
     ]))),
@@ -229,7 +232,7 @@ function contact() {
       column({ width: '42%', className: 'perla-stagger', gap: space('40') }, [
         line('pin', 'Visit us', ADDRESS),
         line('phone', 'Call us', `<a href="${PHONE_LINK}">${PHONE}</a>`),
-        line('mail', 'Email us', `<a href="mailto:${EMAIL}">${EMAIL}</a>`),
+        line('mail', 'Email us', `<a href="${EMAIL_LINK}">${EMAIL}</a>`),
         line('clock', 'Opening hours', HOURS),
         small(t('In pain? Call before 3pm and we will see you today. We are closed on Sundays, and there is free parking behind the building.')),
       ]),
@@ -237,7 +240,7 @@ function contact() {
         card({ name: 'Appointment', line: false, shadow: 'soft', className: 'perla-reveal', padding: sides('clamp(24px, 3.4vw, 44px)'), gap: space('40') }, [
           heading(t('Request an appointment'), { level: 2, typography: { fontSize: 'clamp(24px, 2.2vw, 30px)' } }),
           paragraph(t('Tell us what you need and when you are free. We will call you back to confirm a time.')),
-          buttons({}, [button(t('Call the studio'), PHONE_LINK), button(t('Write to us'), `mailto:${EMAIL}`, { variant: 'outline' })]),
+          buttons({}, [button(t('Call the studio'), PHONE_LINK), button(t('Write to us'), EMAIL_LINK, { variant: 'outline' })]),
           small(t('Would you rather have a form here? Add the form block of your favourite form plugin in place of these buttons.')),
         ]),
       ]),
@@ -279,7 +282,7 @@ const treatment = sv => ({
     grid({ name: 'Plans', className: 'perla-stagger' }, sv.plans.map(pl => card({ spread: true, bg: pl.featured ? 'dark' : 'mist', line: false, shadow: pl.featured ? 'lift' : undefined, className: pl.featured ? 'perla-panel' : undefined }, [
       flow({ gap: space('40') }, [
         heading(t(pl.name), { level: 3, color: pl.featured ? 'white' : undefined }),
-        row({ valign: 'bottom', gap: '8px' }, [paragraph(pl.price, { className: 'perla-price', color: pl.featured ? 'white' : 'heading' }), small(t(pl.note), { className: pl.featured ? 'perla-on-dark' : undefined })]),
+        row({ valign: 'bottom', gap: '8px' }, [paragraph(sample(pl.price, 'Sample price'), { className: 'perla-price', color: pl.featured ? 'white' : 'heading' }), small(t(pl.note), { className: pl.featured ? 'perla-on-dark' : undefined })]),
         checks(pl.items.map(i => t(i)), { color: pl.featured ? 'white' : 'heading' }),
       ]),
       buttons({}, [button(t('Book a visit'), url(BOOK), { variant: pl.featured ? 'perla-light' : 'outline' })]),
@@ -352,7 +355,7 @@ function reviewFeatured() {
     flow({ gap: '24px', className: 'perla-stagger', contentSize: '880px' }, [
       stars({ size: '22px', align: 'center' }),
       paragraph(t(`“${q.quote}”`), { align: 'center', className: 'perla-big-quote', color: 'heading' }),
-      small(`<strong>${t(q.name)}</strong> · ${t(q.detail)}`, { align: 'center' }),
+      small(th(`<strong>${q.name}</strong> · ${q.detail}`), { align: 'center' }),
     ]),
   ]);
 }
@@ -364,7 +367,7 @@ function emergency() {
         heading(t('Toothache or a broken tooth?'), { level: 2, color: 'white', typography: { fontSize: 'clamp(22px, 2.2vw, 30px)' } }),
         paragraph(t('Call before 3pm and we will see you today, even if you are not a patient yet.')),
       ]),
-      buttons({}, [button(`${t('Call')} ${PHONE}`, PHONE_LINK, { variant: 'perla-light' })]),
+      buttons({}, [button(t(`Call ${PHONE_TEXT}`), PHONE_LINK, { variant: 'perla-light' })]),
     ]),
   ]);
 }
@@ -410,7 +413,7 @@ const topBar = () => {
   return section({ name: 'Top bar', tagName: 'div', bg: 'dark', className: 'perla-topbar', top: '9px', bottom: '9px' }, [
     row({ align: 'wide', justify: 'space-between', gap: '6px 24px' }, [
       row({ gap: '6px 24px' }, [paragraph(HOURS, light), paragraph(ADDRESS, { ...light, className: 'perla-on-dark perla-hide-small' })]),
-      row({ gap: '6px 24px' }, [paragraph(`<a href="mailto:${EMAIL}">${EMAIL}</a>`, { ...light, className: 'perla-on-dark perla-hide-small' }), paragraph(`<a href="${PHONE_LINK}"><strong>${PHONE}</strong></a>`, light)]),
+      row({ gap: '6px 24px' }, [paragraph(`<a href="${EMAIL_LINK}">${EMAIL}</a>`, { ...light, className: 'perla-on-dark perla-hide-small' }), paragraph(`<a href="${PHONE_LINK}"><strong>${PHONE}</strong></a>`, light)]),
     ]),
   ]);
 };
@@ -445,7 +448,7 @@ function footer() {
           small(ADDRESS, { className: 'perla-on-dark' }),
           small(HOURS, { className: 'perla-on-dark' }),
           paragraph(`<a href="${PHONE_LINK}"><strong>${PHONE}</strong></a>`, { className: 'perla-footer-phone' }),
-          small(`<a href="mailto:${EMAIL}">${EMAIL}</a>`, { className: 'perla-on-dark' }),
+          small(`<a href="${EMAIL_LINK}">${EMAIL}</a>`, { className: 'perla-on-dark' }),
         ]),
       ]),
       row({ name: 'Legal', align: 'wide', className: 'perla-legal perla-reveal', justify: 'space-between', gap: '24px', padding: { top: '24px' } }, [
@@ -508,7 +511,7 @@ const postFooter = () => [
 
 const notFound = () => section({ name: 'Not found', tagName: 'div', bg: 'mist', top: 'clamp(72px, 10vw, 160px)', bottom: 'clamp(72px, 10vw, 160px)' }, [
   flow({ gap: '18px', className: 'perla-stagger', contentSize: '640px' }, [
-    paragraph('404', { align: 'center', className: 'perla-404' }),
+    paragraph(sample('404', 'Error code of a page that does not exist'), { align: 'center', className: 'perla-404' }),
     heading(t('This page has gone missing'), { level: 1, align: 'center', typography: { fontSize: 'clamp(30px, 3.6vw, 44px)' } }),
     lead(t('The link may be out of date, or the page may have moved. Let’s get you back on track.'), { align: 'center' }),
     buttons({ justify: 'center' }, [button(t('Back to home'), url('/')), button(t('Contact us'), url('/contact/'), { variant: 'outline' })]),

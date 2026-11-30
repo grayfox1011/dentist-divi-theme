@@ -143,6 +143,15 @@
 			solitonRadar.observe( element );
 		} );
 
+		// The keyboard reaches a link without scrolling to it first: the piece it sits in shows up at once.
+		document.addEventListener( 'focusin', function ( event ) {
+			hidden.slice().forEach( function ( element ) {
+				if ( element.contains( event.target ) ) {
+					spotted( element );
+				}
+			} );
+		} );
+
 		var band = document.querySelector( 'main > .perla-hero:first-child, main > .wp-block-post-content:first-child > .perla-hero:first-child' );
 
 		onScroll( function () {

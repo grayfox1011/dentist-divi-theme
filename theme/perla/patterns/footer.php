@@ -7,10 +7,10 @@
  * Viewport Width: 1400
  */
 ?>
-<!-- wp:group {"metadata":{"name":"Footer"},"align":"full","className":"perla-footer","style":{"spacing":{"padding":{"top":"clamp(56px, 7vw, 96px)","bottom":"28px"},"blockGap":"var:preset|spacing|80","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"dark","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull perla-footer has-dark-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:clamp(56px, 7vw, 96px);padding-bottom:28px"><!-- wp:group {"metadata":{"name":"Footer columns"},"align":"wide","className":"perla-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"grid","minimumColumnWidth":"240px"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Footer', 'perla' ); ?>"},"align":"full","className":"perla-footer","style":{"spacing":{"padding":{"top":"clamp(56px, 7vw, 96px)","bottom":"28px"},"blockGap":"var:preset|spacing|80","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"dark","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull perla-footer has-dark-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:clamp(56px, 7vw, 96px);padding-bottom:28px"><!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Footer columns', 'perla' ); ?>"},"align":"wide","className":"perla-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|70"}},"layout":{"type":"grid","minimumColumnWidth":"240px"}} -->
 <div class="wp-block-group alignwide perla-stagger"><!-- wp:group {"style":{"spacing":{"blockGap":"18px"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Logo"},"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Logo', 'perla' ); ?>"},"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:image {"width":"26px","height":"26px","sizeSlug":"full","className":"perla-icon perla-logo-mark"} -->
 <figure class="wp-block-image size-full is-resized perla-icon perla-logo-mark"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/icon-tooth.svg' ) ); ?>" alt="" style="width:26px;height:26px"/></figure>
 <!-- /wp:image -->
@@ -105,16 +105,16 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"perla-footer-phone"} -->
-<p class="perla-footer-phone"><a href="tel:+12175550142"><strong>(217) 555-0142</strong></a></p>
+<p class="perla-footer-phone"><a href="tel:+12175550142"><strong><?php echo esc_html_x( '(217) 555-0142', 'Sample phone number', 'perla' ); ?></strong></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"perla-on-dark","fontSize":"small"} -->
-<p class="perla-on-dark has-small-font-size"><a href="mailto:smile@example.com">smile@example.com</a></p>
+<p class="perla-on-dark has-small-font-size"><a href="mailto:smile@example.com"><?php echo esc_html_x( 'smile@example.com', 'Sample e-mail address', 'perla' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Legal"},"align":"wide","className":"perla-legal perla-reveal","style":{"spacing":{"blockGap":"24px","padding":{"top":"24px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Legal', 'perla' ); ?>"},"align":"wide","className":"perla-legal perla-reveal","style":{"spacing":{"blockGap":"24px","padding":{"top":"24px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group alignwide perla-legal perla-reveal" style="padding-top:24px"><!-- wp:group {"style":{"spacing":{"blockGap":"6px"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"perla-on-dark","fontSize":"small"} -->
 <p class="perla-on-dark has-small-font-size"><?php echo esc_html__( '©', 'perla' ); ?></p>

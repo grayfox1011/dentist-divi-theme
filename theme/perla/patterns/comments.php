@@ -7,7 +7,7 @@
  */
 ?>
 <?php if ( perla_mei_ling() ) : ?>
-<!-- wp:group {"metadata":{"name":"Comments"},"align":"full","className":"perla-comments","style":{"spacing":{"padding":{"top":"0px","bottom":"var:preset|spacing|80"},"blockGap":"var:preset|spacing|70","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Comments', 'perla' ); ?>"},"align":"full","className":"perla-comments","style":{"spacing":{"padding":{"top":"0px","bottom":"var:preset|spacing|80"},"blockGap":"var:preset|spacing|70","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull perla-comments has-white-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:0px;padding-bottom:var(--wp--preset--spacing--80)"><!-- wp:comments -->
 <div class="wp-block-comments"><!-- wp:comments-title {"style":{"typography":{"fontSize":"clamp(24px, 2.2vw, 30px)"}}} /-->
 

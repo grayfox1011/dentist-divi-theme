@@ -8,7 +8,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 const { PATTERNS } = require('../src/patterns');
 const { TEMPLATES, PARTS } = require('../src/templates');
-const { tokens } = require('../src/blocks');
+const { tokens, ta } = require('../src/blocks');
 const CONTENT = require('../src/content');
 
 const BASE = process.env.WP_URL || 'http://localhost:8080';
@@ -68,6 +68,7 @@ function withPhp(html) {
     if (!token) throw new Error(`Unknown token ${id}`);
     switch (token.kind) {
       case 'text': return `<?php echo esc_html__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
+      case 'sample': return `<?php echo esc_html_x( ${php(token.value)}, ${php(token.note)}, '${DOMAIN}' ); ?>`;
       case 'html': return sentence(token.value);
       case 'attr': return `<?php echo esc_attr__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
       // the home page is always there; any other page is looked up, because it may not exist yet
@@ -101,15 +102,28 @@ function emptyDir(dir, extension) {
   for (const file of fs.readdirSync(dir)) if (file.endsWith(extension)) fs.unlinkSync(path.join(dir, file));
 }
 
+// The names of blocks are read in the List View of the editor. In patterns they can be translated;
+// templates are plain HTML and cannot, so there the blocks keep the name of their kind.
+function named(tree, translate) {
+  for (const node of tree) {
+    if (node.attrs.metadata && node.attrs.metadata.name) {
+      if (translate) node.attrs.metadata = { ...node.attrs.metadata, name: ta(node.attrs.metadata.name) };
+      else delete node.attrs.metadata;
+    }
+    named(node.inner, translate);
+  }
+  return tree;
+}
+
 (async () => {
   const jobs = {};
   for (const pattern of PATTERNS) {
-    jobs[`pattern:${pattern.slug}`] = pattern.blocks;
-    if (pattern.otherwise) jobs[`otherwise:${pattern.slug}`] = pattern.otherwise;
-    (pattern.branches || []).forEach((branch, index) => { jobs[`branch:${pattern.slug}:${index}`] = branch.blocks; });
+    jobs[`pattern:${pattern.slug}`] = named(pattern.blocks, true);
+    if (pattern.otherwise) jobs[`otherwise:${pattern.slug}`] = named(pattern.otherwise, true);
+    (pattern.branches || []).forEach((branch, index) => { jobs[`branch:${pattern.slug}:${index}`] = named(branch.blocks, true); });
   }
-  for (const [name, tree] of Object.entries(TEMPLATES)) jobs[`template:${name}`] = tree;
-  for (const [name, tree] of Object.entries(PARTS)) jobs[`part:${name}`] = tree;
+  for (const [name, tree] of Object.entries(TEMPLATES)) jobs[`template:${name}`] = named(tree, false);
+  for (const [name, tree] of Object.entries(PARTS)) jobs[`part:${name}`] = named(tree, false);
 
   const { browser, page } = await sneakIn();
   const version = await page.evaluate(() => (document.body.className.match(/version-(\d+)-(\d+)/) || []).slice(1).join('.'));

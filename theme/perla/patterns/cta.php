@@ -7,7 +7,7 @@
  * Viewport Width: 1400
  */
 ?>
-<!-- wp:group {"metadata":{"name":"Call to action"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|90"},"blockGap":"var:preset|spacing|70","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"mist","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Call to action', 'perla' ); ?>"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|90"},"blockGap":"var:preset|spacing|70","margin":{"top":"0","bottom":"0"}}},"backgroundColor":"mist","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull has-mist-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--90)"><!-- wp:columns {"verticalAlignment":"center","align":"wide","className":"perla-pop perla-panel","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|70","left":"var:preset|spacing|80"},"padding":{"top":"clamp(36px, 5vw, 72px)","right":"clamp(36px, 5vw, 72px)","bottom":"clamp(36px, 5vw, 72px)","left":"clamp(36px, 5vw, 72px)"}},"border":{"radius":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dradius\u002d\u002dlarge)"}},"backgroundColor":"dark"} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-center perla-pop perla-panel has-dark-background-color has-background" style="border-radius:var(--wp--custom--radius--large);padding-top:clamp(36px, 5vw, 72px);padding-right:clamp(36px, 5vw, 72px);padding-bottom:clamp(36px, 5vw, 72px);padding-left:clamp(36px, 5vw, 72px)"><!-- wp:column {"verticalAlignment":"center","width":"66%","className":"perla-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
 <div class="wp-block-column is-vertically-aligned-center perla-stagger" style="flex-basis:66%"><!-- wp:heading {"className":"perla-split","textColor":"white"} -->
@@ -26,7 +26,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-perla-ghost"} -->
-<div class="wp-block-button is-style-perla-ghost"><a class="wp-block-button__link wp-element-button" href="tel:+12175550142">(217) 555-0142</a></div>
+<div class="wp-block-button is-style-perla-ghost"><a class="wp-block-button__link wp-element-button" href="tel:+12175550142"><?php echo esc_html_x( '(217) 555-0142', 'Sample phone number', 'perla' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>

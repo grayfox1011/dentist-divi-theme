@@ -1,7 +1,7 @@
 ( function () {
 	'use strict';
 
-	var label = ( window.perlaCompare && window.perlaCompare.label ) || 'Before and after';
+	var label = window.perlaCompare ? window.perlaCompare.label : '';
 
 	// A group with two images becomes a slider: the first image is "before", the second "after".
 	function sniperWolf( box ) {
