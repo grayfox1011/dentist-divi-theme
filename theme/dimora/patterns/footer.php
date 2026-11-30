@@ -15,7 +15,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"dimora-arrow-link dimora-reveal","fontSize":"x-large"} -->
-<p class="dimora-arrow-link dimora-reveal has-x-large-font-size"><a href="mailto:hello@example.com">hello@example.com</a></p>
+<p class="dimora-arrow-link dimora-reveal has-x-large-font-size"><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Sample e-mail address', 'dimora' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -41,11 +41,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"dimora-soft"} -->
-<p class="dimora-soft"><a href="tel:+442079460321">020 7946 0321</a></p>
+<p class="dimora-soft"><a href="tel:+442079460321"><?php echo esc_html_x( '020 7946 0321', 'Sample phone number', 'dimora' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"dimora-soft"} -->
-<p class="dimora-soft"><a href="mailto:hello@example.com">hello@example.com</a></p>
+<p class="dimora-soft"><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Sample e-mail address', 'dimora' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

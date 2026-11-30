@@ -294,6 +294,15 @@
 				solitonRadar.observe( element );
 			} );
 
+			// The keyboard reaches a link without scrolling to it first: the piece it sits in shows up at once.
+			document.addEventListener( 'focusin', function ( event ) {
+				hidden.slice().forEach( function ( element ) {
+					if ( element.contains( event.target ) ) {
+						spotted( element );
+					}
+				} );
+			} );
+
 			// Pictures that drift a little inside their frame. Only the ones on screen are moved.
 			var drifting = [];
 

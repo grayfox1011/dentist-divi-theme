@@ -33,7 +33,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Numbers', 'dimora' ); ?>"},"className":"dimora-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"grid","minimumColumnWidth":"150px"}} -->
 <div class="wp-block-group dimora-stagger"><!-- wp:group {"className":"dimora-stat","style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-stat"><!-- wp:paragraph {"className":"dimora-number","textColor":"ink"} -->
-<p class="dimora-number has-ink-color has-text-color">64</p>
+<p class="dimora-number has-ink-color has-text-color"><?php echo esc_html_x( '64', 'Sample figure', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
@@ -43,7 +43,7 @@
 
 <!-- wp:group {"className":"dimora-stat","style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-stat"><!-- wp:paragraph {"className":"dimora-number","textColor":"ink"} -->
-<p class="dimora-number has-ink-color has-text-color">12</p>
+<p class="dimora-number has-ink-color has-text-color"><?php echo esc_html_x( '12', 'Sample figure', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
@@ -53,7 +53,7 @@
 
 <!-- wp:group {"className":"dimora-stat","style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-stat"><!-- wp:paragraph {"className":"dimora-number","textColor":"ink"} -->
-<p class="dimora-number has-ink-color has-text-color">9</p>
+<p class="dimora-number has-ink-color has-text-color"><?php echo esc_html_x( '9', 'Sample figure', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
@@ -63,7 +63,7 @@
 
 <!-- wp:group {"className":"dimora-stat","style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-stat"><!-- wp:paragraph {"className":"dimora-number","textColor":"ink"} -->
-<p class="dimora-number has-ink-color has-text-color">4</p>
+<p class="dimora-number has-ink-color has-text-color"><?php echo esc_html_x( '4', 'Sample figure', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->

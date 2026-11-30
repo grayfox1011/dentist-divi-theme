@@ -12,6 +12,7 @@
     "check:starter": "node tools/starter-check.js",
     "package": "bash bin/package.sh",
     "check:unit": "node tools/unit-check.js",
+    "check:keyboard": "node tools/keyboard-check.js",
     "pot": "bash bin/pot.sh"
   },
   "devDependencies": {

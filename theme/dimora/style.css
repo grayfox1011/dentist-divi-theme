@@ -2,14 +2,14 @@
 Theme Name: Dimora
 Author: Fontana Jonathan
 Description: Dimora is a calm, editorial block theme for interior designers, architects and small design studios. Large serif titles, generous white space and photographs that are given room. The home page is ready as soon as the theme is active: a statement hero, a sideways gallery of projects, services that open, the studio in numbers, the process in five steps, a client quote, the journal and a running call to action. Eleven page patterns (Home, Projects, six project case studies, Studio, Services, Contact) and twenty-nine section patterns build the rest of the site, including a project page with facts, story, gallery, material palette and a link to the next project, and a drawing-to-room slider. Everything is made of core blocks, so colours, fonts and every text can be changed in the Site Editor. Scroll animations are included and are switched off automatically for visitors who prefer reduced motion.
-Version: 1.0.1
+Version: 1.0.2
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: dimora
-Tags: one-column, custom-colors, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, block-styles, style-variations, wide-blocks, threaded-comments, translation-ready, portfolio, blog
+Tags: one-column, custom-colors, custom-menu, editor-style, featured-images, full-site-editing, block-patterns, block-styles, style-variations, wide-blocks, threaded-comments, translation-ready, portfolio
 
 Dimora WordPress Theme, (C) 2026 Fontana Jonathan
 Dimora is distributed under the terms of the GNU GPL.
@@ -1380,6 +1380,17 @@ html.lenis body {
 	.dimora-motion .dimora-stagger.is-in > * {
 		animation: dimora-rise 1.2s var(--dimora-ease) backwards;
 		animation-delay: calc(var(--dimora-i, 0) * 90ms);
+	}
+
+	/* The keyboard can reach a link before its section has scrolled in: what holds the focus shows at once. */
+	.dimora-motion .dimora-reveal:not(.is-in):focus-within,
+	.dimora-motion .dimora-stagger:not(.is-in) > :focus-within {
+		opacity: 1;
+	}
+
+	.dimora-motion .dimora-reveal.is-in:focus-within,
+	.dimora-motion .dimora-stagger.is-in > :focus-within {
+		animation: none;
 	}
 
 	.dimora-motion .dimora-split .dimora-word {

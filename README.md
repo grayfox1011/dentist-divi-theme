@@ -137,24 +137,25 @@ I nomi delle funzioni seguono la stessa regola di Perla: prefisso obbligatorio `
 | Validità dei blocchi, WordPress 6.6.4 (`tools/check.js`) | 3297 blocchi in pattern, modelli, 12 pagine e 3 articoli: tutti validi; 71 immagini, tutte caricate |
 | Validità dei blocchi, WordPress 7.1.4 | 3297 blocchi, tutti validi |
 | Dati di prova dei revisori, WordPress 7.1.4 (`tools/unit-check.js`) | 83 viste a 4 larghezze: niente è più largo dello schermo; pagina con commenti attivi: 3 commenti e modulo; pagina con commenti chiusi: niente modulo |
-| `languages/dimora.pot` | 485 testi; tutti i 735 richiami di traduzione dei file PHP hanno il loro testo nel file |
+| `languages/dimora.pot` | 520 testi per i 779 richiami di traduzione dei file PHP; nei pattern restano fuori dalla traduzione solo i separatori fra due link ("·" e "/") |
 | Animazioni (`tools/motion-check.js`, 41 controlli) | 41 su 41 su WordPress 6.6.4 e su 7.1.4 |
-| Plugin (`tools/starter-check.js`) | 25 controlli su 25 (WordPress 7.1.4): creazione, secondo clic senza doppioni, menu creato anche dove ne esisteva già uno, casella per non crearlo, pagine del proprietario lasciate stare, annullamento |
-| Sito WordPress 7.1.4 nuovo, tema e plugin installati dagli zip, un clic | 18 controlli su 18: 13 pagine, menu, 3 articoli, 38 foto nella Libreria media con testo alternativo, home impostata |
+| Solo tastiera (`tools/keyboard-check.js`, 28 controlli) | 28 su 28 su WordPress 6.6.4 e su 7.1.4: skip link su ogni tipo di pagina, ogni link e controllo raggiunto con Tab, visibile e con il segno del fuoco, anche a larghezza di telefono; menu del telefono, modulo dei commenti, ricerca, domande, slider |
+| Registro degli errori PHP | nessuna riga del tema dopo 26 viste da visitatore e 11 da amministratore, su WordPress 6.6.4 e su 7.1.4 |
+| Plugin (`tools/starter-check.js`) | 25 controlli su 25 (WordPress 6.6.4 e 7.1.4): creazione, secondo clic senza doppioni, menu creato anche dove ne esisteva già uno, casella per non crearlo, pagine del proprietario lasciate stare, annullamento |
+| Sito WordPress 7.1.4 nuovo, tema e plugin installati dagli zip, un clic (fatto sulla 1.0.1) | 18 controlli su 18: 13 pagine, menu, 3 articoli, 38 foto nella Libreria media con testo alternativo, home impostata |
 | Solo tema, senza plugin | la home mostra le sezioni pronte; i link verso pagine che non esistono ancora restano inerti invece di dare errore 404 |
 | Home con "Gli ultimi articoli" | elenco vero degli articoli con le pagine successive |
-| Theme Check (plugin ufficiale) | nessun errore, nessun avviso |
+| Theme Check (plugin ufficiale, versione 20260901) | nessun errore, nessun avviso (sulla 1.0.2 eseguito con WordPress 6.6.4) |
 | Plugin Check (plugin ufficiale) | nessun errore |
 | Contrasto dei colori, 5 palette | tutte le coppie testo/fondo usate sono sopra 4,5:1 |
 | Interruttori in Aspetto → Personalizza | animazioni spente: nessuno script di animazione caricato; scorrimento fluido spento: niente Lenis |
 | Movimento ridotto, JavaScript spento, script bloccato | contenuto sempre tutto visibile |
-| Revisione sulle regole di WordPress.org | nessun motivo di rifiuto trovato; 10 osservazioni, 7 corrette (link, blog in home, foto degli articoli nel plugin, nomi dei blocchi traducibili…), 3 lasciate e descritte sotto |
+| Revisione sulle regole di WordPress.org | nessun motivo di rifiuto trovato; 10 osservazioni, 8 corrette (link, blog in home, foto degli articoli nel plugin, nomi dei blocchi e dati di esempio traducibili…), 2 lasciate e descritte sotto |
 | Revisione di accessibilità | 19 osservazioni misurate nel browser, 18 confermate da una seconda verifica: 17 corrette (fra cui menu del telefono con nomi lunghi, fuoco della tastiera sul testo che scorre e sulle schede articolo, stampa, lingue da destra a sinistra), 1 lasciata (menu del telefono senza JavaScript, limite del blocco Navigazione di WordPress) |
 | Viste controllate a occhio | 1920, 1440, 1366×650, 820 (tablet), 390 (telefono), editor di WordPress |
 
 Lasciato com'è, per scelta:
 
-- numero di telefono, e-mail e cifre della demo non passano dalla traduzione: sono dati che ogni studio sostituisce;
 - i titoli delle pagine e gli articoli creati dal plugin sono in inglese anche su un sito in un'altra lingua;
 - i tre link ai social nel footer sono segnaposto ("#") da sostituire.
 
@@ -182,7 +183,24 @@ npm run check:unit
 
 L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo.
 
+## Versione 1.0.2: le correzioni nate dalla verifica di Perla
+
+Perla è stato confrontato punto per punto con la pagina dei requisiti obbligatori di WordPress.org (https://make.wordpress.org/themes/handbook/review/required/). Quattro cose non tornavano e valevano anche per Dimora:
+
+| Requisito | Che cosa non andava | Correzione |
+|---|---|---|
+| Tutti i testi traducibili | Telefono, e-mail, cifre e numeri d'ordine ("(01)", "01") erano scritti fissi nei pattern | Passano da `esc_html_x` con una nota per chi traduce ("Sample phone number", "Number in a list", …). I nomi dei blocchi erano già traducibili |
+| Fuoco della tastiera sempre visibile | Un link poteva ricevere il fuoco mentre la sua sezione era ancora invisibile, in attesa dell'animazione | La sezione che contiene il link compare subito (`motion.js` e due regole in `style.css`) |
+| Fuoco della tastiera sullo slider | Quando Tab arrivava allo slider "disegno e stanza", su uno schermo largo se ne vedeva l'11% e la maniglia con il segno del fuoco restava fuori dalla finestra | Lo slider si porta al centro della finestra quando riceve il fuoco (`compare.js`) |
+| Tag del tema | Il tag `blog` è riservato ai temi "pensati soprattutto per i blog" | Tolto; resta `portfolio`, che descrive Dimora |
+
+In più `readme.txt` elenca ora per nome anche i file dei caratteri, e `compare.js` non ha più una frase inglese di riserva.
+
+`npm run check:keyboard` rifà la prova da tastiera.
+
 ## Per pubblicarlo su WordPress.org
+
+**Non ancora.** Le regole dicono "un solo tema nuovo alla volta": finché Perla è in revisione, Dimora non si può inviare, nemmeno da un altro account. Si invia dopo l'approvazione di Perla.
 
 1. Caricare prima il tema (`dimora.zip`). Il nome "dimora" risultava libero il 15 novembre 2026, va ricontrollato al momento dell'invio.
 2. Il plugin (`dimora-starter.zip`) si carica solo dopo che il tema è stato accettato: da solo non fa niente, e i revisori dei plugin non potrebbero provarlo. Per lo stesso motivo il readme del tema non nomina il plugin: le regole permettono di consigliare solo plugin già presenti su WordPress.org. Si aggiunge la frase con un aggiornamento del tema quando il plugin è online.

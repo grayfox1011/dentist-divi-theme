@@ -21,7 +21,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Principles', 'dimora' ); ?>"},"align":"wide","className":"dimora-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"grid","minimumColumnWidth":"360px"}} -->
 <div class="wp-block-group alignwide dimora-stagger"><!-- wp:group {"className":"dimora-value","style":{"spacing":{"blockGap":"var:preset|spacing|40","padding":{"top":"var:preset|spacing|50"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-value" style="padding-top:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(01)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(01)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -35,7 +35,7 @@
 
 <!-- wp:group {"className":"dimora-value","style":{"spacing":{"blockGap":"var:preset|spacing|40","padding":{"top":"var:preset|spacing|50"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-value" style="padding-top:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(02)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(02)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -49,7 +49,7 @@
 
 <!-- wp:group {"className":"dimora-value","style":{"spacing":{"blockGap":"var:preset|spacing|40","padding":{"top":"var:preset|spacing|50"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-value" style="padding-top:var(--wp--preset--spacing--50)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(03)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(03)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->

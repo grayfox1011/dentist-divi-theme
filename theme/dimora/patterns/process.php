@@ -30,7 +30,7 @@
 <!-- wp:column {"width":"62%","className":"dimora-stagger dimora-rows","style":{"spacing":{"blockGap":"0"}}} -->
 <div class="wp-block-column dimora-stagger dimora-rows" style="flex-basis:62%"><!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Listen', 'dimora' ); ?>"},"className":"dimora-step","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group dimora-step" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">01</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '01', 'Number of a step', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
@@ -46,7 +46,7 @@
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Concept', 'dimora' ); ?>"},"className":"dimora-step","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group dimora-step" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">02</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '02', 'Number of a step', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
@@ -62,7 +62,7 @@
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Detail', 'dimora' ); ?>"},"className":"dimora-step","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group dimora-step" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">03</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '03', 'Number of a step', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
@@ -78,7 +78,7 @@
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Build', 'dimora' ); ?>"},"className":"dimora-step","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group dimora-step" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">04</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '04', 'Number of a step', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
@@ -94,7 +94,7 @@
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Settle in', 'dimora' ); ?>"},"className":"dimora-step","style":{"spacing":{"blockGap":"var:preset|spacing|60","padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group dimora-step" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">05</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '05', 'Number of a step', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->

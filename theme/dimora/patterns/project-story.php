@@ -11,7 +11,7 @@
 <div class="wp-block-group alignfull has-base-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--90);padding-bottom:var(--wp--preset--spacing--90)"><!-- wp:columns {"align":"wide","className":"dimora-chapter dimora-reveal","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|80"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide dimora-chapter dimora-reveal" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:column {"width":"25%"} -->
 <div class="wp-block-column" style="flex-basis:25%"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(01) <?php echo esc_html__( 'The brief', 'dimora' ); ?></p>
+<p class="is-style-dimora-label"><?php echo esc_html__( '(01) The brief', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -25,7 +25,7 @@
 <!-- wp:columns {"align":"wide","className":"dimora-chapter dimora-reveal","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|80"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide dimora-chapter dimora-reveal" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:column {"width":"25%"} -->
 <div class="wp-block-column" style="flex-basis:25%"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(02) <?php echo esc_html__( 'What we did', 'dimora' ); ?></p>
+<p class="is-style-dimora-label"><?php echo esc_html__( '(02) What we did', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -39,7 +39,7 @@
 <!-- wp:columns {"align":"wide","className":"dimora-chapter dimora-reveal","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|80"},"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide dimora-chapter dimora-reveal" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:column {"width":"25%"} -->
 <div class="wp-block-column" style="flex-basis:25%"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(03) <?php echo esc_html__( 'The detail', 'dimora' ); ?></p>
+<p class="is-style-dimora-label"><?php echo esc_html__( '(03) The detail', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 

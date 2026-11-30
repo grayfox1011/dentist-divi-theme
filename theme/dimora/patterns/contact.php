@@ -21,7 +21,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"ink","fontSize":"large"} -->
-<p class="has-ink-color has-text-color has-large-font-size"><a href="mailto:hello@example.com">hello@example.com</a></p>
+<p class="has-ink-color has-text-color has-large-font-size"><a href="mailto:hello@example.com"><?php echo esc_html_x( 'hello@example.com', 'Sample e-mail address', 'dimora' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -31,7 +31,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"ink","fontSize":"large"} -->
-<p class="has-ink-color has-text-color has-large-font-size"><a href="tel:+442079460321">020 7946 0321</a></p>
+<p class="has-ink-color has-text-color has-large-font-size"><a href="tel:+442079460321"><?php echo esc_html_x( '020 7946 0321', 'Sample phone number', 'dimora' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

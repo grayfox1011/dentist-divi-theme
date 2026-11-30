@@ -3,7 +3,7 @@ Contributors: grayfox86
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,6 +58,11 @@ It is a translatable text ("View"). The sideways gallery, the label and smooth s
 
 == Changelog ==
 
+= 1.0.2 =
+* The sample details in the patterns that are not sentences (phone number, e-mail address, figures, numbers in lists) can now be translated.
+* A link that takes the keyboard focus before its section has scrolled into view is now shown at once, instead of waiting for the animation.
+* Removed the "blog" tag: Dimora has a journal, but it is made for studios and their portfolios.
+
 = 1.0.1 =
 * Pages with comments switched on show their comments and the comment form.
 * Wide content (long lines of preformatted text, long addresses, large images with captions, tables, embeds) stays inside the page.
@@ -79,8 +84,8 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 = Fonts =
 
-* Instrument Serif, Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif). License: SIL Open Font License 1.1, https://openfontlicense.org. Licence text: assets/fonts/instrument-serif-LICENSE.txt
-* Instrument Sans, Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans). License: SIL Open Font License 1.1, https://openfontlicense.org. Licence text: assets/fonts/instrument-sans-LICENSE.txt
+* Instrument Serif, Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif). License: SIL Open Font License 1.1, https://openfontlicense.org. Licence text: assets/fonts/instrument-serif-LICENSE.txt. Files: assets/fonts/instrument-serif-latin-400-normal.woff2, instrument-serif-latin-400-italic.woff2, instrument-serif-latin-ext-400-normal.woff2, instrument-serif-latin-ext-400-italic.woff2
+* Instrument Sans, Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans). License: SIL Open Font License 1.1, https://openfontlicense.org. Licence text: assets/fonts/instrument-sans-LICENSE.txt. Files: assets/fonts/instrument-sans-latin-wght-normal.woff2, instrument-sans-latin-wght-italic.woff2, instrument-sans-latin-ext-wght-normal.woff2, instrument-sans-latin-ext-wght-italic.woff2
 
 = Scripts =
 

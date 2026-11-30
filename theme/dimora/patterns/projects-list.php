@@ -22,7 +22,7 @@
 <div class="wp-block-group alignwide dimora-list dimora-stagger"><!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Canal House', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(01)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(01)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -48,7 +48,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Northlight Loft', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(02)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(02)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -74,7 +74,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'The Orchard', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(03)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(03)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -100,7 +100,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Casa Arenal', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(04)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(04)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -126,7 +126,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'The Reading Rooms', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(05)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(05)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -152,7 +152,7 @@
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Atelier Café', 'dimora' ); ?>"},"className":"dimora-list-row","style":{"spacing":{"blockGap":"var:preset|spacing|50","padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group dimora-list-row" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(06)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(06)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->

@@ -1,10 +1,14 @@
-const { b, t, th, ta, url, img, privacy, space, section, flow, row, grid, columns, column, heading, paragraph, label, lead, small, buttons, button, arrowLink, dashes, image } = require('./blocks');
+const { b, t, th, ta, sample, url, img, privacy, space, section, flow, row, grid, columns, column, heading, paragraph, label, lead, small, buttons, button, arrowLink, dashes, image } = require('./blocks');
 const C = require('./content');
 
 const S = C.STUDIO;
 const CONTACT = '/contact/';
 const project = p => `/projects/${p.slug}/`;
 const no = i => String(i + 1).padStart(2, '0');
+const index = i => sample(`(${no(i)})`, 'Number in a list');
+// what visitors read goes through the translation functions, what the links point to does not
+const PHONE = sample(S.phone, 'Sample phone number');
+const EMAIL = sample(S.email, 'Sample e-mail address');
 const alt = file => (C.IMAGES[file] ? ta(C.IMAGES[file]) : '');
 const photo = (file, o = {}) => image(file, { alt: alt(file), ...o });
 
@@ -62,7 +66,7 @@ const projectCard = (p, i, o = {}) => flow({ name: p.title, className: ['dimora-
   photo(`${p.slug}-cover.jpg`, { ratio: o.ratio || '4/5' }),
   row({ justify: 'space-between', valign: 'top', wrap: false, gap: space('40') }, [
     flow({ gap: '4px' }, [heading(`<a href="${url(project(p))}">${t(p.title)}</a>`, { level: o.level || 3, size: o.level ? 'x-large' : undefined }), small(t(`${p.kind}, ${p.place}`), { color: 'muted' })]),
-    label(`(${no(i)})`),
+    label(index(i)),
   ]),
 ]);
 
@@ -99,7 +103,7 @@ function services() {
 }
 
 const statsGrid = (o = {}) => grid({ name: 'Numbers', align: o.align === undefined ? null : o.align, min: o.min || '150px', gap: space('50'), className: ['dimora-stagger', o.className].filter(Boolean).join(' ') }, C.STATS.map(s => flow({ gap: '4px', className: 'dimora-stat' }, [
-  paragraph(s.number, { className: 'dimora-number', color: 'ink' }),
+  paragraph(sample(s.number, 'Sample figure'), { className: 'dimora-number', color: 'ink' }),
   small(t(s.label), { color: 'muted' }),
 ])));
 
@@ -127,7 +131,7 @@ function process() {
         ]),
       ]),
       column({ width: '62%', gap: '0', className: 'dimora-stagger dimora-rows' }, C.PROCESS.map(step => row({ name: step.title, className: 'dimora-step', wrap: false, valign: 'top', gap: space('60'), padding: { top: space('60'), bottom: space('60') } }, [
-        label(step.n),
+        label(sample(step.n, 'Number of a step')),
         flow({ gap: space('30') }, [heading(t(step.title), { level: 3 }), paragraph(t(step.text))]),
       ]))),
     ]),
@@ -175,7 +179,7 @@ function journal() {
 function cta() {
   return section({ name: 'Call to action', bg: 'base', top: space('80'), bottom: space('80'), gap: space('60'), className: 'dimora-cta' }, [
     flow({ name: 'Running line', align: 'full' }, [paragraph(`<a href="${url(CONTACT)}">${t('Tell us about your home')}</a>`, { align: 'center', className: 'dimora-marquee' })]),
-    buttons({ justify: 'center', className: 'dimora-reveal' }, [button(t('Start a project'), url(CONTACT)), button(S.phone, S.phoneLink, { variant: 'outline' })]),
+    buttons({ justify: 'center', className: 'dimora-reveal' }, [button(t('Start a project'), url(CONTACT)), button(PHONE, S.phoneLink, { variant: 'outline' })]),
   ]);
 }
 
@@ -191,7 +195,7 @@ function projectsList() {
   return section({ name: 'Projects index', bg: 'base' }, [
     sectionHead('(Index)', 'Every project, <em>at a glance</em>', { wide: true }),
     flow({ name: 'List', align: 'wide', gap: '0', className: 'dimora-list dimora-stagger' }, C.PROJECTS.map((p, i) => row({ name: p.title, className: 'dimora-list-row', justify: 'space-between', wrap: false, gap: space('50'), padding: { top: space('50'), bottom: space('50') } }, [
-      row({ wrap: false, valign: 'top', gap: space('50') }, [label(`(${no(i)})`), heading(`<a href="${url(project(p))}">${t(p.title)}</a>`, { level: 3 })]),
+      row({ wrap: false, valign: 'top', gap: space('50') }, [label(index(i)), heading(`<a href="${url(project(p))}">${t(p.title)}</a>`, { level: 3 })]),
       row({ wrap: false, gap: space('60') }, [small(t(`${p.kind}, ${p.place}`), { color: 'muted', className: 'dimora-hide-small' }), label(t(p.area))]),
       photo(`${p.slug}-cover.jpg`, { alt: '', ratio: '4/5', className: 'dimora-list-image' }),
     ]))),
@@ -218,7 +222,7 @@ function projectPage(p, i) {
       photo(`${p.slug}-cover.jpg`, { align: 'wide', ratio: '16/9', className: 'dimora-image dimora-parallax' }),
     ]),
     story: section({ name: 'Story', bg: 'base', gap: '0' }, p.story.map((text, n) => columns({ className: 'dimora-chapter dimora-reveal', padding: { top: space('60'), bottom: space('60') }, rowGap: space('40') }, [
-      column({ width: '25%' }, [label(`(${no(n)}) ${t(CHAPTERS[n])}`)]),
+      column({ width: '25%' }, [label(t(`(${no(n)}) ${CHAPTERS[n]}`))]),
       column({ width: '75%' }, [n ? paragraph(t(text), { size: 'large', className: 'dimora-measure' }) : paragraph(t(text), { size: 'xx-large', color: 'ink', className: 'dimora-statement' })]),
     ]))),
     gallery: section({ name: 'Gallery', bg: 'base', top: '0px' }, [
@@ -283,7 +287,7 @@ function values() {
   return section({ name: 'Principles', bg: 'surface' }, [
     sectionHead('(Principles)', 'Three things we will <em>not</em> bend on', { wide: true }),
     grid({ name: 'Principles', min: '360px', gap: space('60'), className: 'dimora-stagger' }, C.VALUES.map((v, i) => flow({ className: 'dimora-value', gap: space('40'), padding: { top: space('50') } }, [
-      label(`(${no(i)})`),
+      label(index(i)),
       heading(t(v.title), { level: 3 }),
       paragraph(t(v.text)),
     ]))),
@@ -335,7 +339,7 @@ function packages() {
       paragraph(t('Fees are agreed in writing before any work starts.'), { className: 'dimora-reveal', color: 'muted' }),
     ]),
     grid({ name: 'Ways', min: '360px', gap: space('60'), className: 'dimora-stagger' }, ways.map(([name, text, price, points], i) => flow({ name, className: 'dimora-value', gap: space('50'), padding: { top: space('50') } }, [
-      label(`(${no(i)})`),
+      label(index(i)),
       flow({ gap: space('30') }, [heading(t(name), { level: 3 }), paragraph(t(text))]),
       paragraph(t(price), { className: 'dimora-price', color: 'ink' }),
       dashes(points.map(point => t(point))),
@@ -349,7 +353,7 @@ function testimonials() {
     sectionHead('(Clients)', 'Said after the dust had <em>settled</em>', { wide: true }),
     grid({ name: 'Quotes', min: '360px', gap: space('60'), className: 'dimora-stagger' }, C.TESTIMONIALS.map(q => flow({ className: 'dimora-value', gap: space('50'), padding: { top: space('50') } }, [
       paragraph(t(`“${q.quote}”`), { size: 'x-large', color: 'ink', className: 'dimora-statement' }),
-      small(`${t(q.name)} · ${t(q.detail)}`, { color: 'muted' }),
+      small(t(`${q.name} · ${q.detail}`), { color: 'muted' }),
     ]))),
   ]);
 }
@@ -379,7 +383,7 @@ function materialsBoard() {
     ]),
     grid({ name: 'Materials', min: '280px', gap: space('50'), className: 'dimora-stagger dimora-quads' }, tiles.map(([file, name], i) => flow({ gap: space('30') }, [
       photo(file, { ratio: '1', className: 'dimora-image' }),
-      row({ justify: 'space-between', wrap: false }, [small(t(name), { color: 'ink' }), label(`(${no(i)})`)]),
+      row({ justify: 'space-between', wrap: false }, [small(t(name), { color: 'ink' }), label(index(i))]),
     ]))),
   ]);
 }
@@ -403,8 +407,8 @@ function contact() {
       column({ width: '56%', gap: space('70') }, [
         statement('Tell us about the place, the people who use it and what is <em>not</em> working. A few lines are enough to start.'),
         grid({ name: 'Details', align: null, min: '280px', gap: space('60'), className: 'dimora-stagger' }, [
-          line('Write', `<a href="mailto:${S.email}">${S.email}</a>`),
-          line('Call', `<a href="${S.phoneLink}">${S.phone}</a>`),
+          line('Write', `<a href="mailto:${S.email}">${EMAIL}</a>`),
+          line('Call', `<a href="${S.phoneLink}">${PHONE}</a>`),
           line('Visit', t(S.address)),
           line('Hours', t(S.hours)),
         ]),
@@ -440,12 +444,12 @@ function footer(o = {}) {
       !o.compact && columns({}, [
         column({ width: '56%', gap: space('50') }, [
           heading(th('Let’s make a <em>home</em> of it.'), { level: 2, size: 'huge', color: 'base', className: 'dimora-split' }),
-          arrowLink(S.email, `mailto:${S.email}`, { size: 'x-large', className: 'dimora-reveal' }),
+          arrowLink(EMAIL, `mailto:${S.email}`, { size: 'x-large', className: 'dimora-reveal' }),
         ]),
         column({ width: '44%' }, [
           grid({ name: 'Details', align: null, min: '220px', gap: space('60'), className: 'dimora-stagger' }, [
             col('Studio', [t(S.address), t(S.hours)]),
-            col('Contact', [`<a href="${S.phoneLink}">${S.phone}</a>`, `<a href="mailto:${S.email}">${S.email}</a>`]),
+            col('Contact', [`<a href="${S.phoneLink}">${PHONE}</a>`, `<a href="mailto:${S.email}">${EMAIL}</a>`]),
             col('Explore', [link('Projects', '/projects/'), link('Studio', '/studio/'), link('Services', '/services/'), link('Journal', '/journal/')]),
             col('Follow', [`<a href="#">${t('Instagram')}</a>`, `<a href="#">${t('Pinterest')}</a>`, `<a href="#">${t('LinkedIn')}</a>`]),
           ]),

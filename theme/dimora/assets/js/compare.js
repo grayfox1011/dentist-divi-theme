@@ -1,7 +1,7 @@
 ( function () {
 	'use strict';
 
-	var label = ( window.dimoraCompare && window.dimoraCompare.label ) || 'Compare';
+	var label = window.dimoraCompare ? window.dimoraCompare.label : '';
 
 	// A group with two images becomes a slider that uncovers the first image over the second.
 	function sniperWolf( box ) {
@@ -34,6 +34,10 @@
 		range.setAttribute( 'aria-label', label );
 		range.addEventListener( 'input', function () {
 			set( parseFloat( range.value ) );
+		} );
+		// The input has no size of its own: when the keyboard reaches it, the whole slider comes into view.
+		range.addEventListener( 'focus', function () {
+			box.scrollIntoView( { block: 'center', behavior: 'instant' } );
 		} );
 
 		handle.className = 'dimora-compare-handle';

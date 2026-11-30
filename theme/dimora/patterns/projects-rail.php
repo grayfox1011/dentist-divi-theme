@@ -43,7 +43,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(01)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(01)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -65,7 +65,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(02)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(02)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -87,7 +87,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(03)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(03)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -109,7 +109,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(04)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(04)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -131,7 +131,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(05)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(05)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -153,7 +153,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"is-style-dimora-label"} -->
-<p class="is-style-dimora-label">(06)</p>
+<p class="is-style-dimora-label"><?php echo esc_html_x( '(06)', 'Number in a list', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

@@ -25,7 +25,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Hannah and Luke', 'dimora' ); ?> · <?php echo esc_html__( 'Canal House', 'dimora' ); ?></p>
+<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Hannah and Luke · Canal House', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -35,7 +35,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Priya', 'dimora' ); ?> · <?php echo esc_html__( 'Northlight Loft', 'dimora' ); ?></p>
+<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'Priya · Northlight Loft', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -45,7 +45,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"muted","fontSize":"small"} -->
-<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'The Aldous family', 'dimora' ); ?> · <?php echo esc_html__( 'The Orchard', 'dimora' ); ?></p>
+<p class="has-muted-color has-text-color has-small-font-size"><?php echo esc_html__( 'The Aldous family · The Orchard', 'dimora' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

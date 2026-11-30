@@ -68,6 +68,7 @@ function withPhp(html) {
     if (!token) throw new Error(`Unknown token ${id}`);
     switch (token.kind) {
       case 'text': return `<?php echo esc_html__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
+      case 'sample': return `<?php echo esc_html_x( ${php(token.value)}, ${php(token.note)}, '${DOMAIN}' ); ?>`;
       case 'html': return sentence(token.value);
       case 'attr': return `<?php echo esc_attr__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
       // the home page is always there; any other page is looked up, because it may not exist yet
