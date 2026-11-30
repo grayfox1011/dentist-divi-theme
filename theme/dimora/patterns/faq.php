@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split"} -->
-<h2 class="wp-block-heading dimora-split"><?php echo wp_kses_post( __( 'Asked at every <em>first</em> meeting', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Asked at every %1$sfirst%2$s meeting', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

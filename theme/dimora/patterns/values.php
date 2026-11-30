@@ -14,7 +14,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split"} -->
-<h2 class="wp-block-heading dimora-split"><?php echo wp_kses_post( __( 'Three things we will <em>not</em> bend on', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Three things we will %1$snot%2$s bend on', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

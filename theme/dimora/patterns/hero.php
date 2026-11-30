@@ -20,7 +20,7 @@
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":1,"className":"dimora-split","fontSize":"display"} -->
-<h1 class="wp-block-heading dimora-split has-display-font-size"><?php echo wp_kses_post( __( 'Homes with a <em>quiet</em> kind of character.', 'dimora' ) ); ?></h1>
+<h1 class="wp-block-heading dimora-split has-display-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Homes with a %1$squiet%2$s kind of character.', 'dimora' ), '<em>', '</em>' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"verticalAlignment":"bottom","className":"dimora-stagger","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|70","left":"var:preset|spacing|80"}}}} -->

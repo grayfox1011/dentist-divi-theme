@@ -2,7 +2,7 @@
 Theme Name: Dimora
 Author: Fontana Jonathan
 Description: Dimora is a calm, editorial block theme for interior designers, architects and small design studios. Large serif titles, generous white space and photographs that are given room. The home page is ready as soon as the theme is active: a statement hero, a sideways gallery of projects, services that open, the studio in numbers, the process in five steps, a client quote, the journal and a running call to action. Eleven page patterns (Home, Projects, six project case studies, Studio, Services, Contact) and twenty-nine section patterns build the rest of the site, including a project page with facts, story, gallery, material palette and a link to the next project, and a drawing-to-room slider. Everything is made of core blocks, so colours, fonts and every text can be changed in the Site Editor. Scroll animations are included and are switched off automatically for visitors who prefer reduced motion.
-Version: 1.0.0
+Version: 1.0.1
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -40,6 +40,62 @@ body {
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
 	text-rendering: optimizeLegibility;
+}
+
+/* Text and markup from anywhere (old posts, imports, comments) stays inside the page. */
+body {
+	overflow-wrap: break-word;
+}
+
+pre {
+	overflow-x: auto;
+	max-width: 100%;
+	white-space: pre-wrap;
+}
+
+:where(img, video, iframe, embed, object) {
+	max-width: 100%;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) img {
+	height: auto;
+}
+
+.wp-caption {
+	max-width: 100%;
+}
+
+.wp-block-comment-template .is-layout-flex > .wp-block-group {
+	min-width: 0;
+}
+
+/* A table, a quotation or preformatted text typed by hand has no block around it: it gets the look of its block. */
+:where(.wp-block-post-content, .wp-block-comment-content) table:not([class]):not(.wp-block-table table) {
+	display: block;
+	overflow-x: auto;
+	border-collapse: collapse;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) table:not([class]):not(.wp-block-table table) :where(th, td) {
+	padding: 12px 14px;
+	border: 1px solid var(--wp--preset--color--line);
+	text-align: start;
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) blockquote:not([class]) {
+	margin-inline: 0;
+	padding-inline-start: 24px;
+	border-inline-start: 1px solid var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--ink);
+}
+
+:where(.wp-block-post-content, .wp-block-comment-content) pre:not([class]) {
+	padding: 18px 22px;
+	border: 1px solid var(--wp--preset--color--line);
+	background: var(--wp--preset--color--surface);
+	color: var(--wp--preset--color--ink);
+	font-size: 14px;
+	line-height: 1.6;
 }
 
 ::selection {

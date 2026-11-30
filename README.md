@@ -101,6 +101,8 @@ tools/build.js     scrive pattern, modelli e i dati del plugin facendoli salvare
 tools/photos.py    ritaglia le foto
 tools/check.js     controlla che ogni blocco sia valido
 tools/motion-check.js, tools/starter-check.js   prove di animazioni e plugin
+tools/unit-check.js  i dati di prova dei revisori di WordPress.org: niente più largo dello schermo, commenti nelle pagine
+bin/pot.sh         rigenera languages/dimora.pot dopo aver cambiato dei testi
 bin/setup.sh       sito di prova con Docker
 bin/package.sh     crea i due zip
 ```
@@ -117,6 +119,7 @@ I nomi delle funzioni seguono la stessa regola di Perla: prefisso obbligatorio `
 | `dimora_stealth_camo` | stili di blocco (etichetta, elenco a trattini, riga numerata) |
 | `dimora_codec` | categorie dei pattern |
 | `dimora_big_boss` | dice se la home scelta ha un contenuto suo |
+| `dimora_mei_ling` | dice se l'articolo o la pagina ha commenti da mostrare o il modulo aperto |
 | `dimora_psycho_mantis` | carica il cursore disegno/stanza solo dove serve |
 | `dimora_big_shell` | carica lo script che adatta il nome del sito alla larghezza del footer |
 | `dimora_otacon`, `dimora_grey_fox` | interruttori delle animazioni |
@@ -130,9 +133,11 @@ I nomi delle funzioni seguono la stessa regola di Perla: prefisso obbligatorio `
 
 | Prova | Esito |
 |---|---|
-| Costruzione dei pattern con l'editor di WordPress 6.6 | 50 pattern, 8 modelli, 2 parti di modello scritti dall'editor stesso |
-| Validità dei blocchi, WordPress 6.6.4 (`tools/check.js`) | 3243 blocchi in pattern, modelli, 12 pagine e 3 articoli: tutti validi; 71 immagini, tutte caricate |
-| Validità dei blocchi, WordPress 7.1.4 | 3243 blocchi, tutti validi |
+| Costruzione dei pattern con l'editor di WordPress 6.6 | 51 pattern, 8 modelli, 2 parti di modello scritti dall'editor stesso |
+| Validità dei blocchi, WordPress 6.6.4 (`tools/check.js`) | 3297 blocchi in pattern, modelli, 12 pagine e 3 articoli: tutti validi; 71 immagini, tutte caricate |
+| Validità dei blocchi, WordPress 7.1.4 | 3297 blocchi, tutti validi |
+| Dati di prova dei revisori, WordPress 7.1.4 (`tools/unit-check.js`) | 83 viste a 4 larghezze: niente è più largo dello schermo; pagina con commenti attivi: 3 commenti e modulo; pagina con commenti chiusi: niente modulo |
+| `languages/dimora.pot` | 485 testi; tutti i 735 richiami di traduzione dei file PHP hanno il loro testo nel file |
 | Animazioni (`tools/motion-check.js`, 41 controlli) | 41 su 41 su WordPress 6.6.4 e su 7.1.4 |
 | Plugin (`tools/starter-check.js`) | 25 controlli su 25 (WordPress 7.1.4): creazione, secondo clic senza doppioni, menu creato anche dove ne esisteva già uno, casella per non crearlo, pagine del proprietario lasciate stare, annullamento |
 | Sito WordPress 7.1.4 nuovo, tema e plugin installati dagli zip, un clic | 18 controlli su 18: 13 pagine, menu, 3 articoli, 38 foto nella Libreria media con testo alternativo, home impostata |
@@ -154,6 +159,28 @@ Lasciato com'è, per scelta:
 - i tre link ai social nel footer sono segnaposto ("#") da sostituire.
 
 Non verificato: browser diversi da Chromium (Firefox e Safari non sono installati in questo ambiente); dispositivi reali; lettori di schermo veri; lingue da destra a sinistra; la revisione umana di WordPress.org, che è l'unica che conta davvero.
+
+## Versione 1.0.1: le richieste del revisore di Perla, applicate prima dell'invio
+
+La revisione di Perla su WordPress.org si è chiusa con quattro richieste. Dimora è costruito allo stesso modo, quindi le avrebbe ricevute uguali: sono state corrette prima di inviarlo.
+
+| Richiesta | Che cosa non andava in Dimora | Correzione |
+|---|---|---|
+| Commenti nelle pagine | I modelli delle pagine non avevano la sezione dei commenti | La sezione è nel pattern `comments`, usato da articoli, pagine e pagine senza titolo; compare solo quando ci sono commenti o il modulo è aperto |
+| `esc_html__` al posto di `__` | 13 testi in `functions.php` e 31 frasi con una parola in corsivo nei pattern | Tutti i testi passano da `esc_html__` o `esc_attr__`; le frasi con un tag usano `printf` |
+| File `.pot` | Mancava | `languages/dimora.pot` con 485 testi e `load_theme_textdomain`; si rigenera con `npm run pot` |
+| Contenuti larghi | Dimora taglia ciò che esce dalla pagina, quindi non compariva la barra di scorrimento ma il contenuto veniva tagliato: 13 viste su 83 dei dati di prova | Le stesse regole di Perla: righe che vanno a capo, immagini e incorporati dentro la colonna, tabelle scritte a mano che scorrono nel proprio riquadro |
+
+### Dati di prova dei revisori
+
+```bash
+curl -L -o unit.xml https://raw.githubusercontent.com/WPTT/theme-unit-test/master/themeunittestdata.wordpress.xml
+docker compose run --rm cli wp plugin install wordpress-importer --activate
+docker compose run --rm -T cli sh -c 'cat > /tmp/unit.xml && wp import /tmp/unit.xml --authors=create' < unit.xml
+npm run check:unit
+```
+
+L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo.
 
 ## Per pubblicarlo su WordPress.org
 

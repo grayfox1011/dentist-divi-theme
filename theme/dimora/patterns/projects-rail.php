@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split"} -->
-<h2 class="wp-block-heading dimora-split"><?php echo wp_kses_post( __( 'Six places we are <em>proud</em> of', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Six places we are %1$sproud%2$s of', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

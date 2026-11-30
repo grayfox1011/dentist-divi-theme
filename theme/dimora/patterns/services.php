@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split","textColor":"base"} -->
-<h2 class="wp-block-heading dimora-split has-base-color has-text-color"><?php echo wp_kses_post( __( 'What we <em>do</em>', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split has-base-color has-text-color"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'What we %1$sdo%2$s', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

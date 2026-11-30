@@ -11,7 +11,7 @@
 <div class="wp-block-group alignfull has-base-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--90)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|70","left":"var:preset|spacing|80"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"54%","style":{"spacing":{"blockGap":"var:preset|spacing|60"}}} -->
 <div class="wp-block-column" style="flex-basis:54%"><!-- wp:paragraph {"className":"dimora-statement dimora-split","textColor":"ink","fontSize":"xx-large"} -->
-<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php echo wp_kses_post( __( 'We design homes, and a few hotels and cafés, for people who notice how a door handle feels. The work is slow, detailed and <em>worth it</em>.', 'dimora' ) ); ?></p>
+<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'We design homes, and a few hotels and cafés, for people who notice how a door handle feels. The work is slow, detailed and %1$sworth it%2$s.', 'dimora' ), '<em>', '</em>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"dimora-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"default"}} -->

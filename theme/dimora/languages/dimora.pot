@@ -1,0 +1,2506 @@
+# Copyright (C) 2026 Fontana Jonathan
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dimora 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/dimora\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T16:54:37+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dimora\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Dimora"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Dimora is a calm, editorial block theme for interior designers, architects and small design studios. Large serif titles, generous white space and photographs that are given room. The home page is ready as soon as the theme is active: a statement hero, a sideways gallery of projects, services that open, the studio in numbers, the process in five steps, a client quote, the journal and a running call to action. Eleven page patterns (Home, Projects, six project case studies, Studio, Services, Contact) and twenty-nine section patterns build the rest of the site, including a project page with facts, story, gallery, material palette and a link to the next project, and a drawing-to-room slider. Everything is made of core blocks, so colours, fonts and every text can be changed in the Site Editor. Scroll animations are included and are switched off automatically for visitors who prefer reduced motion."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Fontana Jonathan"
+msgstr ""
+
+#: functions.php:29
+msgid "Small label"
+msgstr ""
+
+#: functions.php:30
+msgid "Dashes and lines"
+msgstr ""
+
+#: functions.php:31
+msgid "Numbered row"
+msgstr ""
+
+#: functions.php:52
+msgid "Dimora sections"
+msgstr ""
+
+#: functions.php:53
+msgid "Ready-made sections: hero, projects, services, process, quote, questions and more."
+msgstr ""
+
+#: functions.php:60
+msgid "Dimora pages"
+msgstr ""
+
+#: functions.php:61
+msgid "Whole pages: Home, Projects, a project case study, Studio, Services and Contact."
+msgstr ""
+
+#: functions.php:122
+msgid "Drag to compare the drawing and the room"
+msgstr ""
+
+#: functions.php:157
+msgid "Animations"
+msgstr ""
+
+#: functions.php:158
+msgid "Visitors who ask their device for reduced motion never see the animations, whatever you choose here."
+msgstr ""
+
+#: functions.php:164
+msgid "Animate sections as they scroll into view"
+msgstr ""
+
+#: functions.php:165
+msgid "Smooth scrolling with the mouse wheel"
+msgstr ""
+
+#: functions.php:221
+msgid "View"
+msgstr ""
+
+#: patterns/blog-header.php
+msgctxt "Pattern title"
+msgid "Journal header"
+msgstr ""
+
+#: patterns/blog-header.php:9
+#: patterns/search-header.php:9
+msgid "Page title"
+msgstr ""
+
+#: patterns/blog-header.php:12
+#: patterns/front-page.php:33
+#: patterns/journal.php:14
+msgid "(Journal)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/blog-header.php:16
+#: patterns/front-page.php:37
+#: patterns/journal.php:18
+#, php-format
+msgid "Notes on %1$sliving%2$s well"
+msgstr ""
+
+#: patterns/blog-header.php:20
+msgid "Short, practical pieces on paint, budgets, builders and the questions clients ask us most."
+msgstr ""
+
+#: patterns/comments.php
+msgctxt "Pattern title"
+msgid "Comments"
+msgstr ""
+
+#: patterns/comments.php:10
+msgid "Comments"
+msgstr ""
+
+#: patterns/compare.php
+msgctxt "Pattern title"
+msgid "Drawing and room slider"
+msgstr ""
+
+#: patterns/compare.php:10
+msgid "Drawing and room"
+msgstr ""
+
+#: patterns/compare.php:13
+#: patterns/faq.php:13
+#: patterns/front-page.php:31
+#: patterns/journal.php:11
+#: patterns/journal.php:12
+#: patterns/materials.php:11
+#: patterns/materials.php:12
+#: patterns/packages.php:11
+#: patterns/packages.php:12
+#: patterns/page-contact.php:17
+#: patterns/page-project-atelier-cafe.php:147
+#: patterns/page-project-casa-arenal.php:147
+#: patterns/page-project-northlight-loft.php:147
+#: patterns/page-project-reading-rooms.php:147
+#: patterns/page-project-the-orchard.php:147
+#: patterns/post-footer.php:18
+#: patterns/process.php:14
+#: patterns/project-materials.php:13
+#: patterns/projects-list.php:11
+#: patterns/projects-rail.php:12
+#: patterns/services.php:13
+#: patterns/studio.php:19
+#: patterns/team.php:11
+#: patterns/team.php:12
+#: patterns/testimonials.php:11
+#: patterns/values.php:11
+msgid "Heading"
+msgstr ""
+
+#: patterns/compare.php:15
+msgid "(From drawing to room)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/compare.php:19
+#, php-format
+msgid "What we draw is what gets %1$sbuilt%2$s"
+msgstr ""
+
+#: patterns/compare.php:24
+msgid "Drag the handle. Every project is drawn in full before a builder is asked for a price, so the room you approve on paper is the room you walk into."
+msgstr ""
+
+#: patterns/compare.php:29
+msgid "Drag to compare"
+msgstr ""
+
+#: patterns/compare.php:31
+msgid "Pencil drawing of the same bedroom, with the bed, headboard and blinds in outline"
+msgstr ""
+
+#: patterns/compare.php:31
+msgid "Drawing"
+msgstr ""
+
+#: patterns/compare.php:35
+msgid "Bedroom with a low timber bed, an arched panelled headboard and grey blinds"
+msgstr ""
+
+#: patterns/compare.php:35
+msgid "Built"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact details and brief"
+msgstr ""
+
+#: patterns/contact.php:10
+#: patterns/footer-compact.php:21
+#: patterns/footer.php:40
+msgid "Contact"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/contact.php:14
+#, php-format
+msgid "Tell us about the place, the people who use it and what is %1$snot%2$s working. A few lines are enough to start."
+msgstr ""
+
+#: patterns/contact.php:17
+#: patterns/footer.php:23
+#: patterns/hero.php:12
+msgid "Details"
+msgstr ""
+
+#: patterns/contact.php:20
+msgid "Write"
+msgstr ""
+
+#: patterns/contact.php:30
+msgid "Call"
+msgstr ""
+
+#: patterns/contact.php:40
+msgid "Visit"
+msgstr ""
+
+#: patterns/contact.php:44
+#: patterns/footer.php:30
+msgid "18 Larkspur Yard, London E2"
+msgstr ""
+
+#: patterns/contact.php:50
+msgid "Hours"
+msgstr ""
+
+#: patterns/contact.php:54
+#: patterns/footer.php:34
+msgid "Monday to Friday, 9am – 6pm"
+msgstr ""
+
+#: patterns/contact.php:59
+msgid "Brief"
+msgstr ""
+
+#: patterns/contact.php:61
+msgid "(Useful to know)"
+msgstr ""
+
+#: patterns/contact.php:66
+msgid "What kind of place it is, and roughly how big"
+msgstr ""
+
+#: patterns/contact.php:70
+msgid "Where it is"
+msgstr ""
+
+#: patterns/contact.php:74
+msgid "When you would like to start"
+msgstr ""
+
+#: patterns/contact.php:78
+msgid "A budget, even a rough one"
+msgstr ""
+
+#: patterns/contact.php:84
+msgid "Write to us"
+msgstr ""
+
+#: patterns/contact.php:88
+msgid "Call the studio"
+msgstr ""
+
+#: patterns/contact.php:93
+msgid "Would you rather have a form here? Put the form block of your favourite form plugin in place of these buttons."
+msgstr ""
+
+#: patterns/contact.php:100
+msgid "Corridor of white arches lit from the floor, leading to a dark doorway"
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern title"
+msgid "Running call to action"
+msgstr ""
+
+#: patterns/cta.php:10
+msgid "Call to action"
+msgstr ""
+
+#: patterns/cta.php:11
+msgid "Running line"
+msgstr ""
+
+#: patterns/cta.php:13
+msgid "Tell us about your home"
+msgstr ""
+
+#: patterns/cta.php:19
+#: patterns/header-overlay.php:18
+#: patterns/header.php:18
+#: patterns/hero-split.php:27
+msgid "Start a project"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "Questions and answers"
+msgstr ""
+
+#: patterns/faq.php:10
+#: patterns/page-contact.php:14
+msgid "Questions"
+msgstr ""
+
+#: patterns/faq.php:15
+#: patterns/page-contact.php:19
+msgid "(Questions)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/faq.php:19
+#: patterns/page-contact.php:23
+#, php-format
+msgid "Asked at every %1$sfirst%2$s meeting"
+msgstr ""
+
+#: patterns/faq.php:24
+#: patterns/page-contact.php:28
+msgid "Ask us something else"
+msgstr ""
+
+#: patterns/faq.php:30
+#: patterns/page-contact.php:34
+msgid "What does a project cost?"
+msgstr ""
+
+#: patterns/faq.php:31
+#: patterns/page-contact.php:35
+msgid "For a full renovation our fee is usually between 10 and 14 per cent of the building cost, agreed as a fixed sum once the scope is clear. Furniture-only projects are charged by the room. A day of advice is a flat fee."
+msgstr ""
+
+#: patterns/faq.php:36
+#: patterns/page-contact.php:40
+msgid "How long does it take?"
+msgstr ""
+
+#: patterns/faq.php:37
+#: patterns/page-contact.php:41
+msgid "A whole house takes about four months to design and six to nine to build. A single room can be done in ten weeks. We give you a programme with the fee proposal."
+msgstr ""
+
+#: patterns/faq.php:42
+#: patterns/page-contact.php:46
+msgid "Do you work outside London?"
+msgstr ""
+
+#: patterns/faq.php:43
+#: patterns/page-contact.php:47
+msgid "Yes. About half our projects are elsewhere in Britain and a few are abroad. Travel is charged at cost."
+msgstr ""
+
+#: patterns/faq.php:48
+#: patterns/page-contact.php:52
+msgid "Can you work with my architect or builder?"
+msgstr ""
+
+#: patterns/faq.php:49
+#: patterns/page-contact.php:53
+msgid "Gladly. We often join a team that is already in place, and we can also recommend people we trust."
+msgstr ""
+
+#: patterns/faq.php:54
+#: patterns/page-contact.php:58
+msgid "Is my project too small?"
+msgstr ""
+
+#: patterns/faq.php:55
+#: patterns/page-contact.php:59
+msgid "Probably not. We have designed a single bookcase and a hotel in the same year. If we are not the right fit we will say so and suggest someone who is."
+msgstr ""
+
+#: patterns/footer-compact.php
+msgctxt "Pattern title"
+msgid "Footer on one line"
+msgstr ""
+
+#: patterns/footer-compact.php:10
+#: patterns/footer.php:10
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer-compact.php:11
+#: patterns/footer.php:97
+msgid "Legal"
+msgstr ""
+
+#: patterns/footer-compact.php:14
+#: patterns/footer.php:100
+msgid "©"
+msgstr ""
+
+#: patterns/footer-compact.php:21
+#: patterns/footer.php:58
+#: patterns/page-project-atelier-cafe.php:15
+#: patterns/page-project-casa-arenal.php:15
+#: patterns/page-project-northlight-loft.php:15
+#: patterns/page-project-reading-rooms.php:15
+#: patterns/page-project-the-orchard.php:15
+#: patterns/project-hero.php:13
+#: patterns/projects-grid.php:10
+msgid "Projects"
+msgstr ""
+
+#: patterns/footer-compact.php:21
+#: patterns/footer.php:26
+#: patterns/footer.php:62
+#: patterns/studio.php:10
+msgid "Studio"
+msgstr ""
+
+#: patterns/footer-compact.php:25
+#: patterns/footer.php:107
+msgid "Terms"
+msgstr ""
+
+#: patterns/footer-compact.php:25
+#: patterns/footer.php:107
+msgid "Back to top"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer with large call and wordmark"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/footer.php:14
+#, php-format
+msgid "Let’s make a %1$shome%2$s of it."
+msgstr ""
+
+#: patterns/footer.php:54
+msgid "Explore"
+msgstr ""
+
+#: patterns/footer.php:66
+#: patterns/services.php:10
+msgid "Services"
+msgstr ""
+
+#: patterns/footer.php:70
+#: patterns/front-page.php:30
+#: patterns/journal.php:10
+msgid "Journal"
+msgstr ""
+
+#: patterns/footer.php:76
+msgid "Follow"
+msgstr ""
+
+#: patterns/footer.php:80
+msgid "Instagram"
+msgstr ""
+
+#: patterns/footer.php:84
+msgid "Pinterest"
+msgstr ""
+
+#: patterns/footer.php:88
+msgid "LinkedIn"
+msgstr ""
+
+#: patterns/front-page.php
+msgctxt "Pattern title"
+msgid "Front page"
+msgstr ""
+
+#: patterns/front-page.php:66
+#: patterns/journal.php:44
+msgid "Your latest articles will be shown here."
+msgstr ""
+
+#: patterns/header-overlay.php
+msgctxt "Pattern title"
+msgid "Header with full-screen menu"
+msgstr ""
+
+#: patterns/header-overlay.php:10
+#: patterns/header.php:10
+msgid "Header"
+msgstr ""
+
+#: patterns/header-overlay.php:14
+#: patterns/header.php:14
+msgid "Menu"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header with menu"
+msgstr ""
+
+#: patterns/hero-split.php
+msgctxt "Pattern title"
+msgid "Hero with photo beside the title"
+msgstr ""
+
+#: patterns/hero-split.php:10
+msgid "Hero with photo"
+msgstr ""
+
+#: patterns/hero-split.php:14
+#: patterns/hero.php:14
+msgid "Interior architecture studio"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/hero-split.php:18
+#, php-format
+msgid "Rooms that feel like %1$syou%2$s on a good day."
+msgstr ""
+
+#: patterns/hero-split.php:22
+msgid "A small studio for considered homes, hotels and cafés. We work across Britain and, now and then, a little further."
+msgstr ""
+
+#: patterns/hero-split.php:31
+#: patterns/hero.php:39
+#: patterns/not-found.php:29
+msgid "See the projects"
+msgstr ""
+
+#: patterns/hero-split.php:38
+#: patterns/studio-story.php:30
+msgid "Wooden shelves on a black steel frame with a carved bird and a wire tree sculpture"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero with large title and photo"
+msgstr ""
+
+#: patterns/hero.php:10
+msgid "Hero"
+msgstr ""
+
+#: patterns/hero.php:18
+msgid "London, since 2013"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/hero.php:23
+#, php-format
+msgid "Homes with a %1$squiet%2$s kind of character."
+msgstr ""
+
+#: patterns/hero.php:29
+msgid "(Selected work, 2022 – 2025)"
+msgstr ""
+
+#: patterns/hero.php:35
+msgid "We plan the rooms, draw the joinery and choose the last lamp, for people who would rather live in their home than show it off."
+msgstr ""
+
+#: patterns/hero.php:46
+msgid "Sunlit lounge with coral armchairs, grey sofas and arched timber doors facing the water"
+msgstr ""
+
+#: patterns/journal.php
+msgctxt "Pattern title"
+msgid "Latest articles"
+msgstr ""
+
+#: patterns/journal.php:23
+msgid "All articles"
+msgstr ""
+
+#: patterns/materials.php
+msgctxt "Pattern title"
+msgid "Material library"
+msgstr ""
+
+#: patterns/materials.php:10
+msgid "Material library"
+msgstr ""
+
+#: patterns/materials.php:14
+msgid "(Material library)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/materials.php:18
+#, php-format
+msgid "Things you can %1$stouch%2$s"
+msgstr ""
+
+#: patterns/materials.php:23
+msgid "Samples live in the studio. Come and handle them."
+msgstr ""
+
+#: patterns/materials.php:27
+#: patterns/page-project-atelier-cafe.php:144
+#: patterns/page-project-casa-arenal.php:144
+#: patterns/page-project-northlight-loft.php:144
+#: patterns/page-project-reading-rooms.php:144
+#: patterns/page-project-the-orchard.php:144
+#: patterns/project-materials.php:10
+msgid "Materials"
+msgstr ""
+
+#: patterns/materials.php:30
+msgid "Polished marble with flowing grey and brown veins"
+msgstr ""
+
+#: patterns/materials.php:35
+msgid "Veined marble"
+msgstr ""
+
+#: patterns/materials.php:46
+msgid "Beige suede upholstery with a soft, clouded surface"
+msgstr ""
+
+#: patterns/materials.php:51
+msgid "Brushed suede"
+msgstr ""
+
+#: patterns/materials.php:62
+msgid "Grey concrete panels with fine joints and fixing points"
+msgstr ""
+
+#: patterns/materials.php:67
+msgid "Concrete panels"
+msgstr ""
+
+#: patterns/materials.php:78
+msgid "Sand-coloured rough plaster in sunlight, crossed by a thin shadow"
+msgstr ""
+
+#: patterns/materials.php:83
+msgid "Rough plaster"
+msgstr ""
+
+#: patterns/not-found.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:9
+msgid "Not found"
+msgstr ""
+
+#: patterns/not-found.php:12
+msgid "(404)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/not-found.php:16
+#, php-format
+msgid "This room does %1$snot%2$s exist."
+msgstr ""
+
+#: patterns/not-found.php:20
+msgid "The page may have moved, or the address may be mistyped."
+msgstr ""
+
+#: patterns/not-found.php:25
+msgid "Back to the home page"
+msgstr ""
+
+#: patterns/numbers.php
+msgctxt "Pattern title"
+msgid "Numbers"
+msgstr ""
+
+#: patterns/numbers.php:10
+#: patterns/numbers.php:11
+#: patterns/studio.php:33
+msgid "Numbers"
+msgstr ""
+
+#: patterns/numbers.php:18
+#: patterns/studio.php:40
+msgid "Homes and places completed"
+msgstr ""
+
+#: patterns/numbers.php:28
+#: patterns/studio.php:50
+msgid "Years of practice"
+msgstr ""
+
+#: patterns/numbers.php:38
+#: patterns/studio.php:60
+msgid "People in the studio"
+msgstr ""
+
+#: patterns/numbers.php:48
+#: patterns/studio.php:70
+msgid "Countries we have built in"
+msgstr ""
+
+#: patterns/packages.php
+msgctxt "Pattern title"
+msgid "Three ways to work together, with fees"
+msgstr ""
+
+#: patterns/packages.php:10
+msgid "Ways to work"
+msgstr ""
+
+#: patterns/packages.php:14
+msgid "(Ways to work)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/packages.php:18
+#, php-format
+msgid "Three ways to %1$sbegin%2$s"
+msgstr ""
+
+#: patterns/packages.php:23
+msgid "Fees are agreed in writing before any work starts."
+msgstr ""
+
+#: patterns/packages.php:27
+msgid "Ways"
+msgstr ""
+
+#: patterns/packages.php:28
+#: patterns/packages.php:35
+#: patterns/services-detail.php:156
+#: patterns/services.php:164
+msgid "A day of advice"
+msgstr ""
+
+#: patterns/packages.php:39
+msgid "One designer, one day, in your home. You keep the sketches and a written list of what to do next."
+msgstr ""
+
+#: patterns/packages.php:44
+msgid "From £650"
+msgstr ""
+
+#: patterns/packages.php:49
+msgid "A visit of six hours"
+msgstr ""
+
+#: patterns/packages.php:53
+msgid "Sketches and a shopping list"
+msgstr ""
+
+#: patterns/packages.php:57
+msgid "No obligation to go further"
+msgstr ""
+
+#: patterns/packages.php:62
+#: patterns/packages.php:100
+#: patterns/packages.php:138
+msgid "Ask about this"
+msgstr ""
+
+#: patterns/packages.php:66
+#: patterns/packages.php:73
+msgid "One room"
+msgstr ""
+
+#: patterns/packages.php:77
+msgid "A full design for a single room: layout, lighting, joinery, furniture and a schedule your builder can price."
+msgstr ""
+
+#: patterns/packages.php:82
+msgid "From £3,800"
+msgstr ""
+
+#: patterns/packages.php:87
+msgid "Two design meetings"
+msgstr ""
+
+#: patterns/packages.php:91
+msgid "Drawings and specifications"
+msgstr ""
+
+#: patterns/packages.php:95
+msgid "Sourcing and ordering"
+msgstr ""
+
+#: patterns/packages.php:104
+#: patterns/packages.php:111
+msgid "The whole house"
+msgstr ""
+
+#: patterns/packages.php:115
+msgid "From the first survey to hanging the pictures, with one person in charge throughout."
+msgstr ""
+
+#: patterns/packages.php:120
+msgid "10 to 14% of the build cost"
+msgstr ""
+
+#: patterns/packages.php:125
+msgid "Concept, detail and site visits"
+msgstr ""
+
+#: patterns/packages.php:129
+msgid "Tenders and contractor management"
+msgstr ""
+
+#: patterns/packages.php:133
+msgid "Furniture, art and styling"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact"
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Home"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php
+msgctxt "Pattern title"
+msgid "Project: Atelier Café"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:12
+#: patterns/page-project-casa-arenal.php:12
+#: patterns/page-project-northlight-loft.php:12
+#: patterns/page-project-reading-rooms.php:12
+#: patterns/page-project-the-orchard.php:12
+#: patterns/project-hero.php:10
+msgid "Project"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:15
+msgid "Café and bakery"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:19
+#: patterns/page-project-reading-rooms.php:232
+#: patterns/projects-grid.php:122
+#: patterns/projects-grid.php:130
+#: patterns/projects-list.php:152
+#: patterns/projects-list.php:159
+#: patterns/projects-rail.php:139
+#: patterns/projects-rail.php:147
+msgid "Atelier Café"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:25
+msgid "Forty seats, one long counter and the smell of cardamom."
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:30
+#: patterns/page-project-casa-arenal.php:30
+#: patterns/page-project-northlight-loft.php:30
+#: patterns/page-project-reading-rooms.php:30
+#: patterns/page-project-the-orchard.php:30
+#: patterns/project-hero.php:28
+msgid "Facts"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:33
+#: patterns/page-project-casa-arenal.php:33
+#: patterns/page-project-northlight-loft.php:33
+#: patterns/page-project-reading-rooms.php:33
+#: patterns/page-project-the-orchard.php:33
+#: patterns/project-hero.php:31
+msgid "Location"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:37
+msgid "Copenhagen"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:43
+#: patterns/page-project-casa-arenal.php:43
+#: patterns/page-project-northlight-loft.php:43
+#: patterns/page-project-reading-rooms.php:43
+#: patterns/page-project-the-orchard.php:43
+#: patterns/project-hero.php:41
+msgid "Year"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:47
+msgid "2022"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:53
+#: patterns/page-project-casa-arenal.php:53
+#: patterns/page-project-northlight-loft.php:53
+#: patterns/page-project-reading-rooms.php:53
+#: patterns/page-project-the-orchard.php:53
+#: patterns/project-hero.php:51
+msgid "Size"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:57
+#: patterns/projects-list.php:169
+msgid "80 m²"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:63
+#: patterns/page-project-casa-arenal.php:63
+#: patterns/page-project-northlight-loft.php:63
+#: patterns/page-project-reading-rooms.php:63
+#: patterns/page-project-the-orchard.php:63
+#: patterns/project-hero.php:61
+msgid "Scope"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:67
+msgid "Interior architecture, counter, lighting"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:76
+#: patterns/projects-grid.php:124
+#: patterns/projects-rail.php:141
+msgid "Grey tub chairs, a round black table and an orange sofa beside a timber screen and tall windows"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:80
+#: patterns/page-project-casa-arenal.php:80
+#: patterns/page-project-northlight-loft.php:80
+#: patterns/page-project-reading-rooms.php:80
+#: patterns/page-project-the-orchard.php:80
+#: patterns/project-story.php:10
+#: patterns/studio-story.php:10
+msgid "Story"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:84
+#: patterns/page-project-casa-arenal.php:84
+#: patterns/page-project-northlight-loft.php:84
+#: patterns/page-project-reading-rooms.php:84
+#: patterns/page-project-the-orchard.php:84
+#: patterns/project-story.php:14
+msgid "The brief"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:90
+msgid "A bakery that sells out by eleven needed a room people would want to stay in after the buns were gone."
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:98
+#: patterns/page-project-casa-arenal.php:98
+#: patterns/page-project-northlight-loft.php:98
+#: patterns/page-project-reading-rooms.php:98
+#: patterns/page-project-the-orchard.php:98
+#: patterns/project-story.php:28
+msgid "What we did"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:104
+msgid "The counter is a single run of pale terrazzo, cast on site. Behind it the ovens are on show; in front, a bench follows the window so that every seat faces either the street or the baking."
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:112
+#: patterns/page-project-casa-arenal.php:112
+#: patterns/page-project-northlight-loft.php:112
+#: patterns/page-project-reading-rooms.php:112
+#: patterns/page-project-the-orchard.php:112
+#: patterns/project-story.php:42
+msgid "The detail"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:118
+msgid "Lighting is low, warm and dimmable to the hour: bright for the morning queue, soft for the afternoon laptops."
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:124
+#: patterns/page-project-casa-arenal.php:124
+#: patterns/page-project-northlight-loft.php:124
+#: patterns/page-project-reading-rooms.php:124
+#: patterns/page-project-the-orchard.php:124
+#: patterns/project-gallery.php:10
+msgid "Gallery"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:128
+msgid "Café corner with a pendant lamp, an arched wooden mirror and a wooden table"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:134
+msgid "Pendant lamp with looping black wire around a glowing amber bulb"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:140
+msgid "Yellow armchair and a timber cube side table against a white wall"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:149
+#: patterns/page-project-casa-arenal.php:149
+#: patterns/page-project-northlight-loft.php:149
+#: patterns/page-project-reading-rooms.php:149
+#: patterns/page-project-the-orchard.php:149
+#: patterns/project-materials.php:15
+msgid "(Materials)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/page-project-atelier-cafe.php:153
+#: patterns/page-project-casa-arenal.php:153
+#: patterns/page-project-northlight-loft.php:153
+#: patterns/page-project-reading-rooms.php:153
+#: patterns/page-project-the-orchard.php:153
+#: patterns/project-materials.php:19
+#, php-format
+msgid "The %1$spalette%2$s"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:158
+#: patterns/page-project-casa-arenal.php:158
+#: patterns/page-project-northlight-loft.php:158
+#: patterns/page-project-reading-rooms.php:158
+#: patterns/page-project-the-orchard.php:158
+#: patterns/project-materials.php:24
+msgid "Four materials do most of the work. Everything else stays quiet."
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:163
+#: patterns/page-project-casa-arenal.php:163
+#: patterns/page-project-northlight-loft.php:163
+#: patterns/page-project-reading-rooms.php:163
+#: patterns/page-project-the-orchard.php:163
+#: patterns/project-materials.php:29
+msgid "Swatches"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:170
+msgid "Pale terrazzo"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:180
+msgid "Birch ply"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:190
+msgid "Oxblood tile"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:200
+msgid "Brushed steel"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:208
+#: patterns/page-project-casa-arenal.php:208
+#: patterns/page-project-northlight-loft.php:208
+#: patterns/page-project-reading-rooms.php:208
+#: patterns/page-project-the-orchard.php:208
+#: patterns/project-quote.php:10
+msgid "Client"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:211
+#: patterns/page-project-casa-arenal.php:211
+#: patterns/page-project-northlight-loft.php:211
+#: patterns/page-project-reading-rooms.php:211
+#: patterns/page-project-the-orchard.php:211
+#: patterns/page-studio.php:23
+#: patterns/project-quote.php:13
+#: patterns/quote.php:13
+msgid "(In their words)"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:215
+msgid "“People used to take their coffee away. Now we need more chairs.”"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:219
+msgid "The founder, Atelier Café"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:224
+#: patterns/page-project-casa-arenal.php:224
+#: patterns/page-project-northlight-loft.php:224
+#: patterns/page-project-reading-rooms.php:224
+#: patterns/page-project-the-orchard.php:224
+#: patterns/project-next.php:10
+msgid "Next project"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:228
+#: patterns/page-project-casa-arenal.php:228
+#: patterns/page-project-northlight-loft.php:228
+#: patterns/page-project-reading-rooms.php:228
+#: patterns/page-project-the-orchard.php:228
+#: patterns/project-next.php:14
+msgid "(Next project)"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:232
+#: patterns/project-hero.php:17
+#: patterns/projects-grid.php:12
+#: patterns/projects-grid.php:20
+#: patterns/projects-list.php:22
+#: patterns/projects-list.php:29
+#: patterns/projects-rail.php:29
+#: patterns/projects-rail.php:37
+#: patterns/quote.php:21
+#: patterns/testimonials.php:28
+msgid "Canal House"
+msgstr ""
+
+#: patterns/page-project-atelier-cafe.php:236
+#: patterns/projects-grid.php:24
+#: patterns/projects-list.php:35
+#: patterns/projects-rail.php:41
+msgid "Townhouse renovation, London"
+msgstr ""
+
+#: patterns/page-project-canal-house.php
+msgctxt "Pattern title"
+msgid "Project: Canal House"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php
+msgctxt "Pattern title"
+msgid "Project: Casa Arenal"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:15
+msgid "Seaside apartment"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:19
+#: patterns/page-project-the-orchard.php:232
+#: patterns/projects-grid.php:78
+#: patterns/projects-grid.php:86
+#: patterns/projects-list.php:100
+#: patterns/projects-list.php:107
+#: patterns/projects-rail.php:95
+#: patterns/projects-rail.php:103
+msgid "Casa Arenal"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:25
+msgid "A small flat by the river, planned like the cabin of a very calm boat."
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:37
+msgid "Lisbon"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:47
+#: patterns/page-project-reading-rooms.php:47
+msgid "2023"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:57
+#: patterns/projects-list.php:117
+msgid "95 m²"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:67
+msgid "Interior design, built-in furniture, styling"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:76
+#: patterns/projects-grid.php:80
+#: patterns/projects-rail.php:97
+msgid "Two white shell chairs in warm sunlight beside sheer curtains"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:90
+msgid "Ninety-five square metres, two bedrooms and a client who wanted space for a piano. Every wall had to earn its keep."
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:104
+msgid "Storage runs floor to ceiling along one side of the flat, hiding the wardrobe, the washing machine and a fold-down desk. The other side is left almost empty, so the light from the river can cross the whole apartment."
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:118
+msgid "Handmade tiles from Aveiro line the kitchen and the bathroom. Their slightly uneven glaze is the only pattern in the flat."
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:128
+msgid "Brushed steel tap running into a round white basin"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:134
+msgid "Potted plants on white stands beside a window with sheer curtains"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:140
+msgid "Bed with white linen beside a tall window looking over green hills"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:170
+msgid "Glazed tile"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:180
+msgid "Ash veneer"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:190
+msgid "Terracotta"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:200
+msgid "Sea-blue linen"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:215
+msgid "“There is a place for everything, including the piano.”"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:219
+msgid "The owner, Casa Arenal"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:232
+#: patterns/page-project-reading-rooms.php:19
+#: patterns/projects-grid.php:100
+#: patterns/projects-grid.php:108
+#: patterns/projects-list.php:126
+#: patterns/projects-list.php:133
+#: patterns/projects-rail.php:117
+#: patterns/projects-rail.php:125
+msgid "The Reading Rooms"
+msgstr ""
+
+#: patterns/page-project-casa-arenal.php:236
+#: patterns/projects-grid.php:112
+#: patterns/projects-list.php:139
+#: patterns/projects-rail.php:129
+msgid "Boutique hotel, Edinburgh"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php
+msgctxt "Pattern title"
+msgid "Project: Northlight Loft"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:15
+msgid "Warehouse apartment"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:19
+#: patterns/project-next.php:18
+#: patterns/projects-grid.php:34
+#: patterns/projects-grid.php:42
+#: patterns/projects-list.php:48
+#: patterns/projects-list.php:55
+#: patterns/projects-rail.php:51
+#: patterns/projects-rail.php:59
+#: patterns/testimonials.php:38
+msgid "Northlight Loft"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:25
+msgid "One big room, zoned by light and rugs instead of walls."
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:37
+msgid "Manchester"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:47
+#: patterns/page-project-the-orchard.php:47
+msgid "2024"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:57
+#: patterns/projects-list.php:65
+msgid "145 m²"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:67
+msgid "Layout, lighting, furniture and art"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:76
+#: patterns/projects-grid.php:36
+#: patterns/projects-rail.php:53
+msgid "Double-height lounge with grey sofas, a planted wall and a curved steel and timber staircase"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:90
+msgid "A former textile warehouse with a saw-tooth roof and the best north light in the city. The brief was a home for one person who cooks seriously, works from home twice a week and has friends to stay most weekends."
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:104
+msgid "We resisted the urge to build. Three freestanding pieces do the work of walls: a long kitchen island, a bookcase you can walk around and a bed platform with drawers underneath."
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:118
+msgid "The palette stays close to what was already there: brick, steel and timber, with wool and linen to take the echo out of the room."
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:128
+msgid "White stairwell with a steel handrail, seen from above"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:134
+msgid "Sand-coloured ceramic vase with a round opening on a dark sill by a window"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:140
+msgid "Curved timber staircase with a glass balustrade seen from above, chairs and tables below"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:170
+msgid "Reclaimed brick"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:180
+msgid "Blackened steel"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:190
+msgid "Douglas fir"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:200
+msgid "Undyed wool"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:215
+msgid "“It still feels like a warehouse. It just finally feels like mine.”"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:219
+msgid "The owner, Northlight Loft"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:232
+#: patterns/page-project-the-orchard.php:19
+#: patterns/page-studio.php:31
+#: patterns/projects-grid.php:56
+#: patterns/projects-grid.php:64
+#: patterns/projects-list.php:74
+#: patterns/projects-list.php:81
+#: patterns/projects-rail.php:73
+#: patterns/projects-rail.php:81
+#: patterns/testimonials.php:48
+msgid "The Orchard"
+msgstr ""
+
+#: patterns/page-project-northlight-loft.php:236
+#: patterns/projects-grid.php:68
+#: patterns/projects-list.php:87
+#: patterns/projects-rail.php:85
+msgid "Country house, Somerset"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php
+msgctxt "Pattern title"
+msgid "Project: The Reading Rooms"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:15
+msgid "Boutique hotel"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:25
+msgid "Fourteen bedrooms, each built around a chair you will not want to leave."
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:37
+msgid "Edinburgh"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:57
+#: patterns/projects-list.php:143
+msgid "14 rooms"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:67
+msgid "Concept, guest rooms, lobby and bar"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:76
+#: patterns/projects-grid.php:102
+#: patterns/projects-rail.php:119
+msgid "Spaniel resting on a brown leather armchair beside a cast-iron stove"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:90
+msgid "The owners inherited a Georgian townhouse and a library of nine thousand books. The hotel was designed around both."
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:104
+msgid "Every room has a reading chair by a window, a lamp at the right height and a shelf chosen by a local bookseller. The bar downstairs is panelled in dark oak and closes when the last guest goes up."
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:118
+msgid "We designed the chairs with a workshop in Fife and have since been asked for them so often that they are now made to order."
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:128
+msgid "Cream wing chair on a wooden floor in front of grey curtains"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:134
+msgid "Stack of old books on a wooden table in front of a fan palm and linen curtains"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:140
+msgid "Dark panelled bar with wooden stools, a gramophone and coral armchairs by arched doors"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:170
+msgid "Smoked oak"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:180
+msgid "Bottle-green wool"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:190
+msgid "Antique brass"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:200
+msgid "Parchment paint"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:215
+msgid "“Guests ask where to buy the chairs before they ask about breakfast.”"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:219
+msgid "The owners, The Reading Rooms"
+msgstr ""
+
+#: patterns/page-project-reading-rooms.php:236
+#: patterns/projects-grid.php:134
+#: patterns/projects-list.php:165
+#: patterns/projects-rail.php:151
+msgid "Café and bakery, Copenhagen"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php
+msgctxt "Pattern title"
+msgid "Project: The Orchard"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:15
+msgid "Country house"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:25
+msgid "A farmhouse made warm, dry and bright without losing its creak."
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:37
+msgid "Somerset"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:57
+#: patterns/projects-list.php:91
+msgid "320 m²"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:67
+msgid "Full renovation, kitchen, bathrooms, furniture"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:76
+#: patterns/projects-grid.php:58
+#: patterns/projects-rail.php:75
+msgid "Open terrace door with a linen curtain, a rattan chair and dark green shutters beyond"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:90
+msgid "Three generations use this house, sometimes all at once. It needed to sleep fourteen at Christmas and feel right for two in February."
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:104
+msgid "We insulated from the inside, relaid the flagstones over underfloor heating and rebuilt the kitchen around a table for twelve. The new work is plain on purpose, so the old beams and the deep window seats keep the attention."
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:118
+msgid "Colour came from the orchard itself: lichen green, bark brown, the off-white of blossom on an overcast day."
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:128
+msgid "Woven cane back and round seat of a rattan armchair"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:134
+msgid "Long whitewashed corridor with a beamed timber ceiling and a floor of planks and brick"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:140
+msgid "Dried flowers and a candle on a tray on a wooden dining table"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:170
+msgid "Limewashed pine"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:180
+msgid "Flagstone"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:190
+msgid "Lichen green"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:200
+msgid "Unlacquered copper"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:215
+msgid "“Fourteen of us at Christmas and nobody queued for a bathroom.”"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:219
+msgid "The family, The Orchard"
+msgstr ""
+
+#: patterns/page-project-the-orchard.php:236
+#: patterns/projects-grid.php:90
+#: patterns/projects-list.php:113
+#: patterns/projects-rail.php:107
+msgid "Seaside apartment, Lisbon"
+msgstr ""
+
+#: patterns/page-projects.php
+msgctxt "Pattern title"
+msgid "Projects"
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Services"
+msgstr ""
+
+#: patterns/page-studio.php
+msgctxt "Pattern title"
+msgid "Studio"
+msgstr ""
+
+#: patterns/page-studio.php:20
+#: patterns/quote.php:10
+msgid "Quote"
+msgstr ""
+
+#: patterns/page-studio.php:27
+#: patterns/testimonials.php:44
+msgid "“Two years on, we have not moved a single piece of furniture.”"
+msgstr ""
+
+#: patterns/page-studio.php:31
+#: patterns/testimonials.php:48
+msgid "The Aldous family"
+msgstr ""
+
+#: patterns/post-footer.php
+msgctxt "Pattern title"
+msgid "After an article"
+msgstr ""
+
+#: patterns/post-footer.php:9
+msgid "Post navigation"
+msgstr ""
+
+#: patterns/post-footer.php:10
+msgid "Previous and next"
+msgstr ""
+
+#: patterns/post-footer.php:11
+msgid "Previous article"
+msgstr ""
+
+#: patterns/post-footer.php:13
+msgid "Next article"
+msgstr ""
+
+#: patterns/post-footer.php:17
+msgid "More articles"
+msgstr ""
+
+#: patterns/post-footer.php:20
+msgid "(Keep reading)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/post-footer.php:24
+#, php-format
+msgid "More from the %1$sjournal%2$s"
+msgstr ""
+
+#: patterns/posts-loop.php
+msgctxt "Pattern title"
+msgid "Posts of the current page"
+msgstr ""
+
+#: patterns/posts-loop.php:9
+msgid "Posts"
+msgstr ""
+
+#: patterns/posts-loop.php:35
+msgid "Nothing was found here. Try another search, or go back to the home page."
+msgstr ""
+
+#: patterns/process.php
+msgctxt "Pattern title"
+msgid "Process in steps"
+msgstr ""
+
+#: patterns/process.php:10
+msgid "Process"
+msgstr ""
+
+#: patterns/process.php:16
+msgid "(Process)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/process.php:20
+#, php-format
+msgid "Five steps, %1$sno%2$s surprises"
+msgstr ""
+
+#: patterns/process.php:25
+msgid "Every project follows the same path, whether it is one bookcase or fourteen bedrooms."
+msgstr ""
+
+#: patterns/process.php:31
+#: patterns/process.php:38
+msgid "Listen"
+msgstr ""
+
+#: patterns/process.php:42
+msgid "We visit, measure and ask how you actually live: who cooks, who is up first, where the bags get dropped. You get a written brief and a fee proposal within a week."
+msgstr ""
+
+#: patterns/process.php:47
+#: patterns/process.php:54
+msgid "Concept"
+msgstr ""
+
+#: patterns/process.php:58
+msgid "Two or three directions with plans, references and materials you can touch. We choose one together and refine it until the budget and the drawings agree."
+msgstr ""
+
+#: patterns/process.php:63
+#: patterns/process.php:70
+msgid "Detail"
+msgstr ""
+
+#: patterns/process.php:74
+msgid "Every junction, socket and handle is drawn and specified. Builders price the same complete set of information, so quotes can be compared."
+msgstr ""
+
+#: patterns/process.php:79
+#: patterns/process.php:86
+msgid "Build"
+msgstr ""
+
+#: patterns/process.php:90
+msgid "We are on site every week, solve what the drawings could not foresee and keep you informed with one short report every Friday."
+msgstr ""
+
+#: patterns/process.php:95
+#: patterns/process.php:102
+msgid "Settle in"
+msgstr ""
+
+#: patterns/process.php:106
+msgid "Furniture arrives, pictures are hung and beds are made. We return after three months to adjust whatever real life has shown us."
+msgstr ""
+
+#: patterns/project-gallery.php
+msgctxt "Pattern title"
+msgid "Project: gallery of three photos"
+msgstr ""
+
+#: patterns/project-gallery.php:14
+msgid "Concrete steps beside a rough rendered wall catching the sun"
+msgstr ""
+
+#: patterns/project-gallery.php:20
+msgid "White ribbed vase with dried grasses in a plastered wall niche"
+msgstr ""
+
+#: patterns/project-gallery.php:26
+msgid "Hydrangeas in a glass bowl on a pale wooden table in morning sun"
+msgstr ""
+
+#: patterns/project-hero.php
+msgctxt "Pattern title"
+msgid "Project: title, facts and photo"
+msgstr ""
+
+#: patterns/project-hero.php:13
+msgid "Townhouse renovation"
+msgstr ""
+
+#: patterns/project-hero.php:23
+msgid "A narrow Victorian house opened up to the water it had turned its back on."
+msgstr ""
+
+#: patterns/project-hero.php:35
+msgid "London"
+msgstr ""
+
+#: patterns/project-hero.php:45
+msgid "2025"
+msgstr ""
+
+#: patterns/project-hero.php:55
+#: patterns/projects-list.php:39
+msgid "210 m²"
+msgstr ""
+
+#: patterns/project-hero.php:65
+msgid "Interior architecture, joinery, furniture"
+msgstr ""
+
+#: patterns/project-hero.php:74
+#: patterns/projects-grid.php:14
+#: patterns/projects-rail.php:31
+msgid "Garden room with a long wooden table, cane chairs, white curtains and potted plants"
+msgstr ""
+
+#: patterns/project-materials.php
+msgctxt "Pattern title"
+msgid "Project: palette of materials"
+msgstr ""
+
+#: patterns/project-materials.php:36
+msgid "Oiled oak"
+msgstr ""
+
+#: patterns/project-materials.php:46
+msgid "Lime plaster"
+msgstr ""
+
+#: patterns/project-materials.php:56
+msgid "Honed limestone"
+msgstr ""
+
+#: patterns/project-materials.php:66
+msgid "Aged brass"
+msgstr ""
+
+#: patterns/project-next.php
+msgctxt "Pattern title"
+msgid "Project: link to the next project"
+msgstr ""
+
+#: patterns/project-next.php:22
+#: patterns/projects-grid.php:46
+#: patterns/projects-list.php:61
+#: patterns/projects-rail.php:63
+msgid "Warehouse apartment, Manchester"
+msgstr ""
+
+#: patterns/project-quote.php
+msgctxt "Pattern title"
+msgid "Project: words of the client"
+msgstr ""
+
+#: patterns/project-quote.php:17
+msgid "“We eat every meal at that table now. The canal does the rest.”"
+msgstr ""
+
+#: patterns/project-quote.php:21
+msgid "The owners, Canal House"
+msgstr ""
+
+#: patterns/project-story.php
+msgctxt "Pattern title"
+msgid "Project: story in three chapters"
+msgstr ""
+
+#: patterns/project-story.php:20
+msgid "The house had four floors, eleven doors and almost no view of the canal behind it. The owners, a couple with two teenagers and a great many books, asked for one thing: to see the water from the kitchen table."
+msgstr ""
+
+#: patterns/project-story.php:34
+msgid "We moved the kitchen to the garden level, took out a wall nobody would miss and lined the new opening in oak. Upstairs, the rooms kept their proportions and their cornices; what changed is the light, the storage and the way one room leads to the next."
+msgstr ""
+
+#: patterns/project-story.php:48
+msgid "Nearly everything fixed was made within thirty miles: the oak joinery in Hackney, the lime plaster by a father and son from Kent, the bathroom stone cut in Bermondsey."
+msgstr ""
+
+#: patterns/projects-grid.php
+msgctxt "Pattern title"
+msgid "Projects in a staggered grid"
+msgstr ""
+
+#: patterns/projects-grid.php:11
+msgid "Projects grid"
+msgstr ""
+
+#: patterns/projects-list.php
+msgctxt "Pattern title"
+msgid "Projects as an index with pictures on hover"
+msgstr ""
+
+#: patterns/projects-list.php:10
+msgid "Projects index"
+msgstr ""
+
+#: patterns/projects-list.php:13
+msgid "(Index)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/projects-list.php:17
+#, php-format
+msgid "Every project, %1$sat a glance%2$s"
+msgstr ""
+
+#: patterns/projects-list.php:21
+msgid "List"
+msgstr ""
+
+#: patterns/projects-rail.php
+msgctxt "Pattern title"
+msgid "Projects in a sideways gallery"
+msgstr ""
+
+#: patterns/projects-rail.php:10
+msgid "Projects rail"
+msgstr ""
+
+#: patterns/projects-rail.php:15
+msgid "(Selected work)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/projects-rail.php:19
+#, php-format
+msgid "Six places we are %1$sproud%2$s of"
+msgstr ""
+
+#: patterns/projects-rail.php:24
+msgid "All projects"
+msgstr ""
+
+#: patterns/quote.php
+msgctxt "Pattern title"
+msgid "Large quote with press names"
+msgstr ""
+
+#: patterns/quote.php:17
+#: patterns/testimonials.php:24
+msgid "“They heard what we could not put into words, and then drew it.”"
+msgstr ""
+
+#: patterns/quote.php:21
+#: patterns/testimonials.php:28
+msgid "Hannah and Luke"
+msgstr ""
+
+#: patterns/quote.php:25
+msgid "Press"
+msgstr ""
+
+#: patterns/quote.php:27
+msgid "As featured in"
+msgstr ""
+
+#: patterns/quote.php:31
+msgid "Field & Form"
+msgstr ""
+
+#: patterns/quote.php:35
+msgid "Hearth Quarterly"
+msgstr ""
+
+#: patterns/quote.php:39
+msgid "The Interior Review"
+msgstr ""
+
+#: patterns/quote.php:43
+msgid "Slow Rooms"
+msgstr ""
+
+#: patterns/quote.php:47
+msgid "North Light Journal"
+msgstr ""
+
+#: patterns/search-header.php
+msgctxt "Pattern title"
+msgid "Search header"
+msgstr ""
+
+#: patterns/search-header.php:12
+msgid "(Search)"
+msgstr ""
+
+#: patterns/search-header.php:17
+msgid "Search"
+msgstr ""
+
+#: patterns/search-header.php:17
+msgid "Search the site…"
+msgstr ""
+
+#: patterns/services-detail.php
+msgctxt "Pattern title"
+msgid "Services with photo"
+msgstr ""
+
+#: patterns/services-detail.php:10
+msgid "Services in detail"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/services-detail.php:15
+#, php-format
+msgid "Take one service or all of them. Either way you get one team, one budget and one person to %1$scall%2$s."
+msgstr ""
+
+#: patterns/services-detail.php:19
+msgid "Curved staircase with solid timber treads, a glass balustrade and a wooden handrail"
+msgstr ""
+
+#: patterns/services-detail.php:26
+#: patterns/services.php:34
+msgid "Interior architecture"
+msgstr ""
+
+#: patterns/services-detail.php:29
+#: patterns/services.php:37
+msgid "Layouts, structure, light and services: the decisions that are hard to change later. We work alongside your architect or lead the project ourselves."
+msgstr ""
+
+#: patterns/services-detail.php:36
+#: patterns/services.php:44
+msgid "Space planning"
+msgstr ""
+
+#: patterns/services-detail.php:40
+#: patterns/services.php:48
+msgid "Lighting and electrical layouts"
+msgstr ""
+
+#: patterns/services-detail.php:44
+#: patterns/services.php:52
+msgid "Planning and building control drawings"
+msgstr ""
+
+#: patterns/services-detail.php:52
+#: patterns/services.php:60
+msgid "Kitchens and joinery"
+msgstr ""
+
+#: patterns/services-detail.php:55
+#: patterns/services.php:63
+msgid "Kitchens, wardrobes, libraries and the cupboard under the stairs, drawn to the millimetre and made by workshops we have used for years."
+msgstr ""
+
+#: patterns/services-detail.php:62
+#: patterns/services.php:70
+msgid "Bespoke kitchens"
+msgstr ""
+
+#: patterns/services-detail.php:66
+#: patterns/services.php:74
+msgid "Fitted storage"
+msgstr ""
+
+#: patterns/services-detail.php:70
+#: patterns/services.php:78
+msgid "Workshop drawings"
+msgstr ""
+
+#: patterns/services-detail.php:78
+#: patterns/services.php:86
+#: patterns/team.php:74
+msgid "Furniture and styling"
+msgstr ""
+
+#: patterns/services-detail.php:81
+#: patterns/services.php:89
+msgid "Sofas you can sleep on, tables that outlive you and the right lamp for the corner. We source, order, deliver and place every piece."
+msgstr ""
+
+#: patterns/services-detail.php:88
+#: patterns/services.php:96
+msgid "Furniture, fabric and lighting schedules"
+msgstr ""
+
+#: patterns/services-detail.php:92
+#: patterns/services.php:100
+msgid "Art and objects"
+msgstr ""
+
+#: patterns/services-detail.php:96
+#: patterns/services.php:104
+msgid "Installation day"
+msgstr ""
+
+#: patterns/services-detail.php:104
+#: patterns/services.php:112
+msgid "Project management"
+msgstr ""
+
+#: patterns/services-detail.php:107
+#: patterns/services.php:115
+msgid "One person who knows the drawings, the budget and the builder. We visit site weekly and send you a short report every Friday."
+msgstr ""
+
+#: patterns/services-detail.php:114
+#: patterns/services.php:122
+msgid "Tendering"
+msgstr ""
+
+#: patterns/services-detail.php:118
+#: patterns/services.php:126
+msgid "Weekly site visits"
+msgstr ""
+
+#: patterns/services-detail.php:122
+#: patterns/services.php:130
+msgid "Budget tracking"
+msgstr ""
+
+#: patterns/services-detail.php:130
+#: patterns/services.php:138
+msgid "Hotels, cafés and shops"
+msgstr ""
+
+#: patterns/services-detail.php:133
+#: patterns/services.php:141
+msgid "Rooms that have to earn a living. We design for the guest and for the person who cleans at six in the morning."
+msgstr ""
+
+#: patterns/services-detail.php:140
+#: patterns/services.php:148
+msgid "Concept and brand fit"
+msgstr ""
+
+#: patterns/services-detail.php:144
+#: patterns/services.php:152
+msgid "Durable specifications"
+msgstr ""
+
+#: patterns/services-detail.php:148
+#: patterns/services.php:156
+msgid "Phased openings"
+msgstr ""
+
+#: patterns/services-detail.php:159
+#: patterns/services.php:167
+msgid "Not every home needs a full project. Book a day and we will walk the rooms with you and leave a written plan."
+msgstr ""
+
+#: patterns/services-detail.php:166
+#: patterns/services.php:174
+msgid "On-site consultation"
+msgstr ""
+
+#: patterns/services-detail.php:170
+#: patterns/services.php:178
+msgid "Written recommendations"
+msgstr ""
+
+#: patterns/services-detail.php:174
+#: patterns/services.php:182
+msgid "Supplier list"
+msgstr ""
+
+#: patterns/services.php
+msgctxt "Pattern title"
+msgid "Services that open"
+msgstr ""
+
+#: patterns/services.php:15
+msgid "(Services)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/services.php:19
+#, php-format
+msgid "What we %1$sdo%2$s"
+msgstr ""
+
+#: patterns/services.php:24
+msgid "From a single room to a whole hotel. Take one service or all of them."
+msgstr ""
+
+#: patterns/services.php:28
+msgid "How we work"
+msgstr ""
+
+#: patterns/statement.php
+msgctxt "Pattern title"
+msgid "Statement in large type"
+msgstr ""
+
+#: patterns/statement.php:10
+msgid "Statement"
+msgstr ""
+
+#: patterns/statement.php:14
+msgid "(About)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/statement.php:20
+#, php-format
+msgid "A good room is mostly proportion, light and where the door goes. We start there. The sofa comes %1$smuch%2$s later."
+msgstr ""
+
+#: patterns/statement.php:24
+msgid "About the studio"
+msgstr ""
+
+#: patterns/studio-story.php
+msgctxt "Pattern title"
+msgid "Story with tall photo"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/studio-story.php:14
+#, php-format
+msgid "We design homes, and a few hotels and cafés, for people who notice how a door handle feels. The work is slow, detailed and %1$sworth it%2$s."
+msgstr ""
+
+#: patterns/studio-story.php:19
+msgid "Marta Lind started the studio in 2013 at a kitchen table in Hackney. The table is now in our meeting room, with more coffee rings and the same wobble."
+msgstr ""
+
+#: patterns/studio-story.php:23
+msgid "We take on about eight projects a year. That is few enough for the same designer to stay with you from the first sketch to the day the pictures are hung."
+msgstr ""
+
+#: patterns/studio.php
+msgctxt "Pattern title"
+msgid "Studio with photo and numbers"
+msgstr ""
+
+#: patterns/studio.php:14
+msgid "Open shelving of steel and wood with baskets, dried grasses and a small vintage radio"
+msgstr ""
+
+#: patterns/studio.php:21
+msgid "(The studio)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/studio.php:25
+#, php-format
+msgid "Nine people, one long table, 2,000 %1$ssamples%2$s"
+msgstr ""
+
+#: patterns/studio.php:30
+msgid "The studio was started in 2013 by Marta Lind, after eight years of designing other people’s houses under other people’s names. We are still small on purpose: the person you meet is the person who draws your kitchen."
+msgstr ""
+
+#: patterns/studio.php:76
+msgid "Meet the studio"
+msgstr ""
+
+#: patterns/team.php
+msgctxt "Pattern title"
+msgid "Team"
+msgstr ""
+
+#: patterns/team.php:10
+msgid "Team"
+msgstr ""
+
+#: patterns/team.php:14
+msgid "(People)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/team.php:18
+#, php-format
+msgid "Who you will %1$smeet%2$s"
+msgstr ""
+
+#: patterns/team.php:23
+msgid "Four of the nine. The others are shy, or on site."
+msgstr ""
+
+#: patterns/team.php:27
+msgid "People"
+msgstr ""
+
+#: patterns/team.php:34
+msgid "Marta Lind"
+msgstr ""
+
+#: patterns/team.php:38
+msgid "Founder, interior architect"
+msgstr ""
+
+#: patterns/team.php:42
+msgid "Trained as an architect in Gothenburg and spent eight years on other people’s houses before starting the studio."
+msgstr ""
+
+#: patterns/team.php:52
+msgid "Jonas Reed"
+msgstr ""
+
+#: patterns/team.php:56
+msgid "Design director"
+msgstr ""
+
+#: patterns/team.php:60
+msgid "Leads concept work and keeps a library of 2,000 material samples in alphabetical order."
+msgstr ""
+
+#: patterns/team.php:70
+msgid "Aiko Tanaka"
+msgstr ""
+
+#: patterns/team.php:78
+msgid "Finds the chair. Has an unreasonable number of contacts in Danish auction houses."
+msgstr ""
+
+#: patterns/team.php:88
+msgid "Sam Okoro"
+msgstr ""
+
+#: patterns/team.php:92
+msgid "Project lead"
+msgstr ""
+
+#: patterns/team.php:96
+msgid "On site every week. Builders like him, which is rarer than it sounds."
+msgstr ""
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Three client quotes"
+msgstr ""
+
+#: patterns/testimonials.php:10
+msgid "Clients"
+msgstr ""
+
+#: patterns/testimonials.php:13
+msgid "(Clients)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/testimonials.php:17
+#, php-format
+msgid "Said after the dust had %1$ssettled%2$s"
+msgstr ""
+
+#: patterns/testimonials.php:21
+msgid "Quotes"
+msgstr ""
+
+#: patterns/testimonials.php:34
+msgid "“On budget, on time, and kinder to our builder than we were.”"
+msgstr ""
+
+#: patterns/testimonials.php:38
+msgid "Priya"
+msgstr ""
+
+#: patterns/values.php
+msgctxt "Pattern title"
+msgid "Three principles"
+msgstr ""
+
+#: patterns/values.php:10
+#: patterns/values.php:21
+msgid "Principles"
+msgstr ""
+
+#: patterns/values.php:13
+msgid "(Principles)"
+msgstr ""
+
+#. translators: %1$s, %2$s: HTML tags
+#: patterns/values.php:17
+#, php-format
+msgid "Three things we will %1$snot%2$s bend on"
+msgstr ""
+
+#: patterns/values.php:28
+msgid "Rooms before objects"
+msgstr ""
+
+#: patterns/values.php:32
+msgid "Proportion, light and where the door goes matter more than any chair. We get those right first."
+msgstr ""
+
+#: patterns/values.php:42
+msgid "Made nearby"
+msgstr ""
+
+#: patterns/values.php:46
+msgid "Most of what we fix to a wall is made within an hour of the site, by people whose workshops we have visited."
+msgstr ""
+
+#: patterns/values.php:56
+msgid "Honest numbers"
+msgstr ""
+
+#: patterns/values.php:60
+msgid "A budget on day one, tracked every month. If something costs more, you hear it from us before you see it on an invoice."
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Linen"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Sand"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Lines"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Quiet Text"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Text"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Clay"
+msgstr ""
+
+#: theme.json
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Dark Background"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Instrument Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Instrument Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Section Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Page Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large Section"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: styles/ink.json
+msgctxt "Style variation name"
+msgid "Ink"
+msgstr ""
+
+#: styles/ink.json
+#: styles/olive.json
+#: styles/oxblood.json
+#: styles/plaster.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: styles/olive.json
+msgctxt "Style variation name"
+msgid "Olive"
+msgstr ""
+
+#: styles/oxblood.json
+msgctxt "Style variation name"
+msgid "Oxblood"
+msgstr ""
+
+#: styles/plaster.json
+msgctxt "Style variation name"
+msgid "Plaster"
+msgstr ""

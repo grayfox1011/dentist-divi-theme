@@ -11,7 +11,7 @@
 <div class="wp-block-group alignfull has-base-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--90)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|70","left":"var:preset|spacing|80"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"56%","style":{"spacing":{"blockGap":"var:preset|spacing|70"}}} -->
 <div class="wp-block-column" style="flex-basis:56%"><!-- wp:paragraph {"className":"dimora-statement dimora-split","textColor":"ink","fontSize":"xx-large"} -->
-<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php echo wp_kses_post( __( 'Tell us about the place, the people who use it and what is <em>not</em> working. A few lines are enough to start.', 'dimora' ) ); ?></p>
+<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Tell us about the place, the people who use it and what is %1$snot%2$s working. A few lines are enough to start.', 'dimora' ), '<em>', '</em>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"metadata":{"name":"<?php echo esc_attr__( 'Details', 'dimora' ); ?>"},"className":"dimora-stagger","style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"grid","minimumColumnWidth":"280px"}} -->

@@ -11,7 +11,7 @@
 <div class="wp-block-group alignfull dimora-dark dimora-footer has-base-color has-dark-background-color has-text-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|70","left":"var:preset|spacing|80"}}}} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"56%","style":{"spacing":{"blockGap":"var:preset|spacing|50"}}} -->
 <div class="wp-block-column" style="flex-basis:56%"><!-- wp:heading {"className":"dimora-split","textColor":"base","fontSize":"huge"} -->
-<h2 class="wp-block-heading dimora-split has-base-color has-text-color has-huge-font-size"><?php echo wp_kses_post( __( 'Let’s make a <em>home</em> of it.', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split has-base-color has-text-color has-huge-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Let’s make a %1$shome%2$s of it.', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"dimora-arrow-link dimora-reveal","fontSize":"x-large"} -->

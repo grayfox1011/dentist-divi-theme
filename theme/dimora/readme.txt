@@ -3,7 +3,7 @@ Contributors: grayfox86
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,11 @@ It is the title of your site (Settings > General). It always fills the width of 
 It is a translatable text ("View"). The sideways gallery, the label and smooth scrolling only run with a mouse or trackpad; on touch screens the gallery is swiped.
 
 == Changelog ==
+
+= 1.0.1 =
+* Pages with comments switched on show their comments and the comment form.
+* Wide content (long lines of preformatted text, long addresses, large images with captions, tables, embeds) stays inside the page.
+* Every translatable text goes through esc_html__() or esc_attr__(); a languages/dimora.pot file is included and the theme loads its translations.
 
 = 1.0.0 =
 * Initial release.

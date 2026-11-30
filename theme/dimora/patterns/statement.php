@@ -17,7 +17,7 @@
 
 <!-- wp:column {"width":"75%","style":{"spacing":{"blockGap":"var:preset|spacing|60"}}} -->
 <div class="wp-block-column" style="flex-basis:75%"><!-- wp:paragraph {"className":"dimora-statement dimora-split","textColor":"ink","fontSize":"xx-large"} -->
-<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php echo wp_kses_post( __( 'A good room is mostly proportion, light and where the door goes. We start there. The sofa comes <em>much</em> later.', 'dimora' ) ); ?></p>
+<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'A good room is mostly proportion, light and where the door goes. We start there. The sofa comes %1$smuch%2$s later.', 'dimora' ), '<em>', '</em>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"dimora-arrow-link dimora-reveal"} -->

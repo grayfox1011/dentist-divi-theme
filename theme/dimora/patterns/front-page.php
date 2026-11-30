@@ -34,7 +34,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split"} -->
-<h2 class="wp-block-heading dimora-split"><?php echo wp_kses_post( __( 'Notes on <em>living</em> well', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Notes on %1$sliving%2$s well', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

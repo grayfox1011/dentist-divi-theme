@@ -14,6 +14,7 @@ function dimora_dog_tag() {
 }
 
 function dimora_shadow_moses() {
+	load_theme_textdomain( 'dimora', get_template_directory() . '/languages' );
 	add_editor_style( 'style.css' );
 }
 add_action( 'after_setup_theme', 'dimora_shadow_moses' );
@@ -25,9 +26,9 @@ add_action( 'wp_enqueue_scripts', 'dimora_octocamo' );
 
 function dimora_stealth_camo() {
 	$styles = array(
-		'core/paragraph' => array( 'dimora-label' => __( 'Small label', 'dimora' ) ),
-		'core/list'      => array( 'dimora-dashes' => __( 'Dashes and lines', 'dimora' ) ),
-		'core/details'   => array( 'dimora-row' => __( 'Numbered row', 'dimora' ) ),
+		'core/paragraph' => array( 'dimora-label' => esc_html__( 'Small label', 'dimora' ) ),
+		'core/list'      => array( 'dimora-dashes' => esc_html__( 'Dashes and lines', 'dimora' ) ),
+		'core/details'   => array( 'dimora-row' => esc_html__( 'Numbered row', 'dimora' ) ),
 	);
 
 	foreach ( $styles as $block => $block_styles ) {
@@ -48,16 +49,16 @@ function dimora_codec() {
 	register_block_pattern_category(
 		'dimora',
 		array(
-			'label'       => __( 'Dimora sections', 'dimora' ),
-			'description' => __( 'Ready-made sections: hero, projects, services, process, quote, questions and more.', 'dimora' ),
+			'label'       => esc_html__( 'Dimora sections', 'dimora' ),
+			'description' => esc_html__( 'Ready-made sections: hero, projects, services, process, quote, questions and more.', 'dimora' ),
 		)
 	);
 
 	register_block_pattern_category(
 		'dimora-pages',
 		array(
-			'label'       => __( 'Dimora pages', 'dimora' ),
-			'description' => __( 'Whole pages: Home, Projects, a project case study, Studio, Services and Contact.', 'dimora' ),
+			'label'       => esc_html__( 'Dimora pages', 'dimora' ),
+			'description' => esc_html__( 'Whole pages: Home, Projects, a project case study, Studio, Services and Contact.', 'dimora' ),
 		)
 	);
 }
@@ -76,6 +77,18 @@ function dimora_soliton_radar( $path ) {
 	}
 
 	return 'journal' === $path ? get_post_type_archive_link( 'post' ) : '#';
+}
+
+// True when the article or page on screen has comments to show or takes new ones.
+function dimora_mei_ling() {
+	// The editor asks for the pattern outside any page, and has to get it whole.
+	if ( ! is_singular() ) {
+		return true;
+	}
+
+	$id = get_queried_object_id();
+
+	return comments_open( $id ) || get_comments_number( $id ) > 0;
 }
 
 // True when the page chosen as homepage has content of its own: the front page then shows that page.
@@ -106,11 +119,7 @@ function dimora_psycho_mantis( $content, $block ) {
 		)
 	);
 
-	wp_add_inline_script(
-		'dimora-compare',
-		'var dimoraCompare = ' . wp_json_encode( array( 'label' => __( 'Drag to compare the drawing and the room', 'dimora' ) ) ) . ';',
-		'before'
-	);
+	wp_localize_script( 'dimora-compare', 'dimoraCompare', array( 'label' => esc_html__( 'Drag to compare the drawing and the room', 'dimora' ) ) );
 
 	return $content;
 }
@@ -145,15 +154,15 @@ function dimora_otacon( $wp_customize ) {
 	$wp_customize->add_section(
 		'dimora_motion',
 		array(
-			'title'       => __( 'Animations', 'dimora' ),
-			'description' => __( 'Visitors who ask their device for reduced motion never see the animations, whatever you choose here.', 'dimora' ),
+			'title'       => esc_html__( 'Animations', 'dimora' ),
+			'description' => esc_html__( 'Visitors who ask their device for reduced motion never see the animations, whatever you choose here.', 'dimora' ),
 			'priority'    => 160,
 		)
 	);
 
 	$switches = array(
-		'dimora_motion'        => __( 'Animate sections as they scroll into view', 'dimora' ),
-		'dimora_smooth_scroll' => __( 'Smooth scrolling with the mouse wheel', 'dimora' ),
+		'dimora_motion'        => esc_html__( 'Animate sections as they scroll into view', 'dimora' ),
+		'dimora_smooth_scroll' => esc_html__( 'Smooth scrolling with the mouse wheel', 'dimora' ),
 	);
 
 	foreach ( $switches as $id => $label ) {
@@ -209,10 +218,11 @@ function dimora_liquid_snake() {
 		)
 	);
 
+	wp_localize_script( 'dimora-motion', 'dimoraMotion', array( 'view' => esc_html__( 'View', 'dimora' ) ) );
+
 	// The class has to be on <html> before the first paint. If motion.js never starts, it comes off again after 4 seconds.
 	wp_add_inline_script(
 		'dimora-motion',
-		'var dimoraMotion = ' . wp_json_encode( array( 'view' => __( 'View', 'dimora' ) ) ) . ';' .
 		"(function(d,w){if(w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}d.classList.add('dimora-motion');w.setTimeout(function(){if(!d.classList.contains('dimora-ready')){d.classList.remove('dimora-motion');}},4000);})(document.documentElement,window);",
 		'before'
 	);

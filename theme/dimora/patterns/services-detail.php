@@ -12,7 +12,7 @@
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"40%"} -->
 <div class="wp-block-column" style="flex-basis:40%"><!-- wp:group {"className":"dimora-sticky","style":{"spacing":{"blockGap":"var:preset|spacing|60"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group dimora-sticky"><!-- wp:paragraph {"className":"dimora-statement dimora-split","textColor":"ink","fontSize":"xx-large"} -->
-<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php echo wp_kses_post( __( 'Take one service or all of them. Either way you get one team, one budget and one person to <em>call</em>.', 'dimora' ) ); ?></p>
+<p class="dimora-statement dimora-split has-ink-color has-text-color has-xx-large-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'Take one service or all of them. Either way you get one team, one budget and one person to %1$scall%2$s.', 'dimora' ), '<em>', '</em>' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"aspectRatio":"4/3","scale":"cover","sizeSlug":"full","className":"dimora-image"} -->

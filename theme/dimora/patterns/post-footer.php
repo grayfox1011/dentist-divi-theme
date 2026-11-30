@@ -21,7 +21,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"dimora-split"} -->
-<h2 class="wp-block-heading dimora-split"><?php echo wp_kses_post( __( 'More from the <em>journal</em>', 'dimora' ) ); ?></h2>
+<h2 class="wp-block-heading dimora-split"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'More from the %1$sjournal%2$s', 'dimora' ), '<em>', '</em>' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

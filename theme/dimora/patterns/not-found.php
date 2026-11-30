@@ -13,7 +13,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"className":"dimora-split","fontSize":"display"} -->
-<h1 class="wp-block-heading dimora-split has-display-font-size"><?php echo wp_kses_post( __( 'This room does <em>not</em> exist.', 'dimora' ) ); ?></h1>
+<h1 class="wp-block-heading dimora-split has-display-font-size"><?php /* translators: %1$s, %2$s: HTML tags */ printf( esc_html__( 'This room does %1$snot%2$s exist.', 'dimora' ), '<em>', '</em>' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"dimora-measure","fontSize":"large"} -->

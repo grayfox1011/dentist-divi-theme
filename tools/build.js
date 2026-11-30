@@ -54,13 +54,21 @@ function serializeInEditor(jobs) {
 
 const php = text => `'${String(text).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 
+// A sentence with tags in it: the words go through esc_html__(), printf() puts the tags back.
+function sentence(html) {
+  const tags = [];
+  const text = html.replace(/%/g, '%%').replace(/<\/?[a-z][^>]*>/gi, tag => { tags.push(tag); return `%${tags.length}$s`; });
+  if (!tags.length) return `<?php echo esc_html__( ${php(html)}, '${DOMAIN}' ); ?>`;
+  return `<?php /* translators: ${tags.map((tag, index) => `%${index + 1}$s`).join(', ')}: HTML tags */ printf( esc_html__( ${php(text)}, '${DOMAIN}' ), ${tags.map(php).join(', ')} ); ?>`;
+}
+
 function withPhp(html) {
   return html.replace(/DIMORATOKEN\d{4}X/g, id => {
     const token = [...tokens.values()].find(entry => entry.id === id);
     if (!token) throw new Error(`Unknown token ${id}`);
     switch (token.kind) {
       case 'text': return `<?php echo esc_html__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
-      case 'html': return `<?php echo wp_kses_post( __( ${php(token.value)}, '${DOMAIN}' ) ); ?>`;
+      case 'html': return sentence(token.value);
       case 'attr': return `<?php echo esc_attr__( ${php(token.value)}, '${DOMAIN}' ); ?>`;
       // the home page is always there; any other page is looked up, because it may not exist yet
       case 'url': return token.value === '/' ? `<?php echo esc_url( home_url( '/' ) ); ?>` : `<?php echo esc_url( dimora_soliton_radar( ${php(token.value.replace(/^\/|\/$/g, ''))} ) ); ?>`;
@@ -83,7 +91,8 @@ function patternFile(pattern, html, otherwise, branches = []) {
     'Viewport Width: 1400',
   ].filter(Boolean);
   const cases = branches.map(branch => `<?php elseif ( ${branch.when} ) : ?>\n${withPhp(branch.html)}\n`).join('');
-  const body = pattern.when ? `<?php if ( ${pattern.when} ) : ?>\n${withPhp(html)}\n${cases}<?php else : ?>\n${withPhp(otherwise)}\n<?php endif; ?>` : withPhp(html);
+  const rest = otherwise === undefined ? '' : `<?php else : ?>\n${withPhp(otherwise)}\n`;
+  const body = pattern.when ? `<?php if ( ${pattern.when} ) : ?>\n${withPhp(html)}\n${cases}${rest}<?php endif; ?>` : withPhp(html);
   return `<?php\n/**\n${head.map(line => ` * ${line}`).join('\n')}\n */\n?>\n${body}\n`;
 }
 

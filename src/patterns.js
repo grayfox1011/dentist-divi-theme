@@ -507,6 +507,25 @@ const notFound = () => section({ name: 'Not found', tagName: 'div', bg: 'base', 
 
 const searchHeader = () => pageHead([label(t('(Search)')), b('core/query-title', { type: 'search', level: 1, fontSize: 'huge' }), b('core/search', { label: ta('Search'), showLabel: false, placeholder: ta('Search the site…'), buttonText: ta('Search'), className: 'dimora-search' })]);
 
+// Comments and the form to write one: under articles, and under pages whose comments are switched on.
+const comments = () => section({ name: 'Comments', tagName: 'div', bg: 'base', top: '0px', bottom: space('80') }, [
+  b('core/comments', {}, [
+    b('core/comments-title', { level: 2, fontSize: 'x-large' }),
+    b('core/comment-template', {}, [
+      row({ wrap: false, valign: 'top', gap: space('40'), margin: { bottom: space('50') } }, [
+        b('core/avatar', { size: 44, style: { border: { radius: '22px' } } }),
+        flow({ gap: '6px' }, [
+          row({ gap: '10px' }, [b('core/comment-author-name', { fontSize: 'small' }), b('core/comment-date', { fontSize: 'small' }), b('core/comment-edit-link', { fontSize: 'small' })]),
+          b('core/comment-content'),
+          b('core/comment-reply-link', { fontSize: 'small' }),
+        ]),
+      ]),
+    ]),
+    b('core/comments-pagination', {}, [b('core/comments-pagination-previous'), b('core/comments-pagination-numbers'), b('core/comments-pagination-next')]),
+    b('core/post-comments-form'),
+  ]),
+]);
+
 const FRONT_PAGE = ['hero', 'statement', 'projects-rail', 'services', 'studio', 'process', 'quote', 'journal', 'cta'];
 
 const ref = slug => b('core/pattern', { slug: `dimora/${slug}` });
@@ -573,6 +592,7 @@ const PATTERNS = [
     ],
     otherwise: FRONT_PAGE.map(slug => ref(slug)),
   },
+  { slug: 'comments', title: 'Comments', inserter: false, when: 'dimora_mei_ling()', blocks: [comments()] },
   hidden('blog-header', 'Journal header', blogHeader()),
   hidden('posts-loop', 'Posts of the current page', postsLoop()),
   hidden('post-footer', 'After an article', postFooter()),
