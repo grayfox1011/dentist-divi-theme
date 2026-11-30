@@ -27,7 +27,9 @@ function focused() {
     if (style.visibility === 'hidden' || style.display === 'none' || parseFloat(style.opacity) < 0.6) { hiddenBy = `${p.tagName.toLowerCase()}.${String(p.className).split(' ')[0]}`; break; }
   }
   const box = shown.getBoundingClientRect();
-  const inWindow = box.width > 1 && box.height > 1 && box.bottom > 1 && box.top < innerHeight - 1 && box.right > 1 && box.left < innerWidth - 1;
+  // the knob of the slider sits in the middle of its handle: that is the part that has to be in the window
+  const middle = box.top + box.height / 2;
+  const inWindow = slider ? middle > 20 && middle < innerHeight - 20 : box.width > 1 && box.height > 1 && box.bottom > 1 && box.top < innerHeight - 1 && box.right > 1 && box.left < innerWidth - 1;
   const area = el.closest('header, main, footer');
   return {
     again,

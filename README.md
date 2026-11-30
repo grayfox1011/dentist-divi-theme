@@ -107,7 +107,7 @@ Prima della correzione 11 viste su 86 dei dati di prova scorrevano in orizzontal
 
 ### Per rimandarlo
 
-1. Carica `dist/perla.zip` (versione 1.0.3, che contiene anche le correzioni della 1.0.2) da https://wordpress.org/themes/upload/. Il biglietto precedente è chiuso, quindi ne nasce uno nuovo e il tema torna in coda.
+1. Carica `dist/perla.zip` (versione 1.0.4, che contiene anche le correzioni delle versioni precedenti) da https://wordpress.org/themes/upload/. Il biglietto precedente è chiuso, quindi ne nasce uno nuovo e il tema torna in coda.
 2. Il plugin non fa parte di questa revisione: si carica dopo che il tema è stato accettato.
 
 ### Dati di prova dei revisori
@@ -123,7 +123,7 @@ npm run check:unit
 
 L'importazione aggiunge una novantina di articoli e pagine: conviene farla su un sito a parte, non su quello della demo. `check:unit` apre ogni articolo e pagina a quattro larghezze (1440, 782, 390 e 320 px) e segnala quelli che scorrono in orizzontale, poi guarda i commenti nelle pagine.
 
-## Versione 1.0.3: verifica di tutti i requisiti
+## Versioni 1.0.3 e 1.0.4: verifica di tutti i requisiti
 
 Prima di ricaricare il tema è stato confrontato, punto per punto, con la pagina dei requisiti obbligatori dei revisori (https://make.wordpress.org/themes/handbook/review/required/, aggiornata il 9 giugno 2026). Un tema con tre o più problemi distinti può essere chiuso di nuovo, quindi conviene arrivarci senza.
 
@@ -133,6 +133,7 @@ Prima di ricaricare il tema è stato confrontato, punto per punto, con la pagina
 | --- | --- | --- |
 | 8. Tutti i testi traducibili | Nei pattern i nomi dei blocchi che si leggono nella Vista elenco dell'editor ("Hero", "Footer", …) erano scritti fissi in inglese. Lo stesso per i dati di esempio che non sono frasi: telefono, e-mail, prezzi, cifre, numeri dei passi, iniziali, stelle, "404" | I nomi dei blocchi passano da `esc_attr__`, i dati di esempio da `esc_html_x` con una nota per chi traduce ("Sample phone number", "Sample price", …). Nei template, che sono HTML e non possono contenere traduzioni, i nomi sono stati tolti. Il pulsante "Call (217) 555-0142" era fatto di due pezzi incollati: ora è una frase sola, così in un'altra lingua le parole possono cambiare ordine |
 | 3. Fuoco della tastiera sempre visibile | Le sezioni restano invisibili finché non entrano nella finestra, poi compaiono con l'animazione. Con il tasto Tab un link poteva ricevere il fuoco mentre la sua sezione era ancora invisibile | Appena un link o un pulsante riceve il fuoco, la sezione in cui si trova compare subito (`motion.js` e una regola in `style.css`) |
+| 3. Fuoco della tastiera sullo slider prima / dopo (1.0.4) | Lo slider si comanda con le frecce attraverso un campo che non si vede. Quando Tab ci arrivava, a certe misure di schermo lo slider restava quasi tutto fuori dalla finestra (a larghezza di telefono se ne vedeva il 35%) e il segno del fuoco, che sta sulla maniglia, non si vedeva | Quando riceve il fuoco, lo slider si porta al centro della finestra (`compare.js`). Verificato a 1280 × 800, 1280 × 600 e 390 × 844 |
 | 9. Tag del tema | Il tag `blog` è riservato ai temi "pensati soprattutto per i blog". Perla ha un blog, ma è pensato per gli studi | Tag tolto. Tra i tag di argomento ammessi non ce n'è uno per studi medici o aziende, quindi Perla non ne ha |
 | 8. Testi negli script | `compare.js` aveva una frase inglese di riserva, mai mostrata | Tolta: la frase arriva solo dalla traduzione |
 
@@ -253,7 +254,7 @@ npm run check:keyboard  # il sito usato solo con la tastiera: skip link, fuoco v
 npm run pot             # rigenera languages/perla.pot dopo aver cambiato dei testi
 ```
 
-Risultati sulla versione 1.0.3:
+Risultati sulla versione 1.0.4:
 
 | Controllo | WordPress 6.6.4 | WordPress 7.1.4 |
 | --- | --- | --- |
@@ -262,9 +263,9 @@ Risultati sulla versione 1.0.3:
 | `languages/perla.pot`: 547 testi per i 1057 richiami di traduzione dei file PHP; nessun testo visibile fuori dalle funzioni di traduzione | controllo sui file | controllo sui file |
 | Traduzione di prova in italiano (nome di un blocco, telefono, prezzo, pulsante, etichetta dello slider): il tema la carica e i pattern la mostrano | non eseguito | sì |
 | Solo tastiera: 25 prove su 25 (skip link, ogni link raggiunto e visibile con il segno del fuoco, sottomenu, menu del telefono, moduli, domande, slider) | sì | sì |
-| Registro degli errori PHP dopo 31 viste da visitatore e 11 da amministratore: nessuna riga del tema | sì | sì |
+| Registro degli errori PHP dopo 31 viste da visitatore e 11 da amministratore: nessuna riga del tema | sì, sulla 1.0.3 | sì, sulla 1.0.3 |
 | Plugin dalla sua schermata: 16 prove su 16 (anche: menu creato dove ne esisteva già uno, casella per non crearlo, link della Home verso pagine vere) | sì | sì |
-| Sito nuovo, tema e plugin installati dai due zip, un clic | non eseguito | sì, 15 prove su 15 con gli zip della 1.0.3, poi le 25 prove da tastiera |
+| Sito nuovo, tema e plugin installati dai due zip, un clic | non eseguito | sì, 15 prove su 15 con gli zip della 1.0.3, poi le 25 prove da tastiera (la 1.0.4 cambia solo `compare.js` e una regola di stile) |
 | Home con "Gli ultimi articoli": elenco degli articoli e seconda pagina | solo sulla 1.0.1 | non eseguito |
 | Animazioni, slider, tastiera, movimento ridotto, senza JavaScript: 22 prove su 22 | sì | sì |
 | Theme Check ufficiale (versione 20260901): nessun errore né avviso | sì | sì |

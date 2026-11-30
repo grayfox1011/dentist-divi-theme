@@ -34,6 +34,10 @@
 		range.addEventListener( 'input', function () {
 			set( parseFloat( range.value ) );
 		} );
+		// The input has no size of its own: when the keyboard reaches it, the whole slider comes into view.
+		range.addEventListener( 'focus', function () {
+			box.scrollIntoView( { block: 'center', behavior: 'instant' } );
+		} );
 
 		handle.className = 'perla-compare-handle';
 		handle.setAttribute( 'aria-hidden', 'true' );
